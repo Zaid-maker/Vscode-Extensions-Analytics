@@ -17,7 +17,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
-import { POPULAR_SEARCH_TAGS } from '../src/data/presets.js';
+import { ADDITIONAL_INDEXED_EXTENSION_IDS, POPULAR_SEARCH_TAGS } from '../src/data/presets.js';
 import { COLLECTIONS } from '../src/data/collections.js';
 import { normalizeExtension, FilterType, Flags } from '../src/services/marketplaceApi.js';
 import { extensionUrl, extensionPath, publisherPath } from '../src/lib/routes.js';
@@ -110,11 +110,10 @@ ${collections}
 }
 
 // Fills the homepage nav's extension links into dist/index.html so every
-// generated page (homepage, /best/, /extension/) carries a crawlable link
-// to each curated extension page.
-function fillHomeLinks(template) {
-  const links = POPULAR_SEARCH_TAGS
-    .map((t) => `<li><a href="${extensionPath(t.query)}">${escapeHtml(t.query)}</a></li>`)
+// generated page (homepage, /best/, /extension/) links to each indexed page.
+function fillHomeLinks(template, ids) {
+  const links = ids
+    .map((id) => `<li><a href="${extensionPath(id)}">${escapeHtml(id)}</a></li>`)
     .join('\n        ');
   const start = '<!-- PRERENDER:home-links -->';
   const end = '<!-- /PRERENDER:home-links -->';
@@ -292,12 +291,16 @@ async function main() {
     process.exit(1);
   }
 
-  // Inject the crawlable extension links into the shared template first so
-  // every generated page (homepage, /best/, /extension/) references them.
-  template = fillHomeLinks(template);
-  writeFileSync(TEMPLATE, template); // persist so homepage + /best/ pages get them too
+  const ids = [...new Set([
+    ...POPULAR_SEARCH_TAGS.map((t) => t.query),
+    ...ADDITIONAL_INDEXED_EXTENSION_IDS,
+  ])];
 
-  const ids = POPULAR_SEARCH_TAGS.map((t) => t.query);
+  // Inject crawlable links into the shared template so the homepage and every
+  // generated page reference the full set of prerendered extension pages.
+  template = fillHomeLinks(template, ids);
+  writeFileSync(TEMPLATE, template);
+
   console.log(`Prerendering ${ids.length} extension pages…`);
 
   const sitemapEntries = [];

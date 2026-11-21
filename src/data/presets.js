@@ -37,6 +37,18 @@ export const POPULAR_SEARCH_TAGS = [
   { label: 'C/C++', query: 'ms-vscode.cpptools' },
 ];
 
+export const ADDITIONAL_INDEXED_EXTENSION_IDS = [
+  'ms-vscode-remote.remote-ssh-edit',
+  'ms-vscode.azure-account',
+  'vscjava.vscode-java-test',
+  'vscjava.vscode-maven',
+  'MS-vsliveshare.vsliveshare',
+  'vscjava.vscode-gradle',
+  'ms-dotnettools.csdevkit',
+  'vscjava.vscode-java-dependency',
+  'ms-vscode-remote.vscode-remote-extensionpack',
+];
+
 export const CURATED_COMPARISONS = [
   {
     title: 'AI Assistants Arena',
