@@ -73,13 +73,27 @@ function metaTag(attrs, content) {
 }
 
 function formatInstalls(n) {
+  if (n >= 1_000_000_000) return `${(n / 1_000_000_000).toFixed(1)}B`;
   if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
   if (n >= 1_000) return `${Math.round(n / 1_000)}K`;
   return String(n);
 }
 
-function renderPublisherBody(pub, extensions) {
+// SERP snippet copy: lead with catalog size and reach, then name the top
+// extensions. The old generic "Publisher Analytics" title ranked at position
+// ~7 but converted at only ~4% CTR.
+function summarizeCatalog(extensions) {
   const totalInstalls = extensions.reduce((acc, e) => acc + (e.stats?.installs || 0), 0);
+  const top = [...extensions]
+    .sort((a, b) => (b.stats?.installs || 0) - (a.stats?.installs || 0))
+    .slice(0, 3)
+    .map((e) => e.displayName);
+  const topNames =
+    top.length <= 1 ? top.join('') : `${top.slice(0, -1).join(', ')} and ${top.at(-1)}`;
+  return { totalInstalls, topNames };
+}
+
+function renderPublisherBody(pub, extensions, totalInstalls) {
   const rated = extensions.filter((e) => (e.stats?.ratingCount || 0) > 0);
   const avgRating =
     rated.length > 0
@@ -125,10 +139,13 @@ ${rows}
 
 function renderPage(pub, extensions, template) {
   const url = publisherUrl(pub.name);
-  const title = `${pub.label} VS Code Extensions — Publisher Analytics | ExtensionPulse`;
   const year = new Date().getFullYear();
+  const { totalInstalls, topNames } = summarizeCatalog(extensions);
+  const count = extensions.length;
+  const plural = count === 1 ? '' : 's';
+  const title = `${count} ${pub.label} VS Code Extension${plural} — ${formatInstalls(totalInstalls)} Installs (${year})`;
   const description = truncate(
-    `All ${extensions.length} VS Code extensions by ${pub.label} (${pub.name}): live install counts, ratings and maintenance status, ranked from the Marketplace — ${year}.`,
+    `${count} VS Code extension${plural} by ${pub.label} with ${formatInstalls(totalInstalls)} installs — ${topNames}. Live install counts and ratings.`,
     158
   );
 
@@ -178,7 +195,7 @@ function renderPage(pub, extensions, template) {
       /<script type="application\/ld\+json">[\s\S]*?"@type": "WebApplication"[\s\S]*?<\/script>/,
       `<script type="application/ld+json">\n    ${JSON.stringify(jsonLd, null, 2).replace(/\n/g, '\n    ')}\n    </script>`
     )
-    .replace(/(PRERENDER:pub-body -->)[\s\S]*?(<!-- \/PRERENDER:pub-body)/, `$1${renderPublisherBody(pub, extensions).replace(/[$]/g, '$$$$')}$2`);
+    .replace(/(PRERENDER:pub-body -->)[\s\S]*?(<!-- \/PRERENDER:pub-body)/, `$1${renderPublisherBody(pub, extensions, totalInstalls).replace(/[$]/g, '$$$$')}$2`);
 }
 
 function updateSitemap(entries) {

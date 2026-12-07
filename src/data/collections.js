@@ -5,7 +5,12 @@
 // dist/best/<slug>/index.html by scripts/prerender-collection-pages.mjs.
 // The marketplace query is expressed with the same constants the app uses,
 // so results are always exactly what a user would see running the search in
-// ExtensionPulse — no editorial cherry-picking.
+// ExtensionPulse — no editorial cherry-picking of the ranking.
+//
+// Some topics can't be expressed as a marketplace query — the gallery's
+// full-text search and tags are broad ("yaml" also returns Python and
+// Prettier). Those entries pass `extensionIds` (an explicit, relevant
+// candidate set) and are still ranked by live install counts at build time.
 //
 // To add a page: append a COLLECTIONS entry. The prerenderer, the sitemap
 // section, the /best/* SPA rewrite and the homepage footer links all derive
@@ -15,9 +20,9 @@ export const COLLECTIONS = [
   {
     slug: 'most-installed-extensions',
     heading: 'The 20 Most Installed VS Code Extensions',
-    seoTitle: '20 Most Installed VS Code Extensions ({year}) — Live Install Counts',
+    seoTitle: 'Most Installed VS Code Extensions ({year}) — Top 20 by Real Installs',
     seoDescription:
-      'See the 20 most installed VS Code extensions, ranked by real Marketplace install counts — Python, Pylance, C/C++ and more, updated every build.',
+      'The most installed VS Code extensions in {year}, ranked by real Marketplace install counts — see install numbers for Python, Pylance, C/C++ and the other top 20.',
     intro:
       'Ranked by total install count, pulled live from the Visual Studio Code Marketplace at build time. These are the extensions the majority of VS Code developers actually run — the de-facto standards of the ecosystem.',
     // No category filter — the whole marketplace, sorted by installs.
@@ -59,6 +64,54 @@ export const COLLECTIONS = [
       'The most-installed extensions in the Programming Languages category matching Python, ranked live by install count at build time. From the interpreter tooling nearly everyone uses to the helpers worth discovering.',
     category: 'Programming Languages',
     searchText: 'python',
+    sortBy: 4, // SortBy.INSTALL_COUNT
+    pageSize: 10,
+  },
+  {
+    slug: 'best-java-extensions',
+    heading: 'The 10 Best VS Code Extensions for Java',
+    seoTitle: '10 Best VS Code Extensions for Java ({year}) — Ranked by Installs',
+    seoDescription:
+      'The 10 best VS Code extensions for Java in {year}, ranked by real Marketplace installs — Extension Pack for Java, debugger, Maven, Gradle, Spring Boot and more.',
+    intro:
+      'The Java tooling that turns VS Code into a full Java IDE — language support, debugger, test runner, Maven, Gradle and Spring Boot — ranked by live install count at build time. A curated candidate set, ordered by real Marketplace installs.',
+    extensionIds: [
+      'redhat.java',
+      'vscjava.vscode-java-pack',
+      'vscjava.vscode-java-debug',
+      'vscjava.vscode-java-test',
+      'vscjava.vscode-java-dependency',
+      'vscjava.vscode-maven',
+      'vscjava.vscode-gradle',
+      'vscjava.vscode-spring-initializr',
+      'vmware.vscode-spring-boot',
+      'vmware.vscode-boot-dev-pack',
+      'georgewfraser.vscode-javac',
+      'Oracle.oracle-java',
+    ],
+    sortBy: 4, // SortBy.INSTALL_COUNT
+    pageSize: 10,
+  },
+  {
+    slug: 'best-yaml-extensions',
+    heading: 'The 10 Best YAML Extensions for VS Code',
+    seoTitle: '10 Best YAML Extensions for VS Code ({year}) — Ranked Live',
+    seoDescription:
+      'The best YAML extensions for VS Code in {year} — YAML language support, schema validation, Kubernetes and Docker Compose tooling, ranked by real install counts.',
+    intro:
+      'Extensions that edit, validate or generate YAML in VS Code — language support, Kubernetes manifests, CI pipelines, Docker Compose and Jinja templates — ranked by live install count at build time. A curated candidate set, ordered by real Marketplace installs.',
+    extensionIds: [
+      'redhat.vscode-yaml',
+      'ms-kubernetes-tools.vscode-kubernetes-tools',
+      'ms-azure-devops.azure-pipelines',
+      'redhat.ansible',
+      'vmware.vscode-concourse',
+      'vmware.vscode-manifest-yaml',
+      '42Crunch.vscode-openapi',
+      'wholroyd.jinja',
+      'samuelcolvin.jinjahtml',
+      'bierner.markdown-yaml-preamble',
+    ],
     sortBy: 4, // SortBy.INSTALL_COUNT
     pageSize: 10,
   },

@@ -204,9 +204,12 @@ async function main() {
 
   for (const collection of COLLECTIONS) {
     try {
+      // Query-driven, or an explicit candidate set resolved in one request
+      // and still ranked by the requested sort — see src/data/collections.js.
       const { extensions } = await searchExtensions({
         category: collection.category || 'All',
         ...(collection.searchText ? { searchText: collection.searchText } : {}),
+        ...(collection.extensionIds ? { extensionIds: collection.extensionIds } : {}),
         sortBy: collection.sortBy,
         pageSize: collection.pageSize,
         pageNumber: 1,

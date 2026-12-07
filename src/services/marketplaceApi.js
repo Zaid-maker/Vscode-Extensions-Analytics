@@ -334,6 +334,7 @@ export async function searchExtensions({
   pageNumber = 1,
   pageSize = 24,
   force = false,
+  extensionIds = null,
 } = {}) {
   const criteria = [
     { filterType: FilterType.TARGET, value: 'Microsoft.VisualStudio.Code' },
@@ -345,6 +346,15 @@ export async function searchExtensions({
 
   if (searchText && searchText.trim()) {
     criteria.push({ filterType: FilterType.SEARCH_TEXT, value: searchText.trim() });
+  }
+
+  // Resolve an explicit candidate set in a single query: the gallery ORs
+  // criteria of the same type, so N EXTENSION_NAME criteria return N
+  // extensions (still sorted/ranked by the requested sortBy).
+  if (Array.isArray(extensionIds)) {
+    criteria.push(
+      ...extensionIds.filter(Boolean).map((id) => ({ filterType: FilterType.EXTENSION_NAME, value: id }))
+    );
   }
 
   const payload = {
