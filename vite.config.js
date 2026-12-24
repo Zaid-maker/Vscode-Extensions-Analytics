@@ -1,3 +1,4 @@
+import { reports } from './scripts/local-reports.mjs'
 import react, { reactCompilerPreset } from '@vitejs/plugin-react'
 import babel from '@rolldown/plugin-babel'
 import { defineConfig } from 'vite'
@@ -5,7 +6,9 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => ({
+  appType: 'mpa',
   plugins: [
+    mode !== 'test' && reports(),
     react(),
     // The test runner needs the JSX transform only; compiler + CSS are noise there
     ...(mode !== 'test'

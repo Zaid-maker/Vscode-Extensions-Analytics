@@ -110,7 +110,7 @@ export const SortBy = {
  * 0x200: IncludeLatestVersionOnly
  */
 export const Flags = {
-  SUMMARY: 914, // Versions, Files, Categories, VersionProperties, Statistics, AssetUri
+  SUMMARY: 918, // Versions, Files, Categories, VersionProperties, Statistics, AssetUri
   DETAILED: 914, // Include Statistics, Version Properties, Files, AssetUri
 };
 
@@ -417,35 +417,18 @@ export async function getExtensionsBatch(extensionIds) {
  * Query extensions published by a specific publisher
  */
 export async function getPublisherExtensions(publisherName, pageSize = 50) {
-  const payload = {
-    filters: [
-      {
-        criteria: [
-          { filterType: FilterType.TARGET, value: 'Microsoft.VisualStudio.Code' },
-          // Query by the publisher's machine id rather than the `publisher:`
-          // search token, which only matches the publisher's DISPLAY name —
-          // ids like 'esbenp' (Prettier), 'eamodio' (GitKraken),
-          // 'charliermarsh' (Astral) and 'PKief' (Philipp Kief) all returned
-          // 0 results through the token. The exact-publisher filter below
-          // keeps only the target publisher's own extensions.
-          { filterType: FilterType.SEARCH_TEXT, value: publisherName },
-        ],
-        pageNumber: 1,
-        pageSize,
-        sortBy: SortBy.INSTALL_COUNT,
-        sortOrder: 0,
-      },
-    ],
-    flags: Flags.SUMMARY,
-  };
-
-  const res = await executeMarketplaceQuery(payload);
-  // Filter accurately by exact publisher name match
-  const filtered = res.extensions.filter(
-    (ext) =>
-      (ext.publisher?.name || '').toLowerCase() === publisherName.toLowerCase() ||
-      (ext.publisher?.displayName || '').toLowerCase() === publisherName.toLowerCase()
-  );
-
-  return filtered.length > 0 ? filtered : res.extensions;
+  const key = publisherName.trim().toLowerCase();
+  if (!key) return [];
+  const matches = new Map();
+  // Search can include unrelated results. Cap interactive requests and label coverage.
+  for (let pageNumber = 1; pageNumber <= 5; pageNumber++) {
+    const result = await searchExtensions({ searchText: publisherName, pageNumber, pageSize });
+    for (const ext of result.extensions) {
+      if ([ext.publisher.name, ext.publisher.displayName].some(name => name?.toLowerCase() === key)) {
+        matches.set(ext.id, ext);
+      }
+    }
+    if (result.extensions.length < pageSize || pageNumber * pageSize >= result.totalCount) break;
+  }
+  return [...matches.values()];
 }

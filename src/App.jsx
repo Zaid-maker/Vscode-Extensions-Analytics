@@ -25,7 +25,7 @@ import {
   getExtensionDetails,
 } from './services/marketplaceApi';
 import useDocumentMeta from './hooks/useDocumentMeta';
-import { extensionIdFromPath, extensionPath } from './lib/routes';
+import { extensionIdFromPath, extensionPath, SITE_URL } from './lib/routes';
 import {
   Loader2,
   AlertCircle,
@@ -40,7 +40,7 @@ const WATCHLIST_STORAGE_KEY = 'vscode_ext_watchlist_v1';
 // the static OG tags in index.html and don't run JS)
 const TAB_META = {
   explore: {
-    title: 'ExtensionPulse — VS Code Extensions Analytics, Download Trends & Intelligence',
+    title: 'VS Code Extension Statistics & Download Tracker | ExtensionPulse',
     description:
       'Discover live VS Code marketplace extension analytics, download velocity, real-time install stats, release cadence, publisher market share, and head-to-head comparisons.',
   },
@@ -85,7 +85,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('explore'); // 'explore' | 'compare' | 'publishers' | 'watchlist'
   const [viewMode, setViewMode] = useState('grid'); // 'grid' | 'table'
   // Deep-link support: a URL like /extension/GitHub.copilot opens the detail modal directly
-  const [initialExtensionId] = useState(() => extensionIdFromPath(window.location.pathname));
+  const [initialExtensionId] = useState(() => extensionIdFromPath(window.location.pathname) || extensionIdFromPath('/extension/' + new URLSearchParams(location.search).get('inspect')));
   const deepLinkAttemptedRef = useRef(false);
 
   // Filter & Search states
@@ -121,7 +121,7 @@ export default function App() {
 
   const closeExtension = useCallback(() => {
     setSelectedExtension(null);
-    if (window.location.pathname !== '/') {
+    if (window.location.pathname !== '/' || window.location.search) {
       if (historyPushedRef.current) window.history.back();
       else window.history.replaceState({}, '', '/');
     }
@@ -136,6 +136,20 @@ export default function App() {
 
   // Comparison Arena state (up to 4 extensions)
   const [comparedExtensions, setComparedExtensions] = useState([]);
+  useEffect(() => {
+    const query = new URLSearchParams(window.location.search).get('compare');
+    if (!query) return;
+    const ids = query.split(',');
+    if (ids.length !== 2 || ids.some(id => !extensionIdFromPath('/extension/' + id))) return;
+    let cancelled = false;
+    setActiveTab('compare');
+    Promise.all(ids.map(id => getExtensionDetails(id)))
+      .then(results => {
+        if (!cancelled) setComparedExtensions(current => current.length ? current : results.filter(Boolean));
+      })
+      .catch(() => console.warn('Comparison data unavailable'));
+    return () => { cancelled = true; };
+  }, []);
 
   // Publisher view state
   const [selectedPublisher, setSelectedPublisher] = useState('Microsoft');
@@ -229,6 +243,7 @@ export default function App() {
         if (deepLinkAttemptedRef.current) return;
         deepLinkAttemptedRef.current = true;
         if (ext) {
+          window.history.replaceState({}, '', extensionPath(ext.id));
           setSelectedExtension(ext);
         } else {
           // Unknown extension — don't strand the user on a URL that renders nothing
@@ -321,6 +336,8 @@ export default function App() {
   // title/description; restore the tab meta when it closes.
   useEffect(() => {
     if (!selectedExtension) return undefined;
+    const canonical = document.querySelector('link[rel="canonical"]');
+    canonical?.setAttribute('href', SITE_URL + extensionPath(selectedExtension.id));
     const prevTitle = document.title;
     const meta = document.querySelector('meta[name="description"]');
     const prevDescription = meta?.getAttribute('content') || null;
@@ -329,6 +346,7 @@ export default function App() {
       meta.setAttribute('content', selectedExtension.description);
     }
     return () => {
+      canonical?.setAttribute('href', SITE_URL + '/');
       document.title = prevTitle;
       if (meta && prevDescription) meta.setAttribute('content', prevDescription);
     };
@@ -347,10 +365,20 @@ export default function App() {
 
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
-        {/* Visually-hidden page heading: SEO + screen reader anchor */}
-        <h1 className="sr-only">
-          ExtensionPulse — VS Code Extension Analytics, Download Trends &amp; Comparisons
-        </h1>
+        {activeTab === 'explore' && (
+          <header className="mb-6">
+            <h1 className="text-xl sm:text-2xl text-white font-bold">VS Code Extension Analytics &amp; Marketplace Statistics</h1>
+            <p className="mt-2 text-sm text-slate-400">Compare installs, ratings and maintenance across Visual Studio Code extensions.</p>
+            <nav aria-label="Browse reports" className="flex flex-wrap gap-4 text-sm mt-3 text-indigo-300">
+              <a href="/best/most-installed-extensions">Most installed</a>
+              <a href="/best/trending-extensions-this-week">Trending</a>
+              <a href="/directory">Categories and publishers</a>
+              <a href="/compare">Comparisons</a>
+              <a href="/research">Marketplace research</a>
+              <a href="/methodology">Methodology</a>
+            </nav>
+          </header>
+        )}
 
         {/* TAB 1: EXPLORER & LEADERBOARD */}
         {activeTab === 'explore' && (

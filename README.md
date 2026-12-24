@@ -188,3 +188,17 @@ The tool directly interfaces with the **Visual Studio Code Marketplace Gallery Q
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Search pages and Marketplace snapshots
+
+The dashboard queries the Marketplace interactively. Search landing pages are plain HTML generated from the checked-in data. Run npm run build to produce dist, including the sitemap, and npm run preview to test production routes locally. The build checks titles, canonical URLs, structured data, internal links, reachability and the original extension URLs in data/seed.txt.
+
+Run npm run snapshot to refresh the tracked catalog from the Marketplace. The collector requests the top 500 by installs, rankings, curated candidates and previously tracked IDs. Missing previously published IDs stop the refresh for review. Confirm delistings before editing the seeds, topic lists or previous catalog. A failed refresh leaves the deployed site intact.
+
+The refresh workflow runs twice daily on the default branch once installed. It needs Actions write access to commit validated snapshots and a connected deployment that builds those commits. It sets SAVE_SEO_DATES=1 to persist content-based sitemap dates. A normal build reads those dates without writing tracked files. Same-day observations replace the prior UTC observation. Historical charts require at least two dates. Publisher reports cover the tracked sample.
+
+Edit data/topics.json for curated guides and comparison advice. Review the sample, presentation and guide relevance monthly. Check the deployment domain in src/lib/routes.js, index.html and public/robots.txt before switching hosts.
+
+### Search measurement
+
+After publication submit /sitemap.xml in Search Console. Inspect a previously duplicated extension, a publisher, a comparison and a category. Compare Google's selected canonical with the report URL. Review indexing and soft 404 reports weekly. Compare clicks, impressions, click-through rate and position for each route family over successive 28-day windows, separating branded searches. Record field Core Web Vitals when available and review links to research reports.

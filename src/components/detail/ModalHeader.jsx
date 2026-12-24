@@ -1,3 +1,4 @@
+import { extensionPath } from '../../lib/routes';
 // Modal top banner: icon, title, version/category chips, publisher link,
 // last-updated stamp and the quick-action toolbar (install cmd / compare /
 // watchlist / share / external links).
@@ -203,6 +204,7 @@ export default function ModalHeader({
               </svg>
             </a>
           )}
+          <a className="text-indigo-300 underline" href={extensionPath(extension.id)}>View report</a>
           <a
             href={extension.links.marketplace}
             target="_blank"

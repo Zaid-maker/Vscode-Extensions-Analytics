@@ -1,8 +1,7 @@
 // Shareable per-extension routes: /extension/<publisher>.<name>
 // e.g. /extension/GitHub.copilot
 //
-// Indexed pages are prerendered at build time (scripts/prerender-extension-pages.mjs);
-// other extension links are resolved client-side via the marketplace API.
+// The build renders tracked reports. Vercel resolves additional IDs on demand.
 
 export const SITE_URL = 'https://vscode-extensions-analytics.vercel.app';
 export const EXTENSION_PATH_PREFIX = '/extension/';

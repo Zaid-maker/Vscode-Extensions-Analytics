@@ -1,3 +1,4 @@
+import { extensionUrl } from '../lib/routes';
 // Shields.io and Marketplace badge generators for README files
 
 export function generateBadges(extension) {
@@ -33,6 +34,13 @@ export function generateBadges(extension) {
     },
   ];
 
+  const analytics = extensionUrl(id);
+  badges.push({
+    label: 'Installs linked to ExtensionPulse analytics',
+    badgeUrl: badges[0].badgeUrl,
+    markdown: badges[0].markdown.replace(marketplaceUrl, analytics),
+    html: badges[0].html.replace(marketplaceUrl, analytics),
+  });
   return badges;
 }
 

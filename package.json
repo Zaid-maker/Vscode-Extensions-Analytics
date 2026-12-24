@@ -4,10 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/render.mjs --dev",
     "dev": "vite",
-    "prebuild": "node scripts/update-sitemap.mjs",
+    "snapshot": "node scripts/snapshot.mjs",
     "build": "vite build",
-    "postbuild": "node scripts/prerender-extension-pages.mjs && node scripts/prerender-collection-pages.mjs && node scripts/prerender-publisher-pages.mjs",
+    "postbuild": "node scripts/render.mjs && node scripts/check-seo.mjs",
     "lint": "oxlint",
     "test": "vitest run",
     "test:watch": "vitest",
