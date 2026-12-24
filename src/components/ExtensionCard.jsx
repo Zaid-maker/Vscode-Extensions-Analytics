@@ -45,6 +45,7 @@ export default function ExtensionCard({
       href={extensionPath(extension.id)}
       onClick={(e) => {
         // In-app: open the modal without a page reload (and without clobbering SPA state)
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
         e.preventDefault();
         onSelect(extension);
       }}

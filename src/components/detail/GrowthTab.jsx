@@ -15,7 +15,7 @@ const GrowthProjectionChart = lazy(() => import('../Charts/GrowthProjectionChart
 export default function GrowthTab({ extension, milestones, projections }) {
   return (
     <div className="space-y-6">
-      {/* Milestone Tracker Card */}
+      <p className="text-sm text-slate-400">These projections use the Marketplace trend score as an assumed weekly rate, with a 0.05% minimum and a 0.3% fallback. Actual install changes can differ. <a className="underline" href="/methodology">How we measure growth</a></p>
       {milestones && (
         <div className="glass-panel p-5 rounded-2xl border border-indigo-500/30 bg-gradient-to-br from-indigo-950/20 via-slate-900 to-slate-900">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">

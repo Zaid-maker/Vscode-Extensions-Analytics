@@ -194,10 +194,10 @@ export default function PublisherAnalytics({
         </div>
       ) : (
         <div className="space-y-6">
-          {/* Publisher Summary KPI cards */}
+          <p className="text-sm text-slate-400">Figures cover exact publisher ID or display name matches in the first 250 search results. Multiple IDs may share a display name.</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             <div className="glass-panel p-4 rounded-xl border border-slate-800">
-              <div className="text-slate-400 text-xs mb-1">Catalog Installs</div>
+              <div className="text-slate-400 text-xs mb-1">Matched installs</div>
               <div className="text-xl sm:text-2xl font-bold font-mono text-white">
                 {formatNumber(totalInstalls)}
               </div>
@@ -207,7 +207,7 @@ export default function PublisherAnalytics({
             </div>
 
             <div className="glass-panel p-4 rounded-xl border border-slate-800">
-              <div className="text-slate-400 text-xs mb-1">Portfolio Size</div>
+              <div className="text-slate-400 text-xs mb-1">Matched extensions</div>
               <div className="text-xl sm:text-2xl font-bold font-mono text-cyan-400">
                 {extensions.length} Extensions
               </div>
@@ -217,7 +217,7 @@ export default function PublisherAnalytics({
             </div>
 
             <div className="glass-panel p-4 rounded-xl border border-slate-800">
-              <div className="text-slate-400 text-xs mb-1">Average Portfolio Rating</div>
+              <div className="text-slate-400 text-xs mb-1">Average rated score</div>
               <div className="text-xl sm:text-2xl font-bold font-mono text-amber-400 flex items-baseline gap-1">
                 {avgRating} <span className="text-xs text-slate-400">/ 5.0</span>
               </div>
@@ -243,7 +243,7 @@ export default function PublisherAnalytics({
             <div className="glass-panel p-4 rounded-xl border border-slate-800 md:col-span-1 flex flex-col justify-between">
               <div>
                 <h4 className="text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1">
-                  Portfolio Download Share
+                  Share of matched installs
                 </h4>
                 <p className="text-[11px] text-slate-400 mb-2">
                   Distribution of installs across top extensions.
@@ -306,7 +306,7 @@ export default function PublisherAnalytics({
             <div className="glass-panel rounded-xl border border-slate-800 md:col-span-2 overflow-hidden flex flex-col">
               <div className="px-4 py-3 bg-slate-950/60 border-b border-slate-800 flex items-center justify-between text-xs">
                 <span className="font-semibold text-slate-300 uppercase tracking-wider">
-                  Published Extensions ({extensions.length})
+                  Matched extensions ({extensions.length})
                 </span>
                 <span className="text-slate-500">Sorted by downloads</span>
               </div>

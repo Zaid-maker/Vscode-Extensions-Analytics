@@ -1,13 +1,6 @@
 {
   "trailingSlash": false,
   "rewrites": [
-    {
-      "source": "/extension/:path*",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/best/:path*",
-      "destination": "/index.html"
-    }
+    { "source": "/extension/:id", "destination": "/api/extension?id=:id" }
   ]
 }

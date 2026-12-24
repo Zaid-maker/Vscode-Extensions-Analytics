@@ -1,0 +1,836 @@
+{
+  "guides": [
+    {
+      "slug": "best-python-extensions",
+      "name": "Python",
+      "intro": "Start with interpreter selection, then add analysis and one formatter per workspace.",
+      "ids": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.debugpy",
+        "ms-toolsai.jupyter",
+        "ms-python.vscode-python-envs",
+        "ms-python.isort",
+        "ms-python.black-formatter",
+        "charliermarsh.ruff",
+        "ms-python.pylint",
+        "ms-python.flake8"
+      ]
+    },
+    {
+      "slug": "best-web-development-extensions",
+      "name": "web development",
+      "intro": "Choose a preview server first. Add a formatter and a linter to keep markup and scripts consistent.",
+      "ids": [
+        "ritwickdey.LiveServer",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint",
+        "ecmel.vscode-html-css",
+        "formulahendry.auto-rename-tag",
+        "formulahendry.auto-close-tag",
+        "bradlc.vscode-tailwindcss",
+        "ms-vscode.live-server"
+      ]
+    },
+    {
+      "slug": "best-react-extensions",
+      "name": "React",
+      "intro": "Match snippets to your component style and keep JSX formatting aligned with your repository.",
+      "ids": [
+        "dsznajder.es7-react-js-snippets",
+        "burkeholland.simple-react-snippets",
+        "msjsdiag.vscode-react-native",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "Orta.vscode-jest"
+      ]
+    },
+    {
+      "slug": "best-javascript-extensions",
+      "name": "JavaScript",
+      "intro": "Use lint rules to catch mistakes and a formatter for layout. Check imports and tests before shipping.",
+      "ids": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "xabikos.JavaScriptSnippets",
+        "christian-kohler.npm-intellisense",
+        "wix.vscode-import-cost",
+        "WallabyJs.quokka-vscode",
+        "Orta.vscode-jest"
+      ]
+    },
+    {
+      "slug": "best-typescript-extensions",
+      "name": "TypeScript",
+      "intro": "VS Code includes language support. These tools add diagnostics, testing, import analysis and preview compiler builds.",
+      "ids": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-vscode.vscode-typescript-next",
+        "wix.vscode-import-cost",
+        "usernamehw.errorlens",
+        "vitest.explorer"
+      ]
+    },
+    {
+      "slug": "best-cpp-extensions",
+      "name": "C++",
+      "intro": "Choose a language server that can read your build configuration, then add the matching build tools and debugger.",
+      "ids": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools",
+        "ms-vscode.cpptools-extension-pack",
+        "twxs.cmake",
+        "jeff-hykin.better-cpp-syntax",
+        "vadimcn.vscode-lldb",
+        "ms-vscode.makefile-tools",
+        "llvm-vs-code-extensions.vscode-clangd"
+      ]
+    },
+    {
+      "slug": "best-php-extensions",
+      "name": "PHP",
+      "intro": "Check framework support, Composer integration and debugger configuration before choosing a language service.",
+      "ids": [
+        "bmewburn.vscode-intelephense-client",
+        "xdebug.php-debug",
+        "DEVSENSE.phptools-vscode",
+        "DEVSENSE.composer-php-vscode",
+        "DEVSENSE.profiler-php-vscode",
+        "xdebug.php-pack",
+        "onecentlin.laravel-blade"
+      ]
+    },
+    {
+      "slug": "best-rust-extensions",
+      "name": "Rust",
+      "intro": "Start with rust-analyzer. Add debugging and Cargo configuration helpers as the project grows.",
+      "ids": [
+        "rust-lang.rust-analyzer",
+        "vadimcn.vscode-lldb",
+        "tamasfe.even-better-toml"
+      ]
+    },
+    {
+      "slug": "best-go-extensions",
+      "name": "Go",
+      "intro": "Combine Go tooling with an API client and container support when developing services.",
+      "ids": [
+        "golang.Go",
+        "humao.rest-client",
+        "rangav.vscode-thunder-client",
+        "ms-vscode-remote.remote-containers",
+        "ms-azuretools.vscode-containers"
+      ]
+    },
+    {
+      "slug": "best-ai-extensions",
+      "name": "AI coding assistants",
+      "intro": "Check model access, repository permissions and how proposed edits are reviewed before adopting an assistant.",
+      "ids": [
+        "GitHub.copilot-chat",
+        "GitHub.copilot",
+        "anthropic.claude-code",
+        "openai.chatgpt",
+        "TabNine.tabnine-vscode",
+        "saoudrizwan.claude-dev",
+        "Google.geminicodeassist",
+        "Continue.continue"
+      ]
+    },
+    {
+      "slug": "best-themes-extensions",
+      "name": "editor themes",
+      "intro": "Check contrast in diagnostics, comments and diffs using a file you work with every day.",
+      "ids": [
+        "GitHub.github-vscode-theme",
+        "zhuangtongfa.Material-theme",
+        "dracula-theme.theme-dracula",
+        "akamud.vscode-theme-onedark",
+        "Equinusocio.vsc-material-theme",
+        "teabyii.ayu"
+      ]
+    },
+    {
+      "slug": "best-icons-extensions",
+      "name": "file icons",
+      "intro": "Compare how easily each theme distinguishes folders, tests and language-specific files.",
+      "ids": [
+        "PKief.material-icon-theme",
+        "vscode-icons-team.vscode-icons",
+        "Equinusocio.vsc-material-theme-icons"
+      ]
+    },
+    {
+      "slug": "best-productivity-extensions",
+      "name": "productivity",
+      "intro": "Choose a tool for a repeated task such as switching projects or finding unfinished work.",
+      "ids": [
+        "christian-kohler.path-intellisense",
+        "streetsidesoftware.code-spell-checker",
+        "aaron-bond.better-comments",
+        "usernamehw.errorlens",
+        "Gruntfuggly.todo-tree",
+        "alefragnani.project-manager",
+        "alefragnani.Bookmarks"
+      ]
+    },
+    {
+      "slug": "best-git-extensions",
+      "name": "Git",
+      "intro": "Use history tools for tracing changes and pull request tools for review. These roles can complement each other.",
+      "ids": [
+        "eamodio.gitlens",
+        "GitHub.vscode-pull-request-github",
+        "donjayamanne.githistory",
+        "mhutchie.git-graph",
+        "GitHub.vscode-github-actions",
+        "codezombiech.gitignore",
+        "ziyasal.vscode-open-in-github"
+      ]
+    },
+    {
+      "slug": "best-beginners-extensions",
+      "name": "beginners",
+      "intro": "Start with a single tool for a frequent task. Add previews, spelling or formatting only as needed.",
+      "ids": [
+        "ritwickdey.LiveServer",
+        "esbenp.prettier-vscode",
+        "formulahendry.code-runner",
+        "christian-kohler.path-intellisense",
+        "streetsidesoftware.code-spell-checker",
+        "usernamehw.errorlens"
+      ]
+    },
+    {
+      "slug": "best-docker-extensions",
+      "name": "Docker",
+      "intro": "Separate image and container management from development inside a container. Check the runtime on your machine.",
+      "ids": [
+        "ms-azuretools.vscode-docker",
+        "ms-vscode-remote.remote-containers",
+        "ms-azuretools.vscode-containers",
+        "docker.docker"
+      ]
+    },
+    {
+      "slug": "best-data-science-extensions",
+      "name": "data science",
+      "intro": "Match notebook support to your interpreter and choose viewers for the formats your team shares.",
+      "ids": [
+        "ms-python.python",
+        "ms-toolsai.jupyter",
+        "ms-toolsai.jupyter-renderers",
+        "ms-python.vscode-python-envs",
+        "mechatroner.rainbow-csv",
+        "GrapeCity.gc-excelviewer",
+        "alexcvzz.vscode-sqlite"
+      ]
+    },
+    {
+      "slug": "best-vue-extensions",
+      "name": "Vue",
+      "intro": "Check the Vue version of the project before enabling a language service. Use one service at a time.",
+      "ids": [
+        "octref.vetur",
+        "Vue.volar",
+        "hollowtree.vue-snippets",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint"
+      ]
+    },
+    {
+      "slug": "best-angular-extensions",
+      "name": "Angular",
+      "intro": "Combine template diagnostics with snippets and consistent formatting for component files.",
+      "ids": [
+        "Angular.ng-template",
+        "johnpapa.Angular2",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint",
+        "ms-vscode.vscode-typescript-next"
+      ]
+    },
+    {
+      "slug": "best-markdown-extensions",
+      "name": "Markdown",
+      "intro": "Choose between editing shortcuts, style checks, diagrams and PDF export based on how you publish.",
+      "ids": [
+        "yzhang.markdown-all-in-one",
+        "DavidAnson.vscode-markdownlint",
+        "shd101wyy.markdown-preview-enhanced",
+        "bierner.markdown-mermaid",
+        "yzane.markdown-pdf"
+      ]
+    },
+    {
+      "slug": "best-sql-extensions",
+      "name": "SQL",
+      "intro": "Check supported database engines and driver requirements before configuring connections.",
+      "ids": [
+        "ms-mssql.mssql",
+        "mtxr.sqltools",
+        "ms-mssql.sql-database-projects-vscode",
+        "alexcvzz.vscode-sqlite",
+        "qwtel.sqlite-viewer"
+      ]
+    },
+    {
+      "slug": "best-remote-extensions",
+      "name": "remote development",
+      "intro": "Choose by where your files live, whether on an SSH host, inside a container or in WSL.",
+      "ids": [
+        "ms-vscode-remote.remote-containers",
+        "ms-vscode-remote.remote-wsl",
+        "ms-vscode-remote.remote-ssh",
+        "ms-vscode-remote.remote-ssh-edit",
+        "ms-vscode.remote-explorer",
+        "ms-vscode.remote-server",
+        "ms-vscode-remote.vscode-remote-extensionpack",
+        "GitHub.codespaces"
+      ]
+    },
+    {
+      "slug": "best-testing-extensions",
+      "name": "test automation",
+      "intro": "Start with the test runner already configured in your project and look for individual test debugging.",
+      "ids": [
+        "vscjava.vscode-java-test",
+        "hbenl.vscode-test-explorer",
+        "Orta.vscode-jest",
+        "firsttris.vscode-jest-runner",
+        "vitest.explorer"
+      ]
+    },
+    {
+      "slug": "best-flutter-extensions",
+      "name": "Flutter",
+      "intro": "Install the Dart and Flutter tools together and check device support before adding debugging helpers.",
+      "ids": [
+        "Dart-Code.dart-code",
+        "Dart-Code.flutter",
+        "alexisvt.flutter-snippets",
+        "Nash.awesome-flutter-snippets"
+      ]
+    },
+    {
+      "slug": "best-csharp-extensions",
+      "name": "C#",
+      "intro": "Match the project system and runtime to your solution before enabling additional completion tools.",
+      "ids": [
+        "ms-dotnettools.csharp",
+        "ms-dotnettools.vscode-dotnet-runtime",
+        "ms-dotnettools.csdevkit",
+        "ms-dotnettools.vscodeintellicode-csharp"
+      ]
+    },
+    {
+      "slug": "best-jupyter-extensions",
+      "name": "Jupyter notebooks",
+      "intro": "Add renderers for rich output and keep slide and tagging tools for notebooks you publish.",
+      "ids": [
+        "ms-toolsai.jupyter",
+        "ms-toolsai.jupyter-keymap",
+        "ms-toolsai.jupyter-renderers",
+        "ms-toolsai.vscode-jupyter-cell-tags",
+        "ms-toolsai.vscode-jupyter-slideshow",
+        "ms-python.vscode-python-envs"
+      ]
+    },
+    {
+      "slug": "best-html-extensions",
+      "name": "HTML",
+      "intro": "Look for paired tag editing and local previews that match your browser workflow.",
+      "ids": [
+        "ritwickdey.LiveServer",
+        "ecmel.vscode-html-css",
+        "formulahendry.auto-rename-tag",
+        "formulahendry.auto-close-tag",
+        "ms-vscode.live-server",
+        "abusaidm.html-snippets",
+        "sidthesloth.html5-boilerplate"
+      ]
+    },
+    {
+      "slug": "best-css-extensions",
+      "name": "CSS",
+      "intro": "Choose class completion for markup or selector navigation for maintaining large stylesheets.",
+      "ids": [
+        "ecmel.vscode-html-css",
+        "bradlc.vscode-tailwindcss",
+        "Zignd.html-css-class-completion",
+        "naumovs.color-highlight",
+        "pranaygp.vscode-css-peek"
+      ]
+    },
+    {
+      "slug": "best-api-extensions",
+      "name": "API development",
+      "intro": "Decide whether to keep HTTP requests alongside code or use a graphical client. Keep credentials out of shared files.",
+      "ids": [
+        "humao.rest-client",
+        "rangav.vscode-thunder-client",
+        "mikestead.dotenv",
+        "redhat.vscode-yaml"
+      ]
+    },
+    {
+      "slug": "best-azure-extensions",
+      "name": "Azure",
+      "intro": "Match tools to resource browsing, serverless functions and repository workflows.",
+      "ids": [
+        "ms-azuretools.vscode-azureresourcegroups",
+        "ms-azuretools.vscode-azurefunctions",
+        "ms-vscode.azure-repos"
+      ]
+    },
+    {
+      "slug": "best-spring-extensions",
+      "name": "Spring Boot",
+      "intro": "Cover project creation, Java editing and service management separately.",
+      "ids": [
+        "redhat.java",
+        "vscjava.vscode-spring-initializr",
+        "vmware.vscode-spring-boot",
+        "vscjava.vscode-spring-boot-dashboard",
+        "vmware.vscode-boot-dev-pack"
+      ]
+    },
+    {
+      "slug": "best-javascript-testing-extensions",
+      "name": "JavaScript testing",
+      "intro": "Check whether your project runs Jest or Vitest before choosing editor integration.",
+      "ids": [
+        "Orta.vscode-jest",
+        "firsttris.vscode-jest-runner",
+        "vitest.explorer"
+      ]
+    },
+    {
+      "slug": "best-python-formatting-extensions",
+      "name": "Python formatting",
+      "intro": "Pick one formatter for save actions and check how imports are sorted in CI.",
+      "ids": [
+        "ms-python.isort",
+        "ms-python.autopep8",
+        "ms-python.black-formatter",
+        "charliermarsh.ruff"
+      ]
+    },
+    {
+      "slug": "best-github-extensions",
+      "name": "GitHub",
+      "intro": "Choose by task, from reviewing pull requests to checking workflows or working in a codespace.",
+      "ids": [
+        "GitHub.vscode-pull-request-github",
+        "GitHub.vscode-github-actions",
+        "GitHub.codespaces",
+        "GitHub.remotehub",
+        "ziyasal.vscode-open-in-github"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "slug": "prettier-vs-biome",
+      "ids": [
+        "esbenp.prettier-vscode",
+        "biomejs.biome"
+      ],
+      "note": "Prefer Prettier for a repository with an existing Prettier configuration. Try Biome when the project uses its combined lint and format rules."
+    },
+    {
+      "slug": "eslint-vs-biome",
+      "ids": [
+        "dbaeumer.vscode-eslint",
+        "biomejs.biome"
+      ],
+      "note": "Check the ESLint plugins your project depends on before moving rules to Biome."
+    },
+    {
+      "slug": "github-copilot-vs-continue",
+      "ids": [
+        "GitHub.copilot",
+        "Continue.continue"
+      ],
+      "note": "Compare the GitHub account workflow with the model configuration your team wants in Continue."
+    },
+    {
+      "slug": "ruff-vs-pylint",
+      "ids": [
+        "charliermarsh.ruff",
+        "ms-python.pylint"
+      ],
+      "note": "Check your required Pylint diagnostics against Ruff rules before switching the CI linter."
+    },
+    {
+      "slug": "gitlens-vs-git-graph",
+      "ids": [
+        "eamodio.gitlens",
+        "mhutchie.git-graph"
+      ],
+      "note": "Choose GitLens for line history and Git Graph for following branches visually."
+    },
+    {
+      "slug": "material-icon-theme-vs-vscode-icons",
+      "ids": [
+        "PKief.material-icon-theme",
+        "vscode-icons-team.vscode-icons"
+      ],
+      "note": "Try each on a large project tree and check recognition of test files and custom folder names."
+    },
+    {
+      "slug": "black-vs-ruff",
+      "ids": [
+        "ms-python.black-formatter",
+        "charliermarsh.ruff"
+      ],
+      "note": "Use Black for a Black-enforced project. Test Ruff formatting on a small diff before adopting its lint and format workflow."
+    },
+    {
+      "slug": "claude-code-vs-github-copilot",
+      "ids": [
+        "anthropic.claude-code",
+        "GitHub.copilot"
+      ],
+      "note": "Compare edit approvals and account access for Claude Code with the GitHub workflow."
+    },
+    {
+      "slug": "ruff-vs-flake8",
+      "ids": [
+        "charliermarsh.ruff",
+        "ms-python.flake8"
+      ],
+      "note": "Audit Flake8 plugins before consolidating checks into Ruff."
+    },
+    {
+      "slug": "black-vs-autopep8",
+      "ids": [
+        "ms-python.black-formatter",
+        "ms-python.autopep8"
+      ],
+      "note": "Choose Black for uniform layout or autopep8 for targeted style corrections."
+    },
+    {
+      "slug": "pylint-vs-flake8",
+      "ids": [
+        "ms-python.pylint",
+        "ms-python.flake8"
+      ],
+      "note": "Compare diagnostic coverage and plugin requirements against the checks in your Python pipeline."
+    },
+    {
+      "slug": "python-vs-pylance",
+      "ids": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "note": "Use Python for interpreter workflows and Pylance for language analysis. They work together."
+    },
+    {
+      "slug": "prettier-vs-eslint",
+      "ids": [
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint"
+      ],
+      "note": "Use Prettier for layout and ESLint for diagnostics. Disable conflicting style rules when using both."
+    },
+    {
+      "slug": "gitlens-vs-git-history",
+      "ids": [
+        "eamodio.gitlens",
+        "donjayamanne.githistory"
+      ],
+      "note": "Compare inline authorship with a dedicated history browser for tracing a regression."
+    },
+    {
+      "slug": "gitlens-vs-github-pull-requests",
+      "ids": [
+        "eamodio.gitlens",
+        "GitHub.vscode-pull-request-github"
+      ],
+      "note": "Choose local code history for investigating changes and GitHub review tools for discussing a pull request."
+    },
+    {
+      "slug": "git-graph-vs-git-history",
+      "ids": [
+        "mhutchie.git-graph",
+        "donjayamanne.githistory"
+      ],
+      "note": "Try tracing a merge visually and then finding a specific file change to decide which view fits."
+    },
+    {
+      "slug": "remote-ssh-vs-dev-containers",
+      "ids": [
+        "ms-vscode-remote.remote-ssh",
+        "ms-vscode-remote.remote-containers"
+      ],
+      "note": "Use SSH for a remote machine and a dev container for a reproducible environment."
+    },
+    {
+      "slug": "wsl-vs-dev-containers",
+      "ids": [
+        "ms-vscode-remote.remote-wsl",
+        "ms-vscode-remote.remote-containers"
+      ],
+      "note": "Choose WSL for a local Linux environment on Windows or a container for a project-specific image."
+    },
+    {
+      "slug": "wsl-vs-remote-ssh",
+      "ids": [
+        "ms-vscode-remote.remote-wsl",
+        "ms-vscode-remote.remote-ssh"
+      ],
+      "note": "Choose WSL for local Linux tools and SSH for a separate host."
+    },
+    {
+      "slug": "codespaces-vs-dev-containers",
+      "ids": [
+        "GitHub.codespaces",
+        "ms-vscode-remote.remote-containers"
+      ],
+      "note": "Compare hosted development with running your own container environment."
+    },
+    {
+      "slug": "live-server-vs-live-preview",
+      "ids": [
+        "ritwickdey.LiveServer",
+        "ms-vscode.live-server"
+      ],
+      "note": "Test browser refresh and in-editor preview against your local development workflow."
+    },
+    {
+      "slug": "rest-client-vs-thunder-client",
+      "ids": [
+        "humao.rest-client",
+        "rangav.vscode-thunder-client"
+      ],
+      "note": "Prefer text requests for version control or a graphical client for interactive exploration."
+    },
+    {
+      "slug": "vetur-vs-volar",
+      "ids": [
+        "octref.vetur",
+        "Vue.volar"
+      ],
+      "note": "Check the Vue generation and TypeScript setup documented by your project before enabling either service."
+    },
+    {
+      "slug": "cpptools-vs-clangd",
+      "ids": [
+        "ms-vscode.cpptools",
+        "llvm-vs-code-extensions.vscode-clangd"
+      ],
+      "note": "Compare debugger integration and support for your compilation database."
+    },
+    {
+      "slug": "cmake-vs-cmake-tools",
+      "ids": [
+        "twxs.cmake",
+        "ms-vscode.cmake-tools"
+      ],
+      "note": "Choose language support for editing build files or CMake Tools for configuring and running builds."
+    },
+    {
+      "slug": "maven-vs-gradle",
+      "ids": [
+        "vscjava.vscode-maven",
+        "vscjava.vscode-gradle"
+      ],
+      "note": "Follow the build files in the repository, using Maven for a pom.xml or Gradle for a Gradle build."
+    },
+    {
+      "slug": "java-vs-java-extension-pack",
+      "ids": [
+        "redhat.java",
+        "vscjava.vscode-java-pack"
+      ],
+      "note": "Start with language support for editing or use the pack for debugging and testing tools too."
+    },
+    {
+      "slug": "csharp-vs-csharp-dev-kit",
+      "ids": [
+        "ms-dotnettools.csharp",
+        "ms-dotnettools.csdevkit"
+      ],
+      "note": "Check whether solution management and test discovery justify adding the Dev Kit to the C# extension."
+    },
+    {
+      "slug": "dart-vs-flutter",
+      "ids": [
+        "Dart-Code.dart-code",
+        "Dart-Code.flutter"
+      ],
+      "note": "Choose Dart for a command-line package and add Flutter for device and widget workflows."
+    },
+    {
+      "slug": "markdown-all-in-one-vs-preview-enhanced",
+      "ids": [
+        "yzhang.markdown-all-in-one",
+        "shd101wyy.markdown-preview-enhanced"
+      ],
+      "note": "Prioritize writing shortcuts for frequent editing or rich previews for publishing."
+    },
+    {
+      "slug": "markdownlint-vs-markdown-all-in-one",
+      "ids": [
+        "DavidAnson.vscode-markdownlint",
+        "yzhang.markdown-all-in-one"
+      ],
+      "note": "Use linting for repository style checks and editing shortcuts for writing."
+    },
+    {
+      "slug": "sqlite-vs-sqlite-viewer",
+      "ids": [
+        "alexcvzz.vscode-sqlite",
+        "qwtel.sqlite-viewer"
+      ],
+      "note": "Check whether you need SQL queries or quick inspection of a local database file."
+    },
+    {
+      "slug": "sqltools-vs-mssql",
+      "ids": [
+        "mtxr.sqltools",
+        "ms-mssql.mssql"
+      ],
+      "note": "Check the driver for your database or choose tooling dedicated to SQL Server."
+    },
+    {
+      "slug": "jest-vs-vitest",
+      "ids": [
+        "Orta.vscode-jest",
+        "vitest.explorer"
+      ],
+      "note": "Match the editor runner to the test framework in package.json."
+    },
+    {
+      "slug": "jest-vs-jest-runner",
+      "ids": [
+        "Orta.vscode-jest",
+        "firsttris.vscode-jest-runner"
+      ],
+      "note": "Compare continuous feedback with launching a specific test at the cursor."
+    },
+    {
+      "slug": "todo-tree-vs-todo-highlight",
+      "ids": [
+        "Gruntfuggly.todo-tree",
+        "wayou.vscode-todo-highlight"
+      ],
+      "note": "Choose a workspace task list or inline highlighting for comments in the current editor."
+    },
+    {
+      "slug": "auto-close-tag-vs-auto-rename-tag",
+      "ids": [
+        "formulahendry.auto-close-tag",
+        "formulahendry.auto-rename-tag"
+      ],
+      "note": "Closing a new element and renaming a tag pair solve different editing tasks."
+    },
+    {
+      "slug": "css-peek-vs-css-class-completion",
+      "ids": [
+        "pranaygp.vscode-css-peek",
+        "Zignd.html-css-class-completion"
+      ],
+      "note": "Choose selector navigation for investigating styles or class completion for writing markup."
+    },
+    {
+      "slug": "dracula-vs-one-dark",
+      "ids": [
+        "dracula-theme.theme-dracula",
+        "akamud.vscode-theme-onedark"
+      ],
+      "note": "Compare warning contrast and syntax colors in a representative source file."
+    },
+    {
+      "slug": "github-theme-vs-dracula",
+      "ids": [
+        "GitHub.github-vscode-theme",
+        "dracula-theme.theme-dracula"
+      ],
+      "note": "Check the GitHub palette against Dracula in both source files and the terminal."
+    },
+    {
+      "slug": "copilot-vs-tabnine",
+      "ids": [
+        "GitHub.copilot",
+        "TabNine.tabnine-vscode"
+      ],
+      "note": "Check completion behavior and organizational data controls with your account."
+    },
+    {
+      "slug": "copilot-vs-gemini",
+      "ids": [
+        "GitHub.copilot",
+        "Google.geminicodeassist"
+      ],
+      "note": "Compare the accounts and model access available to your team before evaluating suggestions."
+    },
+    {
+      "slug": "claude-code-vs-codex",
+      "ids": [
+        "anthropic.claude-code",
+        "openai.chatgpt"
+      ],
+      "note": "Try the same small refactor and compare how each tool presents edits for review."
+    },
+    {
+      "slug": "cline-vs-continue",
+      "ids": [
+        "saoudrizwan.claude-dev",
+        "Continue.continue"
+      ],
+      "note": "Compare the edit approval workflow and available model providers for a repository task."
+    },
+    {
+      "slug": "cline-vs-claude-code",
+      "ids": [
+        "saoudrizwan.claude-dev",
+        "anthropic.claude-code"
+      ],
+      "note": "Check tool permissions and how you can inspect proposed shell commands before execution."
+    },
+    {
+      "slug": "jupyter-vs-python",
+      "ids": [
+        "ms-toolsai.jupyter",
+        "ms-python.python"
+      ],
+      "note": "Add Jupyter for cell execution and rich output alongside Python interpreter support."
+    },
+    {
+      "slug": "docker-vs-container-tools",
+      "ids": [
+        "docker.docker",
+        "ms-azuretools.vscode-containers"
+      ],
+      "note": "Check runtime support and how you prefer to browse images and running containers."
+    },
+    {
+      "slug": "azure-vs-aws-toolkit",
+      "ids": [
+        "ms-azuretools.vscode-azureresourcegroups",
+        "AmazonWebServices.aws-toolkit-vscode"
+      ],
+      "note": "Match the provider to your deployment target and the resources you manage."
+    },
+    {
+      "slug": "intelephense-vs-php-tools",
+      "ids": [
+        "bmewburn.vscode-intelephense-client",
+        "DEVSENSE.phptools-vscode"
+      ],
+      "note": "Compare completion, navigation and debug integration on your project before selecting a PHP service."
+    },
+    {
+      "slug": "code-runner-vs-live-server",
+      "ids": [
+        "formulahendry.code-runner",
+        "ritwickdey.LiveServer"
+      ],
+      "note": "Choose Code Runner for executing a script or Live Server for previewing a web page."
+    }
+  ]
+}

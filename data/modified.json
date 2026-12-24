@@ -1,0 +1,4490 @@
+{
+  "/": {
+    "hash": "3d10d9450c927ac122a7e02d",
+    "date": "2026-12-24"
+  },
+  "/best/most-installed-extensions": {
+    "hash": "6c8f788d0619b456218121e1",
+    "date": "2026-12-24"
+  },
+  "/best/trending-extensions-this-week": {
+    "hash": "325090f6b6751219f127b13a",
+    "date": "2026-12-24"
+  },
+  "/best/recently-updated-extensions": {
+    "hash": "57245c5f9c59227728420772",
+    "date": "2026-12-24"
+  },
+  "/best/top-rated-extensions": {
+    "hash": "00fe353eef7dd8824fb5cbe8",
+    "date": "2026-12-24"
+  },
+  "/best/best-java-extensions": {
+    "hash": "db48651c3062f01aaab48f58",
+    "date": "2026-12-24"
+  },
+  "/best/best-yaml-extensions": {
+    "hash": "c3da79a62d748c7b7a0d7e90",
+    "date": "2026-12-24"
+  },
+  "/best/best-linter-extensions": {
+    "hash": "1ad918f03dffdc6fe2a278f1",
+    "date": "2026-12-24"
+  },
+  "/best/best-formatter-extensions": {
+    "hash": "eff33cc3bcc71b0ea2088871",
+    "date": "2026-12-24"
+  },
+  "/best/best-python-extensions": {
+    "hash": "ccceeb105eb52c4daf63f11b",
+    "date": "2026-12-24"
+  },
+  "/best/best-web-development-extensions": {
+    "hash": "bb0e10c0606ef22f2f5d804d",
+    "date": "2026-12-24"
+  },
+  "/best/best-react-extensions": {
+    "hash": "832d5fde77fa00e945a6d64e",
+    "date": "2026-12-24"
+  },
+  "/best/best-javascript-extensions": {
+    "hash": "9fcdcf7b4fe1aa96f281e0e1",
+    "date": "2026-12-24"
+  },
+  "/best/best-typescript-extensions": {
+    "hash": "d934e9ecb447a87795979713",
+    "date": "2026-12-24"
+  },
+  "/best/best-cpp-extensions": {
+    "hash": "e28ce1d44b984876801dda32",
+    "date": "2026-12-24"
+  },
+  "/best/best-php-extensions": {
+    "hash": "d1f6e7b34df6b1e5d9fd88e0",
+    "date": "2026-12-24"
+  },
+  "/best/best-rust-extensions": {
+    "hash": "733460b01dcf83c2db6ee52f",
+    "date": "2026-12-24"
+  },
+  "/best/best-go-extensions": {
+    "hash": "f666a9cf07794ccdf20160cc",
+    "date": "2026-12-24"
+  },
+  "/best/best-ai-extensions": {
+    "hash": "2fb098ac5f33b037daa7fb30",
+    "date": "2026-12-24"
+  },
+  "/best/best-themes-extensions": {
+    "hash": "4f619b9d1bce571b4128bdb9",
+    "date": "2026-12-24"
+  },
+  "/best/best-icons-extensions": {
+    "hash": "8d85e3f894a8d9c03cedd915",
+    "date": "2026-12-24"
+  },
+  "/best/best-productivity-extensions": {
+    "hash": "f661df82f9244ae780bb90e7",
+    "date": "2026-12-24"
+  },
+  "/best/best-git-extensions": {
+    "hash": "e712cbc47c10566c1307d43a",
+    "date": "2026-12-24"
+  },
+  "/best/best-beginners-extensions": {
+    "hash": "1e3f93c8d501dc73ab0e7ef6",
+    "date": "2026-12-24"
+  },
+  "/best/best-docker-extensions": {
+    "hash": "75d4066d8c634468fa24525b",
+    "date": "2026-12-24"
+  },
+  "/best/best-data-science-extensions": {
+    "hash": "3d2d6da57a411b6800652be4",
+    "date": "2026-12-24"
+  },
+  "/best/best-vue-extensions": {
+    "hash": "28c3dbabaa61cfc76888e4dc",
+    "date": "2026-12-24"
+  },
+  "/best/best-angular-extensions": {
+    "hash": "98d4d70c7f3aa865030524fa",
+    "date": "2026-12-24"
+  },
+  "/best/best-markdown-extensions": {
+    "hash": "d34da682e78c4f76aa07a63e",
+    "date": "2026-12-24"
+  },
+  "/best/best-sql-extensions": {
+    "hash": "27fbd72281d00f85a1916df7",
+    "date": "2026-12-24"
+  },
+  "/best/best-remote-extensions": {
+    "hash": "b62b4956ea20abad92e6072c",
+    "date": "2026-12-24"
+  },
+  "/best/best-testing-extensions": {
+    "hash": "76e16aa5597e1ad831ab7945",
+    "date": "2026-12-24"
+  },
+  "/best/best-flutter-extensions": {
+    "hash": "0a382ef76da5987fe012fa76",
+    "date": "2026-12-24"
+  },
+  "/best/best-csharp-extensions": {
+    "hash": "f00ab650ddca8c42b2e5e7a3",
+    "date": "2026-12-24"
+  },
+  "/best/best-jupyter-extensions": {
+    "hash": "6d398e70694bc96eea35d143",
+    "date": "2026-12-24"
+  },
+  "/best/best-html-extensions": {
+    "hash": "26b534060024a2a4b01a761e",
+    "date": "2026-12-24"
+  },
+  "/best/best-css-extensions": {
+    "hash": "26eca5a0ef6fb37ebbe42cb7",
+    "date": "2026-12-24"
+  },
+  "/best/best-api-extensions": {
+    "hash": "7ee693da01ad06225820c28a",
+    "date": "2026-12-24"
+  },
+  "/best/best-azure-extensions": {
+    "hash": "66202c72ae6ea38dceedc3da",
+    "date": "2026-12-24"
+  },
+  "/best/best-spring-extensions": {
+    "hash": "76b42260aec9ed7a97c6905a",
+    "date": "2026-12-24"
+  },
+  "/best/best-javascript-testing-extensions": {
+    "hash": "a832c997ffe92306fbe0948b",
+    "date": "2026-12-24"
+  },
+  "/best/best-python-formatting-extensions": {
+    "hash": "5d53be050df726c6911e6c0b",
+    "date": "2026-12-24"
+  },
+  "/best/best-github-extensions": {
+    "hash": "2af34828a5c31db548dca5bc",
+    "date": "2026-12-24"
+  },
+  "/category/programming-languages": {
+    "hash": "8540706c6b47893df2407b91",
+    "date": "2026-12-24"
+  },
+  "/category/debuggers": {
+    "hash": "447d01312fe7d4063d43f738",
+    "date": "2026-12-24"
+  },
+  "/category/data-science": {
+    "hash": "e32da52180475db065b7ab2a",
+    "date": "2026-12-24"
+  },
+  "/category/machine-learning": {
+    "hash": "21ed0c5f9fbdcb30d45ccce4",
+    "date": "2026-12-24"
+  },
+  "/category/extension-packs": {
+    "hash": "882cc097a9a2f8e62dbcf872",
+    "date": "2026-12-24"
+  },
+  "/category/visualization": {
+    "hash": "f690014a81e41fc977556549",
+    "date": "2026-12-24"
+  },
+  "/category/notebooks": {
+    "hash": "402fb3acc5e9fc94e499bf06",
+    "date": "2026-12-24"
+  },
+  "/category/snippets": {
+    "hash": "d2f81e9f69442c9ce834b931",
+    "date": "2026-12-24"
+  },
+  "/category/linters": {
+    "hash": "690608ebfef66518fae15c88",
+    "date": "2026-12-24"
+  },
+  "/category/formatters": {
+    "hash": "8d7be551f60002f820335e67",
+    "date": "2026-12-24"
+  },
+  "/category/other": {
+    "hash": "86237b8442187050930c32f9",
+    "date": "2026-12-24"
+  },
+  "/category/ai": {
+    "hash": "060b4b9ec99d11d2b052657b",
+    "date": "2026-12-24"
+  },
+  "/category/chat": {
+    "hash": "ae71b3c2060fccece14b58e7",
+    "date": "2026-12-24"
+  },
+  "/category/themes": {
+    "hash": "6a399450279443543a08b8f1",
+    "date": "2026-12-24"
+  },
+  "/category/language-packs": {
+    "hash": "714e717df68c6cb1d1d440ea",
+    "date": "2026-12-24"
+  },
+  "/category/scm-providers": {
+    "hash": "2837c1d678d92e6bf8c0f85e",
+    "date": "2026-12-24"
+  },
+  "/category/testing": {
+    "hash": "5961bffff183c644f70ef1f3",
+    "date": "2026-12-24"
+  },
+  "/category/education": {
+    "hash": "a5af7eed71bf98b7905b34a3",
+    "date": "2026-12-24"
+  },
+  "/category/azure": {
+    "hash": "273bf0726e1ff04c68fae921",
+    "date": "2026-12-24"
+  },
+  "/category/keymaps": {
+    "hash": "c6cb80da368dbe261f21752d",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-python": {
+    "hash": "0f0707efe68359e8018a9205",
+    "date": "2026-12-24"
+  },
+  "/publisher/Microsoft": {
+    "hash": "9505c2b6e0c221f14b27598f",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-toolsai": {
+    "hash": "0b7b3d006250c873fd391fd1",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-vscode": {
+    "hash": "d8d6b196083bb9653dcc11f1",
+    "date": "2026-12-24"
+  },
+  "/publisher/ritwickdey": {
+    "hash": "f079bfc833394d5e4018c62d",
+    "date": "2026-12-24"
+  },
+  "/publisher/GitHub": {
+    "hash": "e4d155fbbe646e36c680c931",
+    "date": "2026-12-24"
+  },
+  "/publisher/esbenp": {
+    "hash": "13b3ac767ad4ef6311ff98f5",
+    "date": "2026-12-24"
+  },
+  "/publisher/VisualStudioExptTeam": {
+    "hash": "84a0aa676f22aa25b004c749",
+    "date": "2026-12-24"
+  },
+  "/publisher/redhat": {
+    "hash": "c919bf30a491541e8b5faa02",
+    "date": "2026-12-24"
+  },
+  "/publisher/MS-CEINTL": {
+    "hash": "9b9c4892c6c1a53aeb2068aa",
+    "date": "2026-12-24"
+  },
+  "/publisher/vscjava": {
+    "hash": "93b7a79e37ac60bd3320a558",
+    "date": "2026-12-24"
+  },
+  "/publisher/eamodio": {
+    "hash": "824a44b6e1660f34062011fb",
+    "date": "2026-12-24"
+  },
+  "/publisher/dbaeumer": {
+    "hash": "fb6527599f52d149066e19c5",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-azuretools": {
+    "hash": "56d28a3f3f850da4ad0ad838",
+    "date": "2026-12-24"
+  },
+  "/publisher/twxs": {
+    "hash": "59ddd9e7c60e54f9a0412194",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-dotnettools": {
+    "hash": "1295515485a058be2c2338c2",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-vscode-remote": {
+    "hash": "ff0d50a6dd566e023e0e7dfa",
+    "date": "2026-12-24"
+  },
+  "/publisher/formulahendry": {
+    "hash": "2cc8dee2390e325a34cf2171",
+    "date": "2026-12-24"
+  },
+  "/publisher/PKief": {
+    "hash": "7444fd47d601256d30c504b8",
+    "date": "2026-12-24"
+  },
+  "/publisher/anthropic": {
+    "hash": "bc0bdb9aed0c111514bf90f9",
+    "date": "2026-12-24"
+  },
+  "/publisher/ecmel": {
+    "hash": "772de9d05e69fab85ff2d3a9",
+    "date": "2026-12-24"
+  },
+  "/publisher/mechatroner": {
+    "hash": "bef524278c4533ed31257ce8",
+    "date": "2026-12-24"
+  },
+  "/publisher/vscode-icons-team": {
+    "hash": "4288ab051ac6f8f9859daf7f",
+    "date": "2026-12-24"
+  },
+  "/publisher/MS-vsliveshare": {
+    "hash": "19e6c474608d658f8cd8e614",
+    "date": "2026-12-24"
+  },
+  "/publisher/WakaTime": {
+    "hash": "b3d247d5292f08dec548823d",
+    "date": "2026-12-24"
+  },
+  "/publisher/xabikos": {
+    "hash": "3c6d504d58e5d252fa728f05",
+    "date": "2026-12-24"
+  },
+  "/publisher/golang": {
+    "hash": "c20cc1256b7e5d76af665edd",
+    "date": "2026-12-24"
+  },
+  "/publisher/christian-kohler": {
+    "hash": "dd6647e0fbe1405301ce8ef5",
+    "date": "2026-12-24"
+  },
+  "/publisher/KevinRose": {
+    "hash": "ba7055d5b4907db08d66e89d",
+    "date": "2026-12-24"
+  },
+  "/publisher/streetsidesoftware": {
+    "hash": "7874010d088fa83033985fe9",
+    "date": "2026-12-24"
+  },
+  "/publisher/batisteo": {
+    "hash": "5fc68b215028295dda2800b6",
+    "date": "2026-12-24"
+  },
+  "/publisher/bmewburn": {
+    "hash": "b4c56afd18035814953e2f12",
+    "date": "2026-12-24"
+  },
+  "/publisher/njpwerner": {
+    "hash": "15121eb510823fde05609f8d",
+    "date": "2026-12-24"
+  },
+  "/publisher/openai": {
+    "hash": "474407855100d351fc4d0014",
+    "date": "2026-12-24"
+  },
+  "/publisher/dsznajder": {
+    "hash": "2f117595c6c8f1579cf291e3",
+    "date": "2026-12-24"
+  },
+  "/publisher/donjayamanne": {
+    "hash": "279a5f639e93718fbebfa0f2",
+    "date": "2026-12-24"
+  },
+  "/publisher/Dart-Code": {
+    "hash": "95aa90ea24ea4b5535282cd4",
+    "date": "2026-12-24"
+  },
+  "/publisher/wholroyd": {
+    "hash": "95f53bbf4d47f96e52d92f7b",
+    "date": "2026-12-24"
+  },
+  "/publisher/mhutchie": {
+    "hash": "60c01b0efbd1dff56529cba2",
+    "date": "2026-12-24"
+  },
+  "/publisher/xdebug": {
+    "hash": "190dc120964ce31affb96e94",
+    "date": "2026-12-24"
+  },
+  "/publisher/octref": {
+    "hash": "e315dfd66c4cdc0788c3abdc",
+    "date": "2026-12-24"
+  },
+  "/publisher/EditorConfig": {
+    "hash": "3837d3e11e7cc9439e4b5736",
+    "date": "2026-12-24"
+  },
+  "/publisher/yzhang": {
+    "hash": "22a32b67447fcf2fa5946c09",
+    "date": "2026-12-24"
+  },
+  "/publisher/bradlc": {
+    "hash": "c8e07e306903f9e7651d761c",
+    "date": "2026-12-24"
+  },
+  "/publisher/tomoki1207": {
+    "hash": "9e3797e5ec0c675f7d8fd9cb",
+    "date": "2026-12-24"
+  },
+  "/publisher/oderwat": {
+    "hash": "67e83336571bd493d1e71096",
+    "date": "2026-12-24"
+  },
+  "/publisher/techer": {
+    "hash": "3b734f7aa30d20b83bd50399",
+    "date": "2026-12-24"
+  },
+  "/publisher/zhuangtongfa": {
+    "hash": "214162e0e6d5626062fd755f",
+    "date": "2026-12-24"
+  },
+  "/publisher/jeff-hykin": {
+    "hash": "92ffccc6db9ab674ebfc5ff7",
+    "date": "2026-12-24"
+  },
+  "/publisher/DavidAnson": {
+    "hash": "dac16bdcd11641d5ca652e27",
+    "date": "2026-12-24"
+  },
+  "/publisher/cschlosser": {
+    "hash": "7f6fc1dff485eba5493b252a",
+    "date": "2026-12-24"
+  },
+  "/publisher/abusaidm": {
+    "hash": "2d4211131a8dabff075d04cc",
+    "date": "2026-12-24"
+  },
+  "/publisher/vadimcn": {
+    "hash": "d766616f37b2fb49c8ef7342",
+    "date": "2026-12-24"
+  },
+  "/publisher/dracula-theme": {
+    "hash": "4d8b35e998c1d4af77a6875d",
+    "date": "2026-12-24"
+  },
+  "/publisher/msjsdiag": {
+    "hash": "b535da3a18a3db14f9561bda",
+    "date": "2026-12-24"
+  },
+  "/publisher/aaron-bond": {
+    "hash": "676c27b41a850d336a06791b",
+    "date": "2026-12-24"
+  },
+  "/publisher/shd101wyy": {
+    "hash": "089648c18c293c3128fee236",
+    "date": "2026-12-24"
+  },
+  "/publisher/HookyQR": {
+    "hash": "ca2e06cf94fb3053c2e6da52",
+    "date": "2026-12-24"
+  },
+  "/publisher/usernamehw": {
+    "hash": "2115c05499b6bf1c50bb7c79",
+    "date": "2026-12-24"
+  },
+  "/publisher/Vue": {
+    "hash": "924a86a266985737d6df249c",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-mssql": {
+    "hash": "90e5e0c22e61c646e86d99dd",
+    "date": "2026-12-24"
+  },
+  "/publisher/Zignd": {
+    "hash": "ebcd3f78e1a578057e8fc163",
+    "date": "2026-12-24"
+  },
+  "/publisher/Angular": {
+    "hash": "2f7a7e5c36ca4796d4d42caa",
+    "date": "2026-12-24"
+  },
+  "/publisher/naumovs": {
+    "hash": "59515be54a76d2d94d12ef7f",
+    "date": "2026-12-24"
+  },
+  "/publisher/TabNine": {
+    "hash": "3f39141024b1710cdca85928",
+    "date": "2026-12-24"
+  },
+  "/publisher/vscodevim": {
+    "hash": "bdf0d5171e2a23b8dd4c12f4",
+    "date": "2026-12-24"
+  },
+  "/publisher/mikestead": {
+    "hash": "0ea9110af6ae488c4aba6272",
+    "date": "2026-12-24"
+  },
+  "/publisher/DotJoshJohnson": {
+    "hash": "e56f23d31c420fdb3fef5a9e",
+    "date": "2026-12-24"
+  },
+  "/publisher/pranaygp": {
+    "hash": "a8aa8853d8e39f17f02a9c10",
+    "date": "2026-12-24"
+  },
+  "/publisher/Gruntfuggly": {
+    "hash": "439c64b9a637439eef49f0ad",
+    "date": "2026-12-24"
+  },
+  "/publisher/humao": {
+    "hash": "b7a17831bce00713ba45e2b8",
+    "date": "2026-12-24"
+  },
+  "/publisher/CoenraadS": {
+    "hash": "9001c543b783ae0c1b83feab",
+    "date": "2026-12-24"
+  },
+  "/publisher/rangav": {
+    "hash": "7b426419d444149a7d839a41",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-kubernetes-tools": {
+    "hash": "fa1b6f41495136d07e252460",
+    "date": "2026-12-24"
+  },
+  "/publisher/alefragnani": {
+    "hash": "de24066c8200ed1ddbf7957a",
+    "date": "2026-12-24"
+  },
+  "/publisher/eg2": {
+    "hash": "2e1a494ac2e0e9519d4b8e2d",
+    "date": "2026-12-24"
+  },
+  "/publisher/platformio": {
+    "hash": "50b21905173b349207dd2d28",
+    "date": "2026-12-24"
+  },
+  "/publisher/franneck94": {
+    "hash": "6ed1ebf030587717bf179d28",
+    "date": "2026-12-24"
+  },
+  "/publisher/akamud": {
+    "hash": "626492eb917f4e2d67ca9afc",
+    "date": "2026-12-24"
+  },
+  "/publisher/mtxr": {
+    "hash": "0947497fb6b1d62d9397097c",
+    "date": "2026-12-24"
+  },
+  "/publisher/DEVSENSE": {
+    "hash": "98bf836a3e9a33768feef3ed",
+    "date": "2026-12-24"
+  },
+  "/publisher/rust-lang": {
+    "hash": "e85ec9539f771e0025f0f1e4",
+    "date": "2026-12-24"
+  },
+  "/publisher/HashiCorp": {
+    "hash": "a7b998030a5bfff48d4a8da1",
+    "date": "2026-12-24"
+  },
+  "/publisher/GrapeCity": {
+    "hash": "96bcd969a1a15d59c87ff2df",
+    "date": "2026-12-24"
+  },
+  "/publisher/Oracle": {
+    "hash": "ffe5ce10ed50b3065e44f2e6",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-edgedevtools": {
+    "hash": "d6a185c57238e66363028404",
+    "date": "2026-12-24"
+  },
+  "/publisher/tht13": {
+    "hash": "48f139c703f3e84e352be0c8",
+    "date": "2026-12-24"
+  },
+  "/publisher/burkeholland": {
+    "hash": "11fc9f06b5bd6313519dd499",
+    "date": "2026-12-24"
+  },
+  "/publisher/codezombiech": {
+    "hash": "78b404bfde36bc7e4a4bfbfc",
+    "date": "2026-12-24"
+  },
+  "/publisher/saoudrizwan": {
+    "hash": "e469ecdea160cbc150c9adff",
+    "date": "2026-12-24"
+  },
+  "/publisher/wayou": {
+    "hash": "93436bf98dbb9d0e59b08aee",
+    "date": "2026-12-24"
+  },
+  "/publisher/zobo": {
+    "hash": "8d396611b071675857e0c98f",
+    "date": "2026-12-24"
+  },
+  "/publisher/danielpinto8zz6": {
+    "hash": "bd69aa5068c72ab7269f89bd",
+    "date": "2026-12-24"
+  },
+  "/publisher/vmware": {
+    "hash": "4b48db1d0ff5de002c29b10a",
+    "date": "2026-12-24"
+  },
+  "/publisher/James-Yu": {
+    "hash": "ab4146e96bd1c667fb7c80fb",
+    "date": "2026-12-24"
+  },
+  "/publisher/sidthesloth": {
+    "hash": "4040b4eab68a2ecca68971d9",
+    "date": "2026-12-24"
+  },
+  "/publisher/Equinusocio": {
+    "hash": "f47c4a543724beb687caaa02",
+    "date": "2026-12-24"
+  },
+  "/publisher/Google": {
+    "hash": "61506f63c90511b3e1580adc",
+    "date": "2026-12-24"
+  },
+  "/publisher/felixfbecker": {
+    "hash": "74daa9733e3c78313de7567d",
+    "date": "2026-12-24"
+  },
+  "/publisher/writenothing": {
+    "hash": "334c3ec6e0fc88431273febe",
+    "date": "2026-12-24"
+  },
+  "/publisher/hbenl": {
+    "hash": "424897d10623dc8e2e4d062e",
+    "date": "2026-12-24"
+  },
+  "/publisher/wix": {
+    "hash": "f38704279f824194640ce18e",
+    "date": "2026-12-24"
+  },
+  "/publisher/bierner": {
+    "hash": "86d01a17f4daa6348b67193c",
+    "date": "2026-12-24"
+  },
+  "/publisher/firefox-devtools": {
+    "hash": "2d4f0b6c025cb96bc7782e30",
+    "date": "2026-12-24"
+  },
+  "/publisher/steoates": {
+    "hash": "33837dbb7dbb4275ba59fccd",
+    "date": "2026-12-24"
+  },
+  "/publisher/johnpapa": {
+    "hash": "71bcfe0c4516aaf432b6be31",
+    "date": "2026-12-24"
+  },
+  "/publisher/AmazonWebServices": {
+    "hash": "1cf6c8a6d2913e3c8a258cbb",
+    "date": "2026-12-24"
+  },
+  "/publisher/Blackboxapp": {
+    "hash": "55529a62b010bfff063df8d3",
+    "date": "2026-12-24"
+  },
+  "/publisher/charliermarsh": {
+    "hash": "fdf5c44f10c9e7d01e8a97d5",
+    "date": "2026-12-24"
+  },
+  "/publisher/tamasfe": {
+    "hash": "620aefee50545dbf7fb36b4e",
+    "date": "2026-12-24"
+  },
+  "/publisher/austin": {
+    "hash": "b8d2f5d77970b34998837b9b",
+    "date": "2026-12-24"
+  },
+  "/publisher/onecentlin": {
+    "hash": "5f4a88ea322afbbff5c4e69e",
+    "date": "2026-12-24"
+  },
+  "/publisher/rvest": {
+    "hash": "229cdcc2134c03d5210acafa",
+    "date": "2026-12-24"
+  },
+  "/publisher/hollowtree": {
+    "hash": "f047ff91cda459287687610c",
+    "date": "2026-12-24"
+  },
+  "/publisher/alexcvzz": {
+    "hash": "9b7483fdae5b4709185c988f",
+    "date": "2026-12-24"
+  },
+  "/publisher/SonarSource": {
+    "hash": "864d586c61170e6728b1cb55",
+    "date": "2026-12-24"
+  },
+  "/publisher/Continue": {
+    "hash": "49fc5925d8b05aa5cb09acbd",
+    "date": "2026-12-24"
+  },
+  "/publisher/ziyasal": {
+    "hash": "935dc408f37dc6a42e6797fb",
+    "date": "2026-12-24"
+  },
+  "/publisher/cweijan": {
+    "hash": "d40460865f48dc072b3a771b",
+    "date": "2026-12-24"
+  },
+  "/publisher/magicstack": {
+    "hash": "1c45534c74c8ebf44d7b0e5e",
+    "date": "2026-12-24"
+  },
+  "/publisher/WallabyJs": {
+    "hash": "2429e0a2cd652d3e9e1a5988",
+    "date": "2026-12-24"
+  },
+  "/publisher/yzane": {
+    "hash": "c0105b2ab5cd486cc140d3bb",
+    "date": "2026-12-24"
+  },
+  "/publisher/hediet": {
+    "hash": "846714564975f6a490f58eaa",
+    "date": "2026-12-24"
+  },
+  "/publisher/kisstkondoros": {
+    "hash": "f29d4a0bc0cbcaee55448f3b",
+    "date": "2026-12-24"
+  },
+  "/publisher/Shan": {
+    "hash": "3082b53ac41aca31ec96ce88",
+    "date": "2026-12-24"
+  },
+  "/publisher/teabyii": {
+    "hash": "f954987a2aa6c09dec54d8b5",
+    "date": "2026-12-24"
+  },
+  "/publisher/ZainChen": {
+    "hash": "c5c2b21222ef30661c54643a",
+    "date": "2026-12-24"
+  },
+  "/publisher/monokai": {
+    "hash": "441d7cfaccfef470674179a7",
+    "date": "2026-12-24"
+  },
+  "/publisher/mgmcdermott": {
+    "hash": "757216f83cee5a8a3511f371",
+    "date": "2026-12-24"
+  },
+  "/publisher/adpyke": {
+    "hash": "93fb369500960e2a6561d2c3",
+    "date": "2026-12-24"
+  },
+  "/publisher/vsls-contrib": {
+    "hash": "87d32a56e87ae32068c9abd3",
+    "date": "2026-12-24"
+  },
+  "/publisher/lonefy": {
+    "hash": "d08a18b10c4cc78ca8d2e986",
+    "date": "2026-12-24"
+  },
+  "/publisher/Codeium": {
+    "hash": "7af82f5025f1c0d75978ce59",
+    "date": "2026-12-24"
+  },
+  "/publisher/waderyan": {
+    "hash": "6779420756c614a791a70512",
+    "date": "2026-12-24"
+  },
+  "/publisher/Orta": {
+    "hash": "2fd64b46940d4bedb94a9161",
+    "date": "2026-12-24"
+  },
+  "/publisher/thekalinga": {
+    "hash": "47240ef27c33c5a0e98bc62b",
+    "date": "2026-12-24"
+  },
+  "/publisher/rebornix": {
+    "hash": "f3e2393f7b50fdb2cedf68d0",
+    "date": "2026-12-24"
+  },
+  "/publisher/qwtel": {
+    "hash": "77a776fe12deadfb22e5493e",
+    "date": "2026-12-24"
+  },
+  "/publisher/jebbs": {
+    "hash": "8ce13c45a58eb7bc2b26fe67",
+    "date": "2026-12-24"
+  },
+  "/publisher/inferrinizzard": {
+    "hash": "b1d3274b3e4d3790ded18a9c",
+    "date": "2026-12-24"
+  },
+  "/publisher/rodrigovallades": {
+    "hash": "7c978428a23904ae453e6d72",
+    "date": "2026-12-24"
+  },
+  "/publisher/shardulm94": {
+    "hash": "b98b696ebf2ad6f5980d64ef",
+    "date": "2026-12-24"
+  },
+  "/publisher/stylelint": {
+    "hash": "8db965883335d1de33585dae",
+    "date": "2026-12-24"
+  },
+  "/publisher/georgewfraser": {
+    "hash": "748a347d86557af3ec5f92ab",
+    "date": "2026-12-24"
+  },
+  "/publisher/REditorSupport": {
+    "hash": "d7c98ae64ad6fbd46459aa05",
+    "date": "2026-12-24"
+  },
+  "/publisher/sdras": {
+    "hash": "29ecde88bfb1eb88c15cc3e0",
+    "date": "2026-12-24"
+  },
+  "/publisher/Prisma": {
+    "hash": "97e1ba3a4ba765882fd62636",
+    "date": "2026-12-24"
+  },
+  "/publisher/GitLab": {
+    "hash": "8523bfaadcd725f74f495f69",
+    "date": "2026-12-24"
+  },
+  "/publisher/vincaslt": {
+    "hash": "fafca2936cae92c20795e870",
+    "date": "2026-12-24"
+  },
+  "/publisher/Atlassian": {
+    "hash": "eacc3f977cc98553cd1e27f9",
+    "date": "2026-12-24"
+  },
+  "/publisher/CS50": {
+    "hash": "f82ca05702858c07dfab31db",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-playwright": {
+    "hash": "81152d3e4c9b3aeb652c0a29",
+    "date": "2026-12-24"
+  },
+  "/publisher/llvm-vs-code-extensions": {
+    "hash": "b53f8d687055cb89c7205ebc",
+    "date": "2026-12-24"
+  },
+  "/publisher/rifi2k": {
+    "hash": "eb52736f404230faa4e27d13",
+    "date": "2026-12-24"
+  },
+  "/publisher/awwsky": {
+    "hash": "520cfc7c05595a531c42b555",
+    "date": "2026-12-24"
+  },
+  "/publisher/yandeu": {
+    "hash": "291b110842b2c7acc12ef93b",
+    "date": "2026-12-24"
+  },
+  "/publisher/mongodb": {
+    "hash": "2e4fd4fb19341b05e7c1485a",
+    "date": "2026-12-24"
+  },
+  "/publisher/Syler": {
+    "hash": "f9a308d0461a716cd59a9431",
+    "date": "2026-12-24"
+  },
+  "/publisher/brapifra": {
+    "hash": "e34c8684a40d97031f85e203",
+    "date": "2026-12-24"
+  },
+  "/publisher/dongli": {
+    "hash": "da58a6b91959e47935afdb3c",
+    "date": "2026-12-24"
+  },
+  "/publisher/jasonnutter": {
+    "hash": "b8c255a280e8890a198e5b0d",
+    "date": "2026-12-24"
+  },
+  "/publisher/quicktype": {
+    "hash": "06120030f99e228c1c563b63",
+    "date": "2026-12-24"
+  },
+  "/publisher/wingrunr21": {
+    "hash": "de87aa8027fe94b19f7c1c78",
+    "date": "2026-12-24"
+  },
+  "/publisher/enkia": {
+    "hash": "e3142de7cc0ed926e3fcc389",
+    "date": "2026-12-24"
+  },
+  "/publisher/zxh404": {
+    "hash": "c3d37e02996fc0bd18dc1521",
+    "date": "2026-12-24"
+  },
+  "/publisher/mohsen1": {
+    "hash": "f1bbf3c8691e12164048c55d",
+    "date": "2026-12-24"
+  },
+  "/publisher/azemoh": {
+    "hash": "6ab2d837db66bebe1c740529",
+    "date": "2026-12-24"
+  },
+  "/publisher/mathematic": {
+    "hash": "791f06eeb13ae8174f8b8498",
+    "date": "2026-12-24"
+  },
+  "/publisher/docker": {
+    "hash": "80857360560ef865a83d7fdc",
+    "date": "2026-12-24"
+  },
+  "/publisher/GraphQL": {
+    "hash": "589acce55102f0a21350d763",
+    "date": "2026-12-24"
+  },
+  "/publisher/VisualStudioToolsForUnity": {
+    "hash": "9e884d98862a86a1dc414b70",
+    "date": "2026-12-24"
+  },
+  "/publisher/svelte": {
+    "hash": "e72645066f4ab25ed48e5388",
+    "date": "2026-12-24"
+  },
+  "/publisher/tonybaloney": {
+    "hash": "116c3b25d8039942d59ac60e",
+    "date": "2026-12-24"
+  },
+  "/publisher/Alibaba-Cloud": {
+    "hash": "0bf8bff712227a78b0b49e04",
+    "date": "2026-12-24"
+  },
+  "/publisher/Postman": {
+    "hash": "df8a361ee2f99f811bd7fe77",
+    "date": "2026-12-24"
+  },
+  "/publisher/foxundermoon": {
+    "hash": "3b7a9c4b90d616a685f871ea",
+    "date": "2026-12-24"
+  },
+  "/publisher/amiralizadeh9480": {
+    "hash": "1ae5e8a157de592e3342f9e2",
+    "date": "2026-12-24"
+  },
+  "/publisher/george-alisson": {
+    "hash": "f9e37f5baa2269cf9fd7d662",
+    "date": "2026-12-24"
+  },
+  "/publisher/xaver": {
+    "hash": "b5a9c72341f9b110a885b4e7",
+    "date": "2026-12-24"
+  },
+  "/publisher/glenn2223": {
+    "hash": "f1f5f1442566c92fcb32db3a",
+    "date": "2026-12-24"
+  },
+  "/publisher/Mikael": {
+    "hash": "2a8aed11d239b4deabdbfcd3",
+    "date": "2026-12-24"
+  },
+  "/publisher/salesforce": {
+    "hash": "5ccc6b21acc1fca5d89b40a7",
+    "date": "2026-12-24"
+  },
+  "/publisher/whizkydee": {
+    "hash": "1f2c8af7a1ae6079361580c5",
+    "date": "2026-12-24"
+  },
+  "/publisher/icrawl": {
+    "hash": "75e852102e97413c4157f019",
+    "date": "2026-12-24"
+  },
+  "/publisher/LittleFoxTeam": {
+    "hash": "9b28c3ca4f63822ac7409a32",
+    "date": "2026-12-24"
+  },
+  "/publisher/ryannaddy": {
+    "hash": "6d99e9ecd76fc4801dd2b638",
+    "date": "2026-12-24"
+  },
+  "/publisher/2gua": {
+    "hash": "814eee61075bc8f3e4ebd1c9",
+    "date": "2026-12-24"
+  },
+  "/publisher/janisdd": {
+    "hash": "f9482003a74c93cad4e8abfa",
+    "date": "2026-12-24"
+  },
+  "/publisher/RobbOwen": {
+    "hash": "d9ed076266090a57151b1093",
+    "date": "2026-12-24"
+  },
+  "/publisher/pflannery": {
+    "hash": "4adec1e200530ad753d1356f",
+    "date": "2026-12-24"
+  },
+  "/publisher/DanielSanMedium": {
+    "hash": "fc23753a7cb6aab13d3923a9",
+    "date": "2026-12-24"
+  },
+  "/publisher/ionutvmi": {
+    "hash": "a3eccaa28dc834a48d8f32c5",
+    "date": "2026-12-24"
+  },
+  "/publisher/jock": {
+    "hash": "3cdb675ae566aaaa641f3774",
+    "date": "2026-12-24"
+  },
+  "/publisher/codingyu": {
+    "hash": "b9414183a9c4f719a94f29d3",
+    "date": "2026-12-24"
+  },
+  "/publisher/shufo": {
+    "hash": "fc0439e287e388715a6d2849",
+    "date": "2026-12-24"
+  },
+  "/publisher/timonwong": {
+    "hash": "b49912061cb09d34bf2aa3a7",
+    "date": "2026-12-24"
+  },
+  "/publisher/k--kato": {
+    "hash": "6be531ff5384018f0f025acf",
+    "date": "2026-12-24"
+  },
+  "/publisher/alexisvt": {
+    "hash": "d52880c09306eac111ee4eb1",
+    "date": "2026-12-24"
+  },
+  "/publisher/leizongmin": {
+    "hash": "169832893ed5c1fccc8d8c3f",
+    "date": "2026-12-24"
+  },
+  "/publisher/anseki": {
+    "hash": "f7f8b50a41cc07dc34634f7d",
+    "date": "2026-12-24"
+  },
+  "/publisher/sumneko": {
+    "hash": "9ea245330d3083dcb6268944",
+    "date": "2026-12-24"
+  },
+  "/publisher/nrwl": {
+    "hash": "eafe9b3edd3a8bc24a7921c3",
+    "date": "2026-12-24"
+  },
+  "/publisher/emmanuelbeziat": {
+    "hash": "1752f37174a7c40b2738e4a9",
+    "date": "2026-12-24"
+  },
+  "/publisher/ahmadawais": {
+    "hash": "71ef7a2eddd07c6aa536f204",
+    "date": "2026-12-24"
+  },
+  "/publisher/yoavbls": {
+    "hash": "4eb4b49e5332e99a188ee095",
+    "date": "2026-12-24"
+  },
+  "/publisher/firsttris": {
+    "hash": "8226377b747fb4061be0e099",
+    "date": "2026-12-24"
+  },
+  "/publisher/MehediDracula": {
+    "hash": "92d32e096f1ea6a922b9493b",
+    "date": "2026-12-24"
+  },
+  "/publisher/detachhead": {
+    "hash": "ffa0610bac1f2f7bcd7e8beb",
+    "date": "2026-12-24"
+  },
+  "/publisher/figma": {
+    "hash": "5a5eb1922244e2cf5434c32f",
+    "date": "2026-12-24"
+  },
+  "/publisher/mrmlnc": {
+    "hash": "b83ffdc12fab9179e06aa7d7",
+    "date": "2026-12-24"
+  },
+  "/publisher/vsciot-vscode": {
+    "hash": "9004d2d793c22c368699bfb0",
+    "date": "2026-12-24"
+  },
+  "/publisher/almenon": {
+    "hash": "95a6e1b52e614343e7a66448",
+    "date": "2026-12-24"
+  },
+  "/publisher/jcbuisson": {
+    "hash": "9aa1d582e13cfce72f02dd2d",
+    "date": "2026-12-24"
+  },
+  "/publisher/bianxianyang": {
+    "hash": "3dc13e6b31a4a2eb68b15d4b",
+    "date": "2026-12-24"
+  },
+  "/publisher/tushortz": {
+    "hash": "b970fa341c915150accb9464",
+    "date": "2026-12-24"
+  },
+  "/publisher/BracketPairColorDLW": {
+    "hash": "f1d88d155bcd940937828bdb",
+    "date": "2026-12-24"
+  },
+  "/publisher/GoogleCloudTools": {
+    "hash": "dad1dee56512633972a8276e",
+    "date": "2026-12-24"
+  },
+  "/publisher/mohd-akram": {
+    "hash": "5646e848bf8ca5eda08d3390",
+    "date": "2026-12-24"
+  },
+  "/publisher/aeschli": {
+    "hash": "f1d205f9d6ed394475dba2e0",
+    "date": "2026-12-24"
+  },
+  "/publisher/mathiasfrohlich": {
+    "hash": "b232d4d9b123b6d5eaeb13ad",
+    "date": "2026-12-24"
+  },
+  "/publisher/njqdev": {
+    "hash": "eb3215ce06d958542a2f7052",
+    "date": "2026-12-24"
+  },
+  "/publisher/ChakrounAnas": {
+    "hash": "369908467a582aafd58748bf",
+    "date": "2026-12-24"
+  },
+  "/publisher/RooVeterinaryInc": {
+    "hash": "b9a60e6620a3b45f9ce36f73",
+    "date": "2026-12-24"
+  },
+  "/publisher/MarsCode": {
+    "hash": "9f1d3fb4a928969832843e20",
+    "date": "2026-12-24"
+  },
+  "/publisher/mgesbert": {
+    "hash": "5c39d3fe5de025a137bf8174",
+    "date": "2026-12-24"
+  },
+  "/publisher/Unity": {
+    "hash": "9b6d3a729913207eb97c5f84",
+    "date": "2026-12-24"
+  },
+  "/publisher/bungcip": {
+    "hash": "0d681dfe2abfd26da699d7ce",
+    "date": "2026-12-24"
+  },
+  "/publisher/michelemelluso": {
+    "hash": "d43f50ff0f73840d59854acd",
+    "date": "2026-12-24"
+  },
+  "/publisher/mitaki28": {
+    "hash": "a0b606367278a2af34f5ef71",
+    "date": "2026-12-24"
+  },
+  "/publisher/styled-components": {
+    "hash": "c27b907206e0af3526dd0c21",
+    "date": "2026-12-24"
+  },
+  "/publisher/Shopify": {
+    "hash": "e8fe3d2e6de6f91a83c7d9a4",
+    "date": "2026-12-24"
+  },
+  "/publisher/sibiraj-s": {
+    "hash": "f7d5230a99e8bb67f1ec97e0",
+    "date": "2026-12-24"
+  },
+  "/publisher/Ionide": {
+    "hash": "31974b33cc9c5aa04cd7c954",
+    "date": "2026-12-24"
+  },
+  "/publisher/wesbos": {
+    "hash": "4295a30ffc6626766b7d52e1",
+    "date": "2026-12-24"
+  },
+  "/publisher/neilbrayfield": {
+    "hash": "1885d5465ae759cbff531b45",
+    "date": "2026-12-24"
+  },
+  "/publisher/kleber-swf": {
+    "hash": "6666d9a89332fca7eca6d0d7",
+    "date": "2026-12-24"
+  },
+  "/publisher/serayuzgur": {
+    "hash": "fe26eb29a7421286ce6c25c6",
+    "date": "2026-12-24"
+  },
+  "/publisher/wmaurer": {
+    "hash": "c32197c4458b70c090e8abc8",
+    "date": "2026-12-24"
+  },
+  "/publisher/file-icons": {
+    "hash": "fe385f09e9601eb8ea1d9ac8",
+    "date": "2026-12-24"
+  },
+  "/publisher/miguelsolorio": {
+    "hash": "1067c879af6c4548d15e53ad",
+    "date": "2026-12-24"
+  },
+  "/publisher/jchannon": {
+    "hash": "2adc678f76a60726ece167ca",
+    "date": "2026-12-24"
+  },
+  "/publisher/EQuimper": {
+    "hash": "d2e3b1b13c846658d0676598",
+    "date": "2026-12-24"
+  },
+  "/publisher/JuanBlanco": {
+    "hash": "525d8f0c584c20bc032ff166",
+    "date": "2026-12-24"
+  },
+  "/publisher/kilocode": {
+    "hash": "73f3b14285b33167444b91dc",
+    "date": "2026-12-24"
+  },
+  "/publisher/marus25": {
+    "hash": "1178b718dabd0f570be852d0",
+    "date": "2026-12-24"
+  },
+  "/publisher/mcu-debug": {
+    "hash": "8334688f38d0a3e6674c24a8",
+    "date": "2026-12-24"
+  },
+  "/publisher/espressif": {
+    "hash": "60eba7495847811fe47e53e8",
+    "date": "2026-12-24"
+  },
+  "/publisher/4ops": {
+    "hash": "3b5e0ee3b78d167a89dc57ff",
+    "date": "2026-12-24"
+  },
+  "/publisher/pnp": {
+    "hash": "bd095b8192a45dfc77766b39",
+    "date": "2026-12-24"
+  },
+  "/publisher/csstools": {
+    "hash": "400723c3da04779675219ada",
+    "date": "2026-12-24"
+  },
+  "/publisher/josetr": {
+    "hash": "2207d929f8c63484f9398417",
+    "date": "2026-12-24"
+  },
+  "/publisher/rbbit": {
+    "hash": "659d4dc6933b6c6b15685376",
+    "date": "2026-12-24"
+  },
+  "/publisher/EliverLara": {
+    "hash": "a3d865f13b5c3c82decd39f6",
+    "date": "2026-12-24"
+  },
+  "/publisher/FallenMax": {
+    "hash": "bfd490421288fe2a1a461911",
+    "date": "2026-12-24"
+  },
+  "/publisher/tombonnike": {
+    "hash": "3af34356dac4978764ba8bd8",
+    "date": "2026-12-24"
+  },
+  "/publisher/negokaz": {
+    "hash": "d91e2b7ecde5a1cba1de8950",
+    "date": "2026-12-24"
+  },
+  "/publisher/IBM": {
+    "hash": "45fb0f6313a78e692e31d5ac",
+    "date": "2026-12-24"
+  },
+  "/publisher/42Crunch": {
+    "hash": "9018c55fd7130a3782d28953",
+    "date": "2026-12-24"
+  },
+  "/publisher/astro-build": {
+    "hash": "c192bb4ff3eeadae4e49749f",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-windows-ai-studio": {
+    "hash": "e577c49810537702cacea694",
+    "date": "2026-12-24"
+  },
+  "/publisher/jmrog": {
+    "hash": "0420e7b1072cf04ebfeae034",
+    "date": "2026-12-24"
+  },
+  "/publisher/AnbuselvanRocky": {
+    "hash": "8cbba434299066b11e63c31a",
+    "date": "2026-12-24"
+  },
+  "/publisher/tal7aouy": {
+    "hash": "b64c17f40c176c4aa57388e3",
+    "date": "2026-12-24"
+  },
+  "/publisher/samuelcolvin": {
+    "hash": "597b800e291aeb69eb35ab23",
+    "date": "2026-12-24"
+  },
+  "/publisher/DigitalBrainstem": {
+    "hash": "c7ffc39ae3456fc2a4719d90",
+    "date": "2026-12-24"
+  },
+  "/publisher/fwcd": {
+    "hash": "96d13dd4acb2ea63814db270",
+    "date": "2026-12-24"
+  },
+  "/publisher/pmneo": {
+    "hash": "7b59b9fbbc20a283f0470128",
+    "date": "2026-12-24"
+  },
+  "/publisher/Natizyskunk": {
+    "hash": "9d0ecca3a49a428a0b8a1a3b",
+    "date": "2026-12-24"
+  },
+  "/publisher/mshr-h": {
+    "hash": "166eb949d0be96cc17e73f5f",
+    "date": "2026-12-24"
+  },
+  "/publisher/eriklynd": {
+    "hash": "7a39e9054b2c4ac415556655",
+    "date": "2026-12-24"
+  },
+  "/publisher/SimonSiefke": {
+    "hash": "82d7a5b180a74255e6d37cd0",
+    "date": "2026-12-24"
+  },
+  "/publisher/ckolkman": {
+    "hash": "b4179bf3051b33da25dd004a",
+    "date": "2026-12-24"
+  },
+  "/publisher/utsavm9": {
+    "hash": "104294c671853ed82809fdf8",
+    "date": "2026-12-24"
+  },
+  "/publisher/BeardedBear": {
+    "hash": "f8f0e2bccdbf81bc65aec638",
+    "date": "2026-12-24"
+  },
+  "/publisher/dustypomerleau": {
+    "hash": "4aa2ad5ac068b84afcb73921",
+    "date": "2026-12-24"
+  },
+  "/publisher/hars": {
+    "hash": "c248272ed61616d88acdb020",
+    "date": "2026-12-24"
+  },
+  "/publisher/Catppuccin": {
+    "hash": "96452934f31bbcbe18f2d12e",
+    "date": "2026-12-24"
+  },
+  "/publisher/cyrilletuzi": {
+    "hash": "a995795ac73d77d5456bebab",
+    "date": "2026-12-24"
+  },
+  "/publisher/thebarkman": {
+    "hash": "2ca7985696b5ffe9ea0cbff1",
+    "date": "2026-12-24"
+  },
+  "/publisher/kreativ-software": {
+    "hash": "5a58c9fa9a357e44d895975f",
+    "date": "2026-12-24"
+  },
+  "/publisher/kamikillerto": {
+    "hash": "ba19b77fbd646d7d5dd8f6a2",
+    "date": "2026-12-24"
+  },
+  "/publisher/felipecaputo": {
+    "hash": "4c5baf1b8c3691ccb945f839",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-azure-devops": {
+    "hash": "f01c93a386a4e24a266d854d",
+    "date": "2026-12-24"
+  },
+  "/publisher/msazurermtools": {
+    "hash": "c3e1823ebc5865d38ed49002",
+    "date": "2026-12-24"
+  },
+  "/publisher/Wscats": {
+    "hash": "7548ae18765fdec3ef583a84",
+    "date": "2026-12-24"
+  },
+  "/publisher/ikappas": {
+    "hash": "80c7cdf8a2569892af234337",
+    "date": "2026-12-24"
+  },
+  "/publisher/hoovercj": {
+    "hash": "8087fef3251fd9be87ffc406",
+    "date": "2026-12-24"
+  },
+  "/publisher/Meezilla": {
+    "hash": "e0f89e0c4daae38789557389",
+    "date": "2026-12-24"
+  },
+  "/publisher/skyran": {
+    "hash": "3321092ecc32c3f1bbe062a0",
+    "date": "2026-12-24"
+  },
+  "/publisher/mintlify": {
+    "hash": "9e1bd415125f4421e4b363ff",
+    "date": "2026-12-24"
+  },
+  "/publisher/denoland": {
+    "hash": "a0bb6f54aacfc727185cd278",
+    "date": "2026-12-24"
+  },
+  "/publisher/scala-lang": {
+    "hash": "fcd59b723f60b19fdae46393",
+    "date": "2026-12-24"
+  },
+  "/publisher/caolin": {
+    "hash": "7755803c154e942eacfb3136",
+    "date": "2026-12-24"
+  },
+  "/publisher/Tobiah": {
+    "hash": "4c58e89e0163d3970a70f371",
+    "date": "2026-12-24"
+  },
+  "/publisher/johnstoncode": {
+    "hash": "5b5ed4989d741cb2d7034e7d",
+    "date": "2026-12-24"
+  },
+  "/publisher/xirider": {
+    "hash": "2d3917cbf4f526cb1802a343",
+    "date": "2026-12-24"
+  },
+  "/publisher/sst-dev": {
+    "hash": "f77835d6dce2c3a9f913d9d3",
+    "date": "2026-12-24"
+  },
+  "/publisher/cstrap": {
+    "hash": "8bf8b982e621cd1a397fb7a7",
+    "date": "2026-12-24"
+  },
+  "/publisher/peakchen90": {
+    "hash": "69006e4b4b4dfa5eef88cc0a",
+    "date": "2026-12-24"
+  },
+  "/publisher/aminer": {
+    "hash": "e5e680bf7475b3dc83409278",
+    "date": "2026-12-24"
+  },
+  "/publisher/rogalmic": {
+    "hash": "ae9ecc622344b6d38adc63d5",
+    "date": "2026-12-24"
+  },
+  "/publisher/ryu1kn": {
+    "hash": "47122cac7ba0268a0d271f4f",
+    "date": "2026-12-24"
+  },
+  "/publisher/dzhavat": {
+    "hash": "1128db13c52b3a9b3ba1f589",
+    "date": "2026-12-24"
+  },
+  "/publisher/liviuschera": {
+    "hash": "7d8c81c78830612c9c68bf7e",
+    "date": "2026-12-24"
+  },
+  "/publisher/ms-iot": {
+    "hash": "3e3f384896c766da95249ee2",
+    "date": "2026-12-24"
+  },
+  "/publisher/deerawan": {
+    "hash": "b3fd3b475d5411a8dc76c13b",
+    "date": "2026-12-24"
+  },
+  "/publisher/liximomo": {
+    "hash": "8e9b4e463e2efd55e6d09e38",
+    "date": "2026-12-24"
+  },
+  "/publisher/kaih2o": {
+    "hash": "232414bf7c0fea726a10cb7f",
+    "date": "2026-12-24"
+  },
+  "/publisher/solnurkarim": {
+    "hash": "9a9f30fd9a9c71b546fa0ab4",
+    "date": "2026-12-24"
+  },
+  "/publisher/junstyle": {
+    "hash": "c4daa854eb4615775cceda0d",
+    "date": "2026-12-24"
+  },
+  "/publisher/sourcery": {
+    "hash": "a69ebaa169399dc9c468ca4c",
+    "date": "2026-12-24"
+  },
+  "/publisher/alexkrechik": {
+    "hash": "5d55ed6656881fb9ff7cf16e",
+    "date": "2026-12-24"
+  },
+  "/publisher/financialforce": {
+    "hash": "bcbb06e883aaa63f1ed8dad9",
+    "date": "2026-12-24"
+  },
+  "/publisher/Askia": {
+    "hash": "13be50074149164fcc14e5cf",
+    "date": "2026-12-24"
+  },
+  "/publisher/arcticicestudio": {
+    "hash": "a7a1e64b6fd3d06e9caf9bfb",
+    "date": "2026-12-24"
+  },
+  "/publisher/LeetCode": {
+    "hash": "8005a72fbd64a5378ee892ac",
+    "date": "2026-12-24"
+  },
+  "/publisher/unifiedjs": {
+    "hash": "f0c153ebe152440718b408c4",
+    "date": "2026-12-24"
+  },
+  "/publisher/vitest": {
+    "hash": "c81630029a449bbb406603f6",
+    "date": "2026-12-24"
+  },
+  "/publisher/be5invis": {
+    "hash": "51909713196ffb8961250679",
+    "date": "2026-12-24"
+  },
+  "/publisher/tinkertrain": {
+    "hash": "a1c497c79f5b28ef41cf8e1f",
+    "date": "2026-12-24"
+  },
+  "/publisher/slevesque": {
+    "hash": "f4c68a7399ab5fee5015a3af",
+    "date": "2026-12-24"
+  },
+  "/publisher/DiemasMichiels": {
+    "hash": "63bd3cb8ac65f6f3c15126ed",
+    "date": "2026-12-24"
+  },
+  "/publisher/castwide": {
+    "hash": "4530c3211794d899d6cd6312",
+    "date": "2026-12-24"
+  },
+  "/publisher/mads-hartmann": {
+    "hash": "f9fd25fcf0ca9b74da7f5d7e",
+    "date": "2026-12-24"
+  },
+  "/publisher/MermaidChart": {
+    "hash": "1aa02293003461bf30b60b8f",
+    "date": "2026-12-24"
+  },
+  "/publisher/sleistner": {
+    "hash": "64e5e098d35e84f3cabd2da9",
+    "date": "2026-12-24"
+  },
+  "/publisher/gitpod": {
+    "hash": "de086e6c67a585c884b6eb10",
+    "date": "2026-12-24"
+  },
+  "/publisher/Nash": {
+    "hash": "54f7facb4ddaee43d70f3a98",
+    "date": "2026-12-24"
+  },
+  "/publisher/mkaufman": {
+    "hash": "710d3fbd7f7e48964c22feb3",
+    "date": "2026-12-24"
+  },
+  "/publisher/frhtylcn": {
+    "hash": "5b9201c36978131d75a7feea",
+    "date": "2026-12-24"
+  },
+  "/publisher/076923": {
+    "hash": "20bb456586522da194f279e9",
+    "date": "2026-12-24"
+  },
+  "/publisher/Tyriar": {
+    "hash": "b3618e3e7aa96dab75f23770",
+    "date": "2026-12-24"
+  },
+  "/publisher/Keploy": {
+    "hash": "ec01b2bd913e981f42843544",
+    "date": "2026-12-24"
+  },
+  "/publisher/biomejs": {
+    "hash": "6d561ab31088cf3b6a20dc83",
+    "date": "2026-12-24"
+  },
+  "/publisher/Endormi": {
+    "hash": "3df1631e5ccfc6959281e7a8",
+    "date": "2026-12-24"
+  },
+  "/publisher/CL": {
+    "hash": "6a34026a6ed35a787b9b4cf7",
+    "date": "2026-12-24"
+  },
+  "/publisher/Persistent": {
+    "hash": "898bd759aa23e212e3ff57b2",
+    "date": "2026-12-24"
+  },
+  "/publisher/doggy8088": {
+    "hash": "428acaa1ae3f0d6278245dba",
+    "date": "2026-12-24"
+  },
+  "/publisher/betterthantomorrow": {
+    "hash": "e0973bbfb10ab2d4f709d438",
+    "date": "2026-12-24"
+  },
+  "/publisher/L13RARY": {
+    "hash": "2719580a8c07a20ea1cc494d",
+    "date": "2026-12-24"
+  },
+  "/publisher/hiteshchoudharycode": {
+    "hash": "0bd003b6f7568da0bc44279a",
+    "date": "2026-12-24"
+  },
+  "/publisher/SumitSaha": {
+    "hash": "e777f8745f97a18bce20cad5",
+    "date": "2026-12-24"
+  },
+  "/publisher/codista": {
+    "hash": "2b68526ddf6037f3f19c5bdd",
+    "date": "2026-12-24"
+  },
+  "/publisher/kodu-ai": {
+    "hash": "70788bf514b46bab46074683",
+    "date": "2026-12-24"
+  },
+  "/publisher/t3dotgg": {
+    "hash": "268a70e299f266c39fe93a5d",
+    "date": "2026-12-24"
+  },
+  "/publisher/r5n": {
+    "hash": "c08343e12733647f4971ee2b",
+    "date": "2026-12-24"
+  },
+  "/publisher/midudev": {
+    "hash": "545a4faf91b2b4715ee4ca05",
+    "date": "2026-12-24"
+  },
+  "/publisher/kiro": {
+    "hash": "d24fd5f52e5bda3169b666b9",
+    "date": "2026-12-24"
+  },
+  "/publisher/stmicroelectronics": {
+    "hash": "41257919b457820ad05857d9",
+    "date": "2026-12-24"
+  },
+  "/publisher/GitByBit": {
+    "hash": "7ece96c93346e3d4e1eebf99",
+    "date": "2026-12-24"
+  },
+  "/publisher/Gen": {
+    "hash": "2307be636ad198a31efa753c",
+    "date": "2026-12-24"
+  },
+  "/publisher/frigga": {
+    "hash": "644c1d9cad9971646544e346",
+    "date": "2026-12-24"
+  },
+  "/publisher/doubao-coder": {
+    "hash": "3364ef0f547c275fb30dfe29",
+    "date": "2026-12-24"
+  },
+  "/publisher/Darshangupta": {
+    "hash": "bfef59d568fc8e08ab6da84b",
+    "date": "2026-12-24"
+  },
+  "/publisher/JetBrains": {
+    "hash": "ee82765e7fb24434161655a8",
+    "date": "2026-12-24"
+  },
+  "/publisher/xardiant": {
+    "hash": "c43cf2ffc0b63db5c5358896",
+    "date": "2026-12-24"
+  },
+  "/publisher/RahulChaube": {
+    "hash": "3b6ff71707c21b16a9a90d6e",
+    "date": "2026-12-24"
+  },
+  "/publisher/MohamedSoliman": {
+    "hash": "5282b785c90867cbce550020",
+    "date": "2026-12-24"
+  },
+  "/publisher/Mammouth": {
+    "hash": "ea20a798d9f4521a05626d42",
+    "date": "2026-12-24"
+  },
+  "/publisher/ThomasBlaine": {
+    "hash": "4f0e5fabea2ed206b968c768",
+    "date": "2026-12-24"
+  },
+  "/publisher/Microchip": {
+    "hash": "20b412ec2ffc66ae5385b98c",
+    "date": "2026-12-24"
+  },
+  "/publisher/NXPSemiconductors": {
+    "hash": "b70b4060c50f44ae94596ac9",
+    "date": "2026-12-24"
+  },
+  "/publisher/CJ7": {
+    "hash": "43928f6a9cb72453abcbbb4d",
+    "date": "2026-12-24"
+  },
+  "/publisher/xKiro": {
+    "hash": "3825621051c6d22d39c17ab8",
+    "date": "2026-12-24"
+  },
+  "/publisher/erywim": {
+    "hash": "8519250e3bd1223c57a92906",
+    "date": "2026-12-24"
+  },
+  "/publisher/vadikus": {
+    "hash": "0d318f1131bda8a95bef25e1",
+    "date": "2026-12-24"
+  },
+  "/publisher/d2lang": {
+    "hash": "de6b081900ebae56bf3c2ffa",
+    "date": "2026-12-24"
+  },
+  "/publisher/rolando-s-solutions": {
+    "hash": "b4eedaf9885168d7b6b63e24",
+    "date": "2026-12-24"
+  },
+  "/publisher/RJRYT": {
+    "hash": "bc226a28ec118054e43df929",
+    "date": "2026-12-24"
+  },
+  "/publisher/UncoverTheStack": {
+    "hash": "71df22a9bcf61df194593793",
+    "date": "2026-12-24"
+  },
+  "/publisher/gordon-vidal": {
+    "hash": "342cb50b07e7494da415b684",
+    "date": "2026-12-24"
+  },
+  "/publisher/roclang": {
+    "hash": "b50fe25c4e9a04090c08142b",
+    "date": "2026-12-24"
+  },
+  "/publisher/cadogy": {
+    "hash": "f2ed468ee644bd9162be2bbf",
+    "date": "2026-12-24"
+  },
+  "/publisher/jxn": {
+    "hash": "3f34579c6d4b5bc7709fe795",
+    "date": "2026-12-24"
+  },
+  "/publisher/arvtekearn": {
+    "hash": "31e674386225860dc19166d8",
+    "date": "2026-12-24"
+  },
+  "/publisher/Jason001": {
+    "hash": "628e2bd3960db4001a576ae1",
+    "date": "2026-12-24"
+  },
+  "/publisher/yandex-cloud": {
+    "hash": "c0e2ac8e4935e8e934e0e4da",
+    "date": "2026-12-24"
+  },
+  "/publisher/legacycodehq": {
+    "hash": "619c335e2772f5b16df05ded",
+    "date": "2026-12-24"
+  },
+  "/publisher/xnervwang": {
+    "hash": "547c7e0a05685102daac6dd2",
+    "date": "2026-12-24"
+  },
+  "/publisher/footholdindex": {
+    "hash": "c1835fd8c0657e276f5d3bb0",
+    "date": "2026-12-24"
+  },
+  "/publisher/ryuamarine": {
+    "hash": "8bdd6a4a0455889bed4e109a",
+    "date": "2026-12-24"
+  },
+  "/publisher/magnitude-vscode": {
+    "hash": "632e03842504c2e212fc295f",
+    "date": "2026-12-24"
+  },
+  "/publisher/KaushalCoder": {
+    "hash": "c9d03dee8573e5e70bf46deb",
+    "date": "2026-12-24"
+  },
+  "/compare/prettier-vs-biome": {
+    "hash": "36ab266b81e7a3b4e5ae3883",
+    "date": "2026-12-24"
+  },
+  "/compare/eslint-vs-biome": {
+    "hash": "2568ea1894c4e97f75615018",
+    "date": "2026-12-24"
+  },
+  "/compare/github-copilot-vs-continue": {
+    "hash": "a6d7c48df0cd31d16c561948",
+    "date": "2026-12-24"
+  },
+  "/compare/ruff-vs-pylint": {
+    "hash": "79482c4c24bfafdd3cf95d70",
+    "date": "2026-12-24"
+  },
+  "/compare/gitlens-vs-git-graph": {
+    "hash": "9ebdfee3d20c054843f2dfda",
+    "date": "2026-12-24"
+  },
+  "/compare/material-icon-theme-vs-vscode-icons": {
+    "hash": "c9d365c898bf8cd13ddb74c8",
+    "date": "2026-12-24"
+  },
+  "/compare/black-vs-ruff": {
+    "hash": "4987ea04b72863513dd3e7b9",
+    "date": "2026-12-24"
+  },
+  "/compare/claude-code-vs-github-copilot": {
+    "hash": "0a28c30e898384d5132b7218",
+    "date": "2026-12-24"
+  },
+  "/compare/ruff-vs-flake8": {
+    "hash": "4a593b1dedc7a52442ebe111",
+    "date": "2026-12-24"
+  },
+  "/compare/black-vs-autopep8": {
+    "hash": "e223b3cb190e3eda4571abd4",
+    "date": "2026-12-24"
+  },
+  "/compare/pylint-vs-flake8": {
+    "hash": "3c06db80057f3e4f86c44037",
+    "date": "2026-12-24"
+  },
+  "/compare/python-vs-pylance": {
+    "hash": "a9be49a21c774d03f499a184",
+    "date": "2026-12-24"
+  },
+  "/compare/prettier-vs-eslint": {
+    "hash": "a47a78c69b43909e14265932",
+    "date": "2026-12-24"
+  },
+  "/compare/gitlens-vs-git-history": {
+    "hash": "163bad570b00b701468a30ed",
+    "date": "2026-12-24"
+  },
+  "/compare/gitlens-vs-github-pull-requests": {
+    "hash": "cb36d747d442abe53f32adb7",
+    "date": "2026-12-24"
+  },
+  "/compare/git-graph-vs-git-history": {
+    "hash": "60ff2bce593137b4f83c93be",
+    "date": "2026-12-24"
+  },
+  "/compare/remote-ssh-vs-dev-containers": {
+    "hash": "9993d4b39f6be631ea6a9f8f",
+    "date": "2026-12-24"
+  },
+  "/compare/wsl-vs-dev-containers": {
+    "hash": "101f498a8254367f1a57506c",
+    "date": "2026-12-24"
+  },
+  "/compare/wsl-vs-remote-ssh": {
+    "hash": "223020787bf7eaf2350a1145",
+    "date": "2026-12-24"
+  },
+  "/compare/codespaces-vs-dev-containers": {
+    "hash": "93c7a24a4c905c11ee53e6b0",
+    "date": "2026-12-24"
+  },
+  "/compare/live-server-vs-live-preview": {
+    "hash": "a838ac15d898e726a5aa11a9",
+    "date": "2026-12-24"
+  },
+  "/compare/rest-client-vs-thunder-client": {
+    "hash": "7a9e4ecc8e42e5c0d0c04667",
+    "date": "2026-12-24"
+  },
+  "/compare/vetur-vs-volar": {
+    "hash": "c01cb1771bc61fdc30a270b5",
+    "date": "2026-12-24"
+  },
+  "/compare/cpptools-vs-clangd": {
+    "hash": "4dd4aa92e8229a9f89e59de7",
+    "date": "2026-12-24"
+  },
+  "/compare/cmake-vs-cmake-tools": {
+    "hash": "fe096b82e16aa42119f81ff0",
+    "date": "2026-12-24"
+  },
+  "/compare/maven-vs-gradle": {
+    "hash": "4b6e1ffc1db0f6cdd3e4f55d",
+    "date": "2026-12-24"
+  },
+  "/compare/java-vs-java-extension-pack": {
+    "hash": "26a3cb176c91906f262f7105",
+    "date": "2026-12-24"
+  },
+  "/compare/csharp-vs-csharp-dev-kit": {
+    "hash": "4c017d3429034bb66a36bdb2",
+    "date": "2026-12-24"
+  },
+  "/compare/dart-vs-flutter": {
+    "hash": "927d0489fdda85926258701e",
+    "date": "2026-12-24"
+  },
+  "/compare/markdown-all-in-one-vs-preview-enhanced": {
+    "hash": "59d685010f410c5a49faaeca",
+    "date": "2026-12-24"
+  },
+  "/compare/markdownlint-vs-markdown-all-in-one": {
+    "hash": "f8f09b1f54c43f0a94caad64",
+    "date": "2026-12-24"
+  },
+  "/compare/sqlite-vs-sqlite-viewer": {
+    "hash": "5a85fe1ce8843ddfced0ff88",
+    "date": "2026-12-24"
+  },
+  "/compare/sqltools-vs-mssql": {
+    "hash": "ff37729897843b40263a5e1b",
+    "date": "2026-12-24"
+  },
+  "/compare/jest-vs-vitest": {
+    "hash": "10f5c45133bdf16a7c0de9e7",
+    "date": "2026-12-24"
+  },
+  "/compare/jest-vs-jest-runner": {
+    "hash": "4bd94d64889506d1754388bd",
+    "date": "2026-12-24"
+  },
+  "/compare/todo-tree-vs-todo-highlight": {
+    "hash": "873680914fbb96830eef21fb",
+    "date": "2026-12-24"
+  },
+  "/compare/auto-close-tag-vs-auto-rename-tag": {
+    "hash": "0a60bea00b4ff46dd5d4007a",
+    "date": "2026-12-24"
+  },
+  "/compare/css-peek-vs-css-class-completion": {
+    "hash": "21477d6523462e02faf97986",
+    "date": "2026-12-24"
+  },
+  "/compare/dracula-vs-one-dark": {
+    "hash": "df8bd2f44e60f867fc36f907",
+    "date": "2026-12-24"
+  },
+  "/compare/github-theme-vs-dracula": {
+    "hash": "3285d037aeb5d32bd58b99de",
+    "date": "2026-12-24"
+  },
+  "/compare/copilot-vs-tabnine": {
+    "hash": "0c5f6a2063878df648da617d",
+    "date": "2026-12-24"
+  },
+  "/compare/copilot-vs-gemini": {
+    "hash": "9df17a4097d311213104df82",
+    "date": "2026-12-24"
+  },
+  "/compare/claude-code-vs-codex": {
+    "hash": "6aec98b914d8b265a76aac61",
+    "date": "2026-12-24"
+  },
+  "/compare/cline-vs-continue": {
+    "hash": "e5a28ee2533359e657b02bfe",
+    "date": "2026-12-24"
+  },
+  "/compare/cline-vs-claude-code": {
+    "hash": "ab162c4abbfd61157fba2260",
+    "date": "2026-12-24"
+  },
+  "/compare/jupyter-vs-python": {
+    "hash": "928bc5b2a246e76e4fdd377e",
+    "date": "2026-12-24"
+  },
+  "/compare/docker-vs-container-tools": {
+    "hash": "e3bb8fce38fb94df820011ef",
+    "date": "2026-12-24"
+  },
+  "/compare/azure-vs-aws-toolkit": {
+    "hash": "4e669c6e49e18f670ae46f64",
+    "date": "2026-12-24"
+  },
+  "/compare/intelephense-vs-php-tools": {
+    "hash": "3113f2e1933a6c9aa7a3f033",
+    "date": "2026-12-24"
+  },
+  "/compare/code-runner-vs-live-server": {
+    "hash": "126976568d7f5667e0a10a22",
+    "date": "2026-12-24"
+  },
+  "/compare": {
+    "hash": "2236029dd4770fcb94382598",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.python": {
+    "hash": "93932210f471bcdb65e2e228",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.vscode-pylance": {
+    "hash": "1df2b829336183678365b4fd",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.debugpy": {
+    "hash": "2229c8b88b492ebd899f92ef",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-toolsai.jupyter": {
+    "hash": "3e81dfa7626c37862dff4df7",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.cpptools": {
+    "hash": "bcbfe1cf610624861ed62b91",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-toolsai.jupyter-keymap": {
+    "hash": "c3b5cca832a61c8bb1bf626a",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-toolsai.jupyter-renderers": {
+    "hash": "c7b60f7b227cd9e3d2799e48",
+    "date": "2026-12-24"
+  },
+  "/extension/ritwickdey.LiveServer": {
+    "hash": "dc58497403e60463121d06c7",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.copilot-chat": {
+    "hash": "3e95a05706e1eef012584af5",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.copilot": {
+    "hash": "d0939df13a5fac5fddac7d06",
+    "date": "2026-12-24"
+  },
+  "/extension/esbenp.prettier-vscode": {
+    "hash": "832dab7879bcb2ef9708645c",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-toolsai.vscode-jupyter-cell-tags": {
+    "hash": "14ba03a93efd616aee4f46a9",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-toolsai.vscode-jupyter-slideshow": {
+    "hash": "ca02c4761e289372ec70ead6",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.vscode-python-envs": {
+    "hash": "51649a56363b425343acc870",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.cmake-tools": {
+    "hash": "b12887099a01e4213de1ffe1",
+    "date": "2026-12-24"
+  },
+  "/extension/VisualStudioExptTeam.vscodeintellicode": {
+    "hash": "08a0624eb6d322b1d294a441",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.cpptools-themes": {
+    "hash": "7af2de4547614f48161c5720",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.cpptools-extension-pack": {
+    "hash": "2cb3df0abfdb8657a8ba4a2a",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.java": {
+    "hash": "a2f36d49453fc18ac7c871ab",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-zh-hans": {
+    "hash": "e540b736fbad4a29752a6bfd",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-java-debug": {
+    "hash": "30eaea0dc4eda919d8df9aa7",
+    "date": "2026-12-24"
+  },
+  "/extension/eamodio.gitlens": {
+    "hash": "74dcb0d6d8f3c27f13881607",
+    "date": "2026-12-24"
+  },
+  "/extension/dbaeumer.vscode-eslint": {
+    "hash": "c2c1ee70aa51b41050775a62",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-docker": {
+    "hash": "ee3794fb82e8b98a14600987",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-maven": {
+    "hash": "54a5a55fddf6f993a3c19ba7",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-java-test": {
+    "hash": "5ae85c55be2ab467cc004119",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-java-dependency": {
+    "hash": "02805bc6b99157f2ad7ae3b6",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-java-pack": {
+    "hash": "7af62b0cc171e16bc5020ec2",
+    "date": "2026-12-24"
+  },
+  "/extension/VisualStudioExptTeam.intellicode-api-usage-examples": {
+    "hash": "e053d41666ad8019fa78e28e",
+    "date": "2026-12-24"
+  },
+  "/extension/twxs.cmake": {
+    "hash": "5f881b732b98de409bc49e09",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-dotnettools.csharp": {
+    "hash": "5e91667c05368766a8b58f3c",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode-remote.remote-containers": {
+    "hash": "3bbd5cf7c550827f7ad6a03b",
+    "date": "2026-12-24"
+  },
+  "/extension/formulahendry.code-runner": {
+    "hash": "897ec9827109e7ab7c242962",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode-remote.remote-wsl": {
+    "hash": "f422cb415169f46ee75933d8",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode-remote.remote-ssh": {
+    "hash": "cfff7816403413c032bcb608",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.vscode-pull-request-github": {
+    "hash": "d3fea7583eb3c6c6a50ebdc0",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode-remote.remote-ssh-edit": {
+    "hash": "5b321e5099acb0896a5b795f",
+    "date": "2026-12-24"
+  },
+  "/extension/PKief.material-icon-theme": {
+    "hash": "e2fe94a442dd466b717fa9b3",
+    "date": "2026-12-24"
+  },
+  "/extension/anthropic.claude-code": {
+    "hash": "5cf1fbeeb9a5dcde0613f247",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-dotnettools.vscode-dotnet-runtime": {
+    "hash": "7735a38848fb07c57d6a1f47",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.remote-explorer": {
+    "hash": "a153b969aa71fa8b7de21c76",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-yaml": {
+    "hash": "ce62cd89a8594cafe70d0377",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-gradle": {
+    "hash": "d8cdff30c1932e851a7a8f8c",
+    "date": "2026-12-24"
+  },
+  "/extension/ecmel.vscode-html-css": {
+    "hash": "402c8b7a835d1200ba123fd5",
+    "date": "2026-12-24"
+  },
+  "/extension/formulahendry.auto-rename-tag": {
+    "hash": "05a9cb629a19c770a492b518",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.isort": {
+    "hash": "155af1b89b49fa8c3e889260",
+    "date": "2026-12-24"
+  },
+  "/extension/mechatroner.rainbow-csv": {
+    "hash": "8a812fec3db0ca8dfbe27e0c",
+    "date": "2026-12-24"
+  },
+  "/extension/vscode-icons-team.vscode-icons": {
+    "hash": "37f5ca2fcd2e3a1ec0698080",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-vsliveshare.vsliveshare": {
+    "hash": "ced5a0dad7ca9f7bb449bd06",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.PowerShell": {
+    "hash": "80fc66cadd0a8f053489b207",
+    "date": "2026-12-24"
+  },
+  "/extension/WakaTime.vscode-wakatime": {
+    "hash": "2b0b3472e70c811cb395d5c8",
+    "date": "2026-12-24"
+  },
+  "/extension/xabikos.JavaScriptSnippets": {
+    "hash": "4049e9467dbac590e9da8ab6",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.github-vscode-theme": {
+    "hash": "c5cb25d820ea10ec075d729b",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-containers": {
+    "hash": "669b176f883d808f6059ce7c",
+    "date": "2026-12-24"
+  },
+  "/extension/golang.Go": {
+    "hash": "50ca3da02b8d13cfa6846b65",
+    "date": "2026-12-24"
+  },
+  "/extension/christian-kohler.path-intellisense": {
+    "hash": "83e297e6b60546046c6f07bc",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-dotnettools.csdevkit": {
+    "hash": "4b1346b411b6a91d2891bc46",
+    "date": "2026-12-24"
+  },
+  "/extension/KevinRose.vsc-python-indent": {
+    "hash": "4fed05b492d69983562e87f9",
+    "date": "2026-12-24"
+  },
+  "/extension/streetsidesoftware.code-spell-checker": {
+    "hash": "53e7fb1a8ca2f4cbd8f15293",
+    "date": "2026-12-24"
+  },
+  "/extension/batisteo.vscode-django": {
+    "hash": "51e0e6540179b2e366105e6e",
+    "date": "2026-12-24"
+  },
+  "/extension/bmewburn.vscode-intelephense-client": {
+    "hash": "8c7adecc1efb438bd5abfd45",
+    "date": "2026-12-24"
+  },
+  "/extension/njpwerner.autodocstring": {
+    "hash": "94edfd7f0edc10938e58c739",
+    "date": "2026-12-24"
+  },
+  "/extension/openai.chatgpt": {
+    "hash": "af388519e073f971a67f58da",
+    "date": "2026-12-24"
+  },
+  "/extension/dsznajder.es7-react-js-snippets": {
+    "hash": "688b96b78f8c9eaad7e6bc44",
+    "date": "2026-12-24"
+  },
+  "/extension/donjayamanne.githistory": {
+    "hash": "f656c52093f4d6d89f912164",
+    "date": "2026-12-24"
+  },
+  "/extension/formulahendry.auto-close-tag": {
+    "hash": "a1613c41f4191991fe9055f8",
+    "date": "2026-12-24"
+  },
+  "/extension/Dart-Code.dart-code": {
+    "hash": "42da1395705d59d944ffa201",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-ja": {
+    "hash": "8499a79ce8b4bdc366392611",
+    "date": "2026-12-24"
+  },
+  "/extension/wholroyd.jinja": {
+    "hash": "721a2533014a9ca8862544c7",
+    "date": "2026-12-24"
+  },
+  "/extension/mhutchie.git-graph": {
+    "hash": "a76454ae2e126552d862b651",
+    "date": "2026-12-24"
+  },
+  "/extension/xdebug.php-debug": {
+    "hash": "a55afb4f1569b968f347d5c9",
+    "date": "2026-12-24"
+  },
+  "/extension/octref.vetur": {
+    "hash": "297ac97210d6764304826467",
+    "date": "2026-12-24"
+  },
+  "/extension/EditorConfig.EditorConfig": {
+    "hash": "14955793c194a23be43ef489",
+    "date": "2026-12-24"
+  },
+  "/extension/Dart-Code.flutter": {
+    "hash": "224b863e10e5530d216bf5e3",
+    "date": "2026-12-24"
+  },
+  "/extension/yzhang.markdown-all-in-one": {
+    "hash": "639c911e58b10dcdfea674d1",
+    "date": "2026-12-24"
+  },
+  "/extension/bradlc.vscode-tailwindcss": {
+    "hash": "3335704bb18216541ceab3fd",
+    "date": "2026-12-24"
+  },
+  "/extension/tomoki1207.pdf": {
+    "hash": "db9f83a4aed8ce9fd7aa651f",
+    "date": "2026-12-24"
+  },
+  "/extension/donjayamanne.python-environment-manager": {
+    "hash": "aeef1397a66bb1950954ed78",
+    "date": "2026-12-24"
+  },
+  "/extension/donjayamanne.python-extension-pack": {
+    "hash": "2e76428c52a14892fbf623b8",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.live-server": {
+    "hash": "b7fbc83a2d0d38503c7f20d4",
+    "date": "2026-12-24"
+  },
+  "/extension/oderwat.indent-rainbow": {
+    "hash": "80a5d427f685c2c1be05cecb",
+    "date": "2026-12-24"
+  },
+  "/extension/techer.open-in-browser": {
+    "hash": "43b00d2c7a68ddcfc80ddc01",
+    "date": "2026-12-24"
+  },
+  "/extension/zhuangtongfa.Material-theme": {
+    "hash": "17bc00c9ceb581a39820b6d9",
+    "date": "2026-12-24"
+  },
+  "/extension/jeff-hykin.better-cpp-syntax": {
+    "hash": "ea3655a36bb3601d68e75641",
+    "date": "2026-12-24"
+  },
+  "/extension/DavidAnson.vscode-markdownlint": {
+    "hash": "cce9f040c7d1eac9a79d3174",
+    "date": "2026-12-24"
+  },
+  "/extension/christian-kohler.npm-intellisense": {
+    "hash": "ebb9d893073ee7f77a2f8c30",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-es": {
+    "hash": "f6e2a2de2c57a4fcab0148e2",
+    "date": "2026-12-24"
+  },
+  "/extension/cschlosser.doxdocgen": {
+    "hash": "1151cbb75bb4c97639031f90",
+    "date": "2026-12-24"
+  },
+  "/extension/abusaidm.html-snippets": {
+    "hash": "55cfc333ab974c8d48d9b410",
+    "date": "2026-12-24"
+  },
+  "/extension/vadimcn.vscode-lldb": {
+    "hash": "b128ddcaa912da2157004820",
+    "date": "2026-12-24"
+  },
+  "/extension/dracula-theme.theme-dracula": {
+    "hash": "f2323744aaa8d598d191790c",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-xml": {
+    "hash": "360bc382525466cca61817f9",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.makefile-tools": {
+    "hash": "3f5406e7773feedad4a8f836",
+    "date": "2026-12-24"
+  },
+  "/extension/msjsdiag.debugger-for-chrome": {
+    "hash": "2ec4c90f1715dce5b992ea38",
+    "date": "2026-12-24"
+  },
+  "/extension/aaron-bond.better-comments": {
+    "hash": "069f40cf8fa9cc3fedd55f8a",
+    "date": "2026-12-24"
+  },
+  "/extension/shd101wyy.markdown-preview-enhanced": {
+    "hash": "02bac20706fecacd12cf9aa1",
+    "date": "2026-12-24"
+  },
+  "/extension/HookyQR.beautify": {
+    "hash": "03dd1e4f8d6a7aefea791215",
+    "date": "2026-12-24"
+  },
+  "/extension/usernamehw.errorlens": {
+    "hash": "88fa9e10cab0e1e20f19e0c0",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.cpp-devtools": {
+    "hash": "cc6b515d8d0c6b60e29da636",
+    "date": "2026-12-24"
+  },
+  "/extension/Vue.volar": {
+    "hash": "8ddbe50f2f8e44038f546826",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-mssql.mssql": {
+    "hash": "22239ff87da4247f1b2ea87f",
+    "date": "2026-12-24"
+  },
+  "/extension/Zignd.html-css-class-completion": {
+    "hash": "28e712518862b966fdc66116",
+    "date": "2026-12-24"
+  },
+  "/extension/Angular.ng-template": {
+    "hash": "e5faeb9bee7760de8e107c79",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-pt-BR": {
+    "hash": "1cf637a4cca95f67e6bdc0d2",
+    "date": "2026-12-24"
+  },
+  "/extension/naumovs.color-highlight": {
+    "hash": "adf5d92d37d69d99f9c88caf",
+    "date": "2026-12-24"
+  },
+  "/extension/TabNine.tabnine-vscode": {
+    "hash": "00f866dfd18e4197c5f907f6",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-ru": {
+    "hash": "d92788c0016c3ec4c916b363",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.remote-server": {
+    "hash": "8f0318bcd8d8e9a860ed512e",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.vscode-github-actions": {
+    "hash": "0e5f209e7d59662ee2f8e7b2",
+    "date": "2026-12-24"
+  },
+  "/extension/vscodevim.vim": {
+    "hash": "478b7ca337892728d1d1fab2",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.azure-account": {
+    "hash": "17e3397da35371a83eb58efb",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode-remote.vscode-remote-extensionpack": {
+    "hash": "1f472e8a79000d2c0b95aa94",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.autopep8": {
+    "hash": "7ef6ba8b9a99a7187cb11c36",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.codespaces": {
+    "hash": "9a582a6e3a76e10100379aa1",
+    "date": "2026-12-24"
+  },
+  "/extension/mikestead.dotenv": {
+    "hash": "ea98d4defbaebf065f804655",
+    "date": "2026-12-24"
+  },
+  "/extension/DotJoshJohnson.xml": {
+    "hash": "9772ccbe51f05713b8dac973",
+    "date": "2026-12-24"
+  },
+  "/extension/pranaygp.vscode-css-peek": {
+    "hash": "afee058103046e0948caddfd",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azureresourcegroups": {
+    "hash": "a02dd0e132c5305f82978a65",
+    "date": "2026-12-24"
+  },
+  "/extension/Gruntfuggly.todo-tree": {
+    "hash": "e3d81a2011f6a537a03dd039",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.black-formatter": {
+    "hash": "b22b4a8ce6717ae91c554cdc",
+    "date": "2026-12-24"
+  },
+  "/extension/humao.rest-client": {
+    "hash": "7c4465f455f46acc64cd071e",
+    "date": "2026-12-24"
+  },
+  "/extension/CoenraadS.bracket-pair-colorizer": {
+    "hash": "6053dbcb02f9dab9ba9d813c",
+    "date": "2026-12-24"
+  },
+  "/extension/rangav.vscode-thunder-client": {
+    "hash": "f87bd8dccdb6420c938c0d82",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-kubernetes-tools.vscode-kubernetes-tools": {
+    "hash": "71e1adf4049ed3f898189ec5",
+    "date": "2026-12-24"
+  },
+  "/extension/alefragnani.project-manager": {
+    "hash": "9c80aa11c5457567f36953e5",
+    "date": "2026-12-24"
+  },
+  "/extension/eg2.vscode-npm-script": {
+    "hash": "87e5542bc21abd55261bc76e",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.hexeditor": {
+    "hash": "9363c004b0973782bc749e77",
+    "date": "2026-12-24"
+  },
+  "/extension/platformio.platformio-ide": {
+    "hash": "b5fdf325b2a3c251f88f5887",
+    "date": "2026-12-24"
+  },
+  "/extension/franneck94.c-cpp-runner": {
+    "hash": "1ec5afc390d167685f77306d",
+    "date": "2026-12-24"
+  },
+  "/extension/akamud.vscode-theme-onedark": {
+    "hash": "f5c905642a5857ad8fc24345",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-ko": {
+    "hash": "1382cb9e0c1dadcd80781a8b",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.vscode-typescript-next": {
+    "hash": "d1f346ca32c1042e010baa1d",
+    "date": "2026-12-24"
+  },
+  "/extension/mtxr.sqltools": {
+    "hash": "104bdcb7e58e5fc3cb7e57f6",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.remotehub": {
+    "hash": "36392447fef61eadbffaa647",
+    "date": "2026-12-24"
+  },
+  "/extension/DEVSENSE.phptools-vscode": {
+    "hash": "2ad3dc8e8381d31d6e0a50cd",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-spring-initializr": {
+    "hash": "d35f8d119f352184b7b1174e",
+    "date": "2026-12-24"
+  },
+  "/extension/rust-lang.rust-analyzer": {
+    "hash": "9f5511e822df1c4a555bd2f0",
+    "date": "2026-12-24"
+  },
+  "/extension/HashiCorp.terraform": {
+    "hash": "3094bf47de3729e0b30c8732",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.remote-repositories": {
+    "hash": "a4505f3aed99463521854f5f",
+    "date": "2026-12-24"
+  },
+  "/extension/DEVSENSE.composer-php-vscode": {
+    "hash": "987b5898a87a5500231b3765",
+    "date": "2026-12-24"
+  },
+  "/extension/GrapeCity.gc-excelviewer": {
+    "hash": "5c707069ade8593ab6d2da27",
+    "date": "2026-12-24"
+  },
+  "/extension/Oracle.oracle-java": {
+    "hash": "300de0ff5f6d6e5671aa3d56",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-fr": {
+    "hash": "f468d38a8ad912f475dfa524",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-edgedevtools.vscode-edge-devtools": {
+    "hash": "d34f8a51788807e1c340d1a8",
+    "date": "2026-12-24"
+  },
+  "/extension/tht13.python": {
+    "hash": "e9269cceb64657322e79d09d",
+    "date": "2026-12-24"
+  },
+  "/extension/DEVSENSE.profiler-php-vscode": {
+    "hash": "2c86f31778ffa271bc658db8",
+    "date": "2026-12-24"
+  },
+  "/extension/CoenraadS.bracket-pair-colorizer-2": {
+    "hash": "9412bc681a08e879fddcc55c",
+    "date": "2026-12-24"
+  },
+  "/extension/burkeholland.simple-react-snippets": {
+    "hash": "0604a1cf85ffc77b8224ee91",
+    "date": "2026-12-24"
+  },
+  "/extension/codezombiech.gitignore": {
+    "hash": "06477dad0e5bf39bae976f8d",
+    "date": "2026-12-24"
+  },
+  "/extension/xdebug.php-pack": {
+    "hash": "253341ddcf65920d05ab8d4d",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azurefunctions": {
+    "hash": "b80031eb371836a0424ee4a7",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.azure-repos": {
+    "hash": "27349623a54a4ad796cb015e",
+    "date": "2026-12-24"
+  },
+  "/extension/msjsdiag.vscode-react-native": {
+    "hash": "2497980ad146684070c63479",
+    "date": "2026-12-24"
+  },
+  "/extension/saoudrizwan.claude-dev": {
+    "hash": "ad53e719ea2ad241bb7dc3f3",
+    "date": "2026-12-24"
+  },
+  "/extension/wayou.vscode-todo-highlight": {
+    "hash": "fc3e49152b1d8869245d50b7",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-mssql.data-workspace-vscode": {
+    "hash": "05fa82fb0010f90cb311cd16",
+    "date": "2026-12-24"
+  },
+  "/extension/zobo.php-intellisense": {
+    "hash": "09822c8be786686572841cb6",
+    "date": "2026-12-24"
+  },
+  "/extension/DEVSENSE.intelli-php-vscode": {
+    "hash": "60c8d979dc9f1adb21d3b10e",
+    "date": "2026-12-24"
+  },
+  "/extension/danielpinto8zz6.c-cpp-compile-run": {
+    "hash": "bac325151dbbd37075d26b7e",
+    "date": "2026-12-24"
+  },
+  "/extension/vmware.vscode-spring-boot": {
+    "hash": "36dda72532c28ba65ee339ba",
+    "date": "2026-12-24"
+  },
+  "/extension/James-Yu.latex-workshop": {
+    "hash": "2dfa8263046921f721edf00f",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-mssql.sql-database-projects-vscode": {
+    "hash": "a10a024ff24dc74111c8bde9",
+    "date": "2026-12-24"
+  },
+  "/extension/sidthesloth.html5-boilerplate": {
+    "hash": "f9fca40e6eb58bcdabe0fe8b",
+    "date": "2026-12-24"
+  },
+  "/extension/Equinusocio.vsc-material-theme-icons": {
+    "hash": "d1e2d55bec849c10afaf22ff",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-de": {
+    "hash": "b84085625efba1e3849b98ee",
+    "date": "2026-12-24"
+  },
+  "/extension/Google.geminicodeassist": {
+    "hash": "cd7714abfef4b23cc678f36a",
+    "date": "2026-12-24"
+  },
+  "/extension/felixfbecker.php-intellisense": {
+    "hash": "b0b5ac3a7ca0c5fd4eaf8f48",
+    "date": "2026-12-24"
+  },
+  "/extension/writenothing.no-code": {
+    "hash": "786be5f627021e489b9e49ad",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-mssql.sql-bindings-vscode": {
+    "hash": "df3cf110f544a02fcde462ba",
+    "date": "2026-12-24"
+  },
+  "/extension/hbenl.vscode-test-explorer": {
+    "hash": "cc6b3f372f1dbf63b9737076",
+    "date": "2026-12-24"
+  },
+  "/extension/wix.vscode-import-cost": {
+    "hash": "c29623e598aa48bb8519ee10",
+    "date": "2026-12-24"
+  },
+  "/extension/bierner.markdown-mermaid": {
+    "hash": "db4b12ecd749ba15c9c2d5e3",
+    "date": "2026-12-24"
+  },
+  "/extension/firefox-devtools.vscode-firefox-debug": {
+    "hash": "d6cc8d036b88b23d15cf071a",
+    "date": "2026-12-24"
+  },
+  "/extension/steoates.autoimport": {
+    "hash": "da4965afbe1fb5899cc30872",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-vsliveshare.vsliveshare-audio": {
+    "hash": "1fb54795ca70c82e97c52d0d",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-spring-boot-dashboard": {
+    "hash": "5796dc1736543c231ad64bc9",
+    "date": "2026-12-24"
+  },
+  "/extension/johnpapa.Angular2": {
+    "hash": "9eafabf27ece10ffc981c439",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.test-adapter-converter": {
+    "hash": "168847117223db945eefb09d",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-zh-hant": {
+    "hash": "f6056f0f074b827f7bb8a2b6",
+    "date": "2026-12-24"
+  },
+  "/extension/AmazonWebServices.aws-toolkit-vscode": {
+    "hash": "4b51d435aafcaa479f2dc63b",
+    "date": "2026-12-24"
+  },
+  "/extension/Blackboxapp.blackbox": {
+    "hash": "a4dd6b71a1eb5892959bf618",
+    "date": "2026-12-24"
+  },
+  "/extension/charliermarsh.ruff": {
+    "hash": "2b441cd1d5159d36b2486f68",
+    "date": "2026-12-24"
+  },
+  "/extension/alefragnani.Bookmarks": {
+    "hash": "b4140918d7e33fb0f4107cee",
+    "date": "2026-12-24"
+  },
+  "/extension/tamasfe.even-better-toml": {
+    "hash": "e11482eadd53d2f7424e81a4",
+    "date": "2026-12-24"
+  },
+  "/extension/austin.code-gnu-global": {
+    "hash": "68639f93657b8ab3005e4e2a",
+    "date": "2026-12-24"
+  },
+  "/extension/onecentlin.laravel-blade": {
+    "hash": "6b9b9726bbdaa34ef550d142",
+    "date": "2026-12-24"
+  },
+  "/extension/rvest.vs-code-prettier-eslint": {
+    "hash": "621190c49905849a54e69b75",
+    "date": "2026-12-24"
+  },
+  "/extension/vmware.vscode-boot-dev-pack": {
+    "hash": "263128242b0537ee5a82a077",
+    "date": "2026-12-24"
+  },
+  "/extension/hollowtree.vue-snippets": {
+    "hash": "6fca21ff10d12077413de8da",
+    "date": "2026-12-24"
+  },
+  "/extension/alexcvzz.vscode-sqlite": {
+    "hash": "a964871b48de08943715d571",
+    "date": "2026-12-24"
+  },
+  "/extension/SonarSource.sonarlint-vscode": {
+    "hash": "d69854847d794a0597b1121f",
+    "date": "2026-12-24"
+  },
+  "/extension/Continue.continue": {
+    "hash": "a65feaedb9bedaf6b94489e0",
+    "date": "2026-12-24"
+  },
+  "/extension/ziyasal.vscode-open-in-github": {
+    "hash": "2b807d30f6148e553e81b1ac",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.vscode-typescript-tslint-plugin": {
+    "hash": "079e1e1e0bc0cabecac7abd2",
+    "date": "2026-12-24"
+  },
+  "/extension/johnpapa.vscode-peacock": {
+    "hash": "72ef1c1e8007ba9dcb263390",
+    "date": "2026-12-24"
+  },
+  "/extension/cweijan.dbclient-jdbc": {
+    "hash": "97e93085a0c82b7cebf42a0f",
+    "date": "2026-12-24"
+  },
+  "/extension/magicstack.MagicPython": {
+    "hash": "a00a42f9ce0f3cc7a9fd6303",
+    "date": "2026-12-24"
+  },
+  "/extension/WallabyJs.quokka-vscode": {
+    "hash": "f723098e443b3b8946ca98e4",
+    "date": "2026-12-24"
+  },
+  "/extension/yzane.markdown-pdf": {
+    "hash": "34661d51c6aa84a5e98d67b0",
+    "date": "2026-12-24"
+  },
+  "/extension/hediet.vscode-drawio": {
+    "hash": "3da245299a1ed92cac65165a",
+    "date": "2026-12-24"
+  },
+  "/extension/kisstkondoros.vscode-gutter-preview": {
+    "hash": "d07831b415719f3acf5f75b7",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-dotnettools.vscodeintellicode-csharp": {
+    "hash": "07fec3baedadab9fd5cda35d",
+    "date": "2026-12-24"
+  },
+  "/extension/Equinusocio.vsc-material-theme": {
+    "hash": "bef8063a6ac7b1890534ca7b",
+    "date": "2026-12-24"
+  },
+  "/extension/Shan.code-settings-sync": {
+    "hash": "09ad50bf64e320fff3673e20",
+    "date": "2026-12-24"
+  },
+  "/extension/teabyii.ayu": {
+    "hash": "6850da475cfbc23837e9d2cd",
+    "date": "2026-12-24"
+  },
+  "/extension/ZainChen.json": {
+    "hash": "4ae6b18352fcdf90ce0ba011",
+    "date": "2026-12-24"
+  },
+  "/extension/monokai.theme-monokai-pro-vscode": {
+    "hash": "c7a0a43e540f06d359d96795",
+    "date": "2026-12-24"
+  },
+  "/extension/mgmcdermott.vscode-language-babel": {
+    "hash": "ff6906b53f76e37b610e3070",
+    "date": "2026-12-24"
+  },
+  "/extension/adpyke.codesnap": {
+    "hash": "bf16ab687c9cd9d31309bd09",
+    "date": "2026-12-24"
+  },
+  "/extension/vsls-contrib.gitdoc": {
+    "hash": "9c79f8ad7441b786c120feec",
+    "date": "2026-12-24"
+  },
+  "/extension/lonefy.vscode-JS-CSS-HTML-formatter": {
+    "hash": "c6b844d024f5df9a52cdbe30",
+    "date": "2026-12-24"
+  },
+  "/extension/Codeium.codeium": {
+    "hash": "bc54af47cfcd41bff9b93490",
+    "date": "2026-12-24"
+  },
+  "/extension/waderyan.gitblame": {
+    "hash": "a9d0785083cb12834f97e22c",
+    "date": "2026-12-24"
+  },
+  "/extension/Orta.vscode-jest": {
+    "hash": "35b83aeb62330327205526d6",
+    "date": "2026-12-24"
+  },
+  "/extension/thekalinga.bootstrap4-vscode": {
+    "hash": "bd6fef0b1e6bbafab1e13e43",
+    "date": "2026-12-24"
+  },
+  "/extension/rebornix.Ruby": {
+    "hash": "9139a954f6e1db3253fc5d0b",
+    "date": "2026-12-24"
+  },
+  "/extension/qwtel.sqlite-viewer": {
+    "hash": "70928baa7ef3e56af5db1902",
+    "date": "2026-12-24"
+  },
+  "/extension/donjayamanne.git-extension-pack": {
+    "hash": "74cbce7307dfde89f7cf4292",
+    "date": "2026-12-24"
+  },
+  "/extension/jebbs.plantuml": {
+    "hash": "3f438d9a7dd3119a46643204",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-it": {
+    "hash": "befcc2e2c24a6685d50347c0",
+    "date": "2026-12-24"
+  },
+  "/extension/johnpapa.winteriscoming": {
+    "hash": "1c608447f32bbf2c4cebef6b",
+    "date": "2026-12-24"
+  },
+  "/extension/inferrinizzard.prettier-sql-vscode": {
+    "hash": "17a45f2f11822d8eabcae2e0",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-cosmosdb": {
+    "hash": "fbe3ba1b1002429d005eebae",
+    "date": "2026-12-24"
+  },
+  "/extension/Equinusocio.vsc-community-material-theme": {
+    "hash": "a90b63f687463767e45e8a6e",
+    "date": "2026-12-24"
+  },
+  "/extension/rodrigovallades.es7-react-js-snippets": {
+    "hash": "07ca938bb119ba4588b25d79",
+    "date": "2026-12-24"
+  },
+  "/extension/shardulm94.trailing-spaces": {
+    "hash": "75967fee991916775898d866",
+    "date": "2026-12-24"
+  },
+  "/extension/stylelint.vscode-stylelint": {
+    "hash": "a075014e006983319290175b",
+    "date": "2026-12-24"
+  },
+  "/extension/georgewfraser.vscode-javac": {
+    "hash": "65d98842b9be80988faa179b",
+    "date": "2026-12-24"
+  },
+  "/extension/REditorSupport.r": {
+    "hash": "699adb39955ec821c7983359",
+    "date": "2026-12-24"
+  },
+  "/extension/sdras.night-owl": {
+    "hash": "ff9603c43ae8bcee0da48513",
+    "date": "2026-12-24"
+  },
+  "/extension/Prisma.prisma": {
+    "hash": "69fc613cd4bb68619f768bf5",
+    "date": "2026-12-24"
+  },
+  "/extension/GitLab.gitlab-workflow": {
+    "hash": "0e4fef6908df83abcde15008",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.pylint": {
+    "hash": "d0ba1af4387ef42cfeb5c5ac",
+    "date": "2026-12-24"
+  },
+  "/extension/sdras.vue-vscode-snippets": {
+    "hash": "b088acb8c9b857e9052017fa",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.js-debug-nightly": {
+    "hash": "7756539aeac02d82b7341334",
+    "date": "2026-12-24"
+  },
+  "/extension/vincaslt.highlight-matching-tag": {
+    "hash": "1eb4fc74392f0bff6b1a7f32",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azureappservice": {
+    "hash": "29e9606842faeef6bfa44571",
+    "date": "2026-12-24"
+  },
+  "/extension/Atlassian.atlascode": {
+    "hash": "21cb31ba0989ee80a9652479",
+    "date": "2026-12-24"
+  },
+  "/extension/CS50.extension-uninstaller": {
+    "hash": "3b7f59059009babd44eca9a9",
+    "date": "2026-12-24"
+  },
+  "/extension/formulahendry.auto-complete-tag": {
+    "hash": "57facfc056029328bd7b27ce",
+    "date": "2026-12-24"
+  },
+  "/extension/openai.codex-audio": {
+    "hash": "144290b89bf909c587be3073",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-playwright.playwright": {
+    "hash": "0420844bfae1f66a0b5ae492",
+    "date": "2026-12-24"
+  },
+  "/extension/llvm-vs-code-extensions.vscode-clangd": {
+    "hash": "9f3a8eac76862106b0796b13",
+    "date": "2026-12-24"
+  },
+  "/extension/rifi2k.format-html-in-php": {
+    "hash": "066f0ed39f86d9502112757a",
+    "date": "2026-12-24"
+  },
+  "/extension/awwsky.csharpfixformatfixed": {
+    "hash": "d952a2a41d081ecf2f59c60f",
+    "date": "2026-12-24"
+  },
+  "/extension/yandeu.five-server": {
+    "hash": "6f1255e089103c7c553c54e2",
+    "date": "2026-12-24"
+  },
+  "/extension/mongodb.mongodb-vscode": {
+    "hash": "fb1f12122fa01649d5d309b2",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-pl": {
+    "hash": "35ab35470a5ba2ba07b31d6d",
+    "date": "2026-12-24"
+  },
+  "/extension/Syler.sass-indented": {
+    "hash": "6500c797daaa3e911b8d60bd",
+    "date": "2026-12-24"
+  },
+  "/extension/brapifra.phpserver": {
+    "hash": "338baa5cd5f688ff907d8cb6",
+    "date": "2026-12-24"
+  },
+  "/extension/dongli.python-preview": {
+    "hash": "ee05ffa409930dd39029e9d5",
+    "date": "2026-12-24"
+  },
+  "/extension/onecentlin.laravel5-snippets": {
+    "hash": "cf15e516eb6aadfab33cec8f",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.fabric8-analytics": {
+    "hash": "ffc50be5357e22f063a8acc2",
+    "date": "2026-12-24"
+  },
+  "/extension/jasonnutter.search-node-modules": {
+    "hash": "a702b0cef40cbc4335da2f5e",
+    "date": "2026-12-24"
+  },
+  "/extension/cweijan.vscode-mysql-client2": {
+    "hash": "6651eff3f781414bc7b7879b",
+    "date": "2026-12-24"
+  },
+  "/extension/quicktype.quicktype": {
+    "hash": "28dcd2974ac76e80ec4b2f39",
+    "date": "2026-12-24"
+  },
+  "/extension/wingrunr21.vscode-ruby": {
+    "hash": "e692d99cfd8019221a80f839",
+    "date": "2026-12-24"
+  },
+  "/extension/enkia.tokyo-night": {
+    "hash": "39fbb18eeb7b913857714e18",
+    "date": "2026-12-24"
+  },
+  "/extension/tht13.html-preview-vscode": {
+    "hash": "6323233cccc6d6c242080a77",
+    "date": "2026-12-24"
+  },
+  "/extension/zxh404.vscode-proto3": {
+    "hash": "28d1a787a42da25581ea6b05",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azurestorage": {
+    "hash": "8dde65febfaad6ce02e193c6",
+    "date": "2026-12-24"
+  },
+  "/extension/bierner.markdown-preview-github-styles": {
+    "hash": "fb039ec56ab1b7f45bfdbddd",
+    "date": "2026-12-24"
+  },
+  "/extension/mohsen1.prettify-json": {
+    "hash": "c9417a7b2b8616c65f943324",
+    "date": "2026-12-24"
+  },
+  "/extension/azemoh.one-monokai": {
+    "hash": "d152adf68fd72be79d69f2df",
+    "date": "2026-12-24"
+  },
+  "/extension/mathematic.vscode-pdf": {
+    "hash": "0cd301b4d820aede79f49b7e",
+    "date": "2026-12-24"
+  },
+  "/extension/Blackboxapp.blackboxagent": {
+    "hash": "fa8396832617f00a72a2b4ec",
+    "date": "2026-12-24"
+  },
+  "/extension/docker.docker": {
+    "hash": "986f55986c95bbc2cb740bde",
+    "date": "2026-12-24"
+  },
+  "/extension/GraphQL.vscode-graphql-syntax": {
+    "hash": "64b502f27a7b3c7edd4e5a65",
+    "date": "2026-12-24"
+  },
+  "/extension/GraphQL.vscode-graphql": {
+    "hash": "b82a820b09077374793383f0",
+    "date": "2026-12-24"
+  },
+  "/extension/eg2.tslint": {
+    "hash": "a81df58a89f1740b688e9125",
+    "date": "2026-12-24"
+  },
+  "/extension/VisualStudioToolsForUnity.vstuc": {
+    "hash": "18c7f0797ea5188d1aaa8ff2",
+    "date": "2026-12-24"
+  },
+  "/extension/svelte.svelte-vscode": {
+    "hash": "cc573b2930f23ffd829723b0",
+    "date": "2026-12-24"
+  },
+  "/extension/tonybaloney.vscode-pets": {
+    "hash": "0eb009335244007856982c91",
+    "date": "2026-12-24"
+  },
+  "/extension/Alibaba-Cloud.tongyi-lingma": {
+    "hash": "6cb55f99425da5378e6d9532",
+    "date": "2026-12-24"
+  },
+  "/extension/Postman.postman-for-vscode": {
+    "hash": "1be5d2f7a7f4195f8fdfe7dd",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.notepadplusplus-keybindings": {
+    "hash": "321c4097fccb78cbfe9a3403",
+    "date": "2026-12-24"
+  },
+  "/extension/foxundermoon.shell-format": {
+    "hash": "7368f1c5107f55379ec50ad3",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-toolsai.vscode-ai": {
+    "hash": "10dccf8955ea114b6371593b",
+    "date": "2026-12-24"
+  },
+  "/extension/xabikos.ReactSnippets": {
+    "hash": "bd584cdf4cb785519eeb2e76",
+    "date": "2026-12-24"
+  },
+  "/extension/amiralizadeh9480.laravel-extra-intellisense": {
+    "hash": "5fb5b99d9af9b2292fda13af",
+    "date": "2026-12-24"
+  },
+  "/extension/george-alisson.html-preview-vscode": {
+    "hash": "b08abddd8c57d62e14cb7fe1",
+    "date": "2026-12-24"
+  },
+  "/extension/xaver.clang-format": {
+    "hash": "d9ef14955426ebbaf3d94014",
+    "date": "2026-12-24"
+  },
+  "/extension/glenn2223.live-sass": {
+    "hash": "185642cdc3813307b8ea32d6",
+    "date": "2026-12-24"
+  },
+  "/extension/Mikael.Angular-BeastCode": {
+    "hash": "b77ceb5da33c0e0e532e1338",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode-core": {
+    "hash": "e14e88b7478fdf5bab0a08f4",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-vsliveshare.vsliveshare-pack": {
+    "hash": "ab08a48d783f1c19646c9dfc",
+    "date": "2026-12-24"
+  },
+  "/extension/formulahendry.vscode-mysql": {
+    "hash": "b7f1574ca420dd7586e9dbbf",
+    "date": "2026-12-24"
+  },
+  "/extension/whizkydee.material-palenight-theme": {
+    "hash": "4eafc06fae197b38833d02d4",
+    "date": "2026-12-24"
+  },
+  "/extension/icrawl.discord-vscode": {
+    "hash": "b6f9a4a3ea76ab49e94d4450",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-cs": {
+    "hash": "2109adc811b20af6d305b586",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.azurecli": {
+    "hash": "86baf770abbc9de04c1c6508",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-toolsai.vscode-ai-remote": {
+    "hash": "767ace4cd7af1377203e7973",
+    "date": "2026-12-24"
+  },
+  "/extension/LittleFoxTeam.vscode-python-test-adapter": {
+    "hash": "24fddba1bc56ca958b495813",
+    "date": "2026-12-24"
+  },
+  "/extension/ryannaddy.laravel-artisan": {
+    "hash": "0b6bbe98c7d80322d803350f",
+    "date": "2026-12-24"
+  },
+  "/extension/Vue.vscode-typescript-vue-plugin": {
+    "hash": "f6fe2e66447e11de05188937",
+    "date": "2026-12-24"
+  },
+  "/extension/ritwickdey.live-sass": {
+    "hash": "f497320c89648d5dd60be708",
+    "date": "2026-12-24"
+  },
+  "/extension/2gua.rainbow-brackets": {
+    "hash": "8b95480278be44ca573f0dd5",
+    "date": "2026-12-24"
+  },
+  "/extension/janisdd.vscode-edit-csv": {
+    "hash": "0e08d39258875041d1dc610f",
+    "date": "2026-12-24"
+  },
+  "/extension/RobbOwen.synthwave-vscode": {
+    "hash": "ad8f605d0b44af21b3a726c2",
+    "date": "2026-12-24"
+  },
+  "/extension/pflannery.vscode-versionlens": {
+    "hash": "e8c23674b2a06ea35fc12c05",
+    "date": "2026-12-24"
+  },
+  "/extension/DanielSanMedium.dscodegpt": {
+    "hash": "4e0261b3bd6970d843d902f9",
+    "date": "2026-12-24"
+  },
+  "/extension/ionutvmi.path-autocomplete": {
+    "hash": "dcede7220d1b47f68fa61eca",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azurevirtualmachines": {
+    "hash": "6fd1ba76e2cbc25443489250",
+    "date": "2026-12-24"
+  },
+  "/extension/jock.svg": {
+    "hash": "25a510d9bacecd01786dee9a",
+    "date": "2026-12-24"
+  },
+  "/extension/codingyu.laravel-goto-view": {
+    "hash": "f5ad372218f8c119b2f683e3",
+    "date": "2026-12-24"
+  },
+  "/extension/shufo.vscode-blade-formatter": {
+    "hash": "e6dbc337b9cf293e52199831",
+    "date": "2026-12-24"
+  },
+  "/extension/timonwong.shellcheck": {
+    "hash": "7a4126cfcd7c65e3923f55c0",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.vscode-node-azure-pack": {
+    "hash": "19c413a303360df49a5f6c6d",
+    "date": "2026-12-24"
+  },
+  "/extension/k--kato.intellij-idea-keybindings": {
+    "hash": "9b5cfa756d1b061949a4838d",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-toolsai.datawrangler": {
+    "hash": "dfbd30c9ad0b04900a9b394e",
+    "date": "2026-12-24"
+  },
+  "/extension/alexisvt.flutter-snippets": {
+    "hash": "bba2b0139704e6bf3c7e8500",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.anaconda-extension-pack": {
+    "hash": "3eb2521b07a7410e21a76492",
+    "date": "2026-12-24"
+  },
+  "/extension/leizongmin.node-module-intellisense": {
+    "hash": "65b7329ef6b74470b193506a",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode-apex": {
+    "hash": "75cc3fcfdd0fb736c989ce44",
+    "date": "2026-12-24"
+  },
+  "/extension/anseki.vscode-color": {
+    "hash": "b63c79eb681dccec53dc9341",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.sublime-keybindings": {
+    "hash": "bbe997a03d8f24331b66297a",
+    "date": "2026-12-24"
+  },
+  "/extension/dbaeumer.jshint": {
+    "hash": "492aed28f5daeeefeb84c58b",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-commons": {
+    "hash": "91cd4ac8dc68976c2b668af3",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azurestaticwebapps": {
+    "hash": "b983858ce84d61eae76efd92",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azure-github-copilot": {
+    "hash": "f3d10fa40b88b66eaae4e814",
+    "date": "2026-12-24"
+  },
+  "/extension/sumneko.lua": {
+    "hash": "74937b4a84fa9cf351a53500",
+    "date": "2026-12-24"
+  },
+  "/extension/nrwl.angular-console": {
+    "hash": "68f0afd956f6baafa7db8c4a",
+    "date": "2026-12-24"
+  },
+  "/extension/emmanuelbeziat.vscode-great-icons": {
+    "hash": "f251f425a61de98716fb811b",
+    "date": "2026-12-24"
+  },
+  "/extension/ahmadawais.shades-of-purple": {
+    "hash": "00084b0f389bdd9bc9ff1b84",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.azure-dev": {
+    "hash": "1eb225ac428341225c46c2ea",
+    "date": "2026-12-24"
+  },
+  "/extension/yoavbls.pretty-ts-errors": {
+    "hash": "6194d8293329b8081c605295",
+    "date": "2026-12-24"
+  },
+  "/extension/firsttris.vscode-jest-runner": {
+    "hash": "d49d0c7519c58987c7cbe968",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode-lightning": {
+    "hash": "a3a93641a94392401a8259d3",
+    "date": "2026-12-24"
+  },
+  "/extension/MehediDracula.php-namespace-resolver": {
+    "hash": "2afb33e312d62e91dfa29997",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode-visualforce": {
+    "hash": "3e5f597f54d1ec387d8c71d2",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode-lwc": {
+    "hash": "f014320e060a236775d49d21",
+    "date": "2026-12-24"
+  },
+  "/extension/donjayamanne.jquerysnippets": {
+    "hash": "1e1b485a0f28d6296f4d5f2b",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode-apex-replay-debugger": {
+    "hash": "a994446ecf0f6b2fe2e74830",
+    "date": "2026-12-24"
+  },
+  "/extension/detachhead.basedpyright": {
+    "hash": "d14f7d838161b6538991a4cf",
+    "date": "2026-12-24"
+  },
+  "/extension/figma.figma-vscode-extension": {
+    "hash": "769415fdeb48ea9d2a23a322",
+    "date": "2026-12-24"
+  },
+  "/extension/mrmlnc.vscode-scss": {
+    "hash": "8ed06912d2e392319b095907",
+    "date": "2026-12-24"
+  },
+  "/extension/vsciot-vscode.vscode-arduino": {
+    "hash": "1e97e5da508072f30d1452c6",
+    "date": "2026-12-24"
+  },
+  "/extension/almenon.arepl": {
+    "hash": "2c4bb86b1b04a78bc74076a2",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.vscode-serial-monitor": {
+    "hash": "8a7ff1e142348ecbccbaed76",
+    "date": "2026-12-24"
+  },
+  "/extension/jcbuisson.vue": {
+    "hash": "cb9b9297a626eac30dcabab6",
+    "date": "2026-12-24"
+  },
+  "/extension/bianxianyang.htmlplay": {
+    "hash": "c1d3f156c7c2fc111661a19b",
+    "date": "2026-12-24"
+  },
+  "/extension/tushortz.python-extended-snippets": {
+    "hash": "94e91902469692f430fa5b25",
+    "date": "2026-12-24"
+  },
+  "/extension/BracketPairColorDLW.bracket-pair-color-dlw": {
+    "hash": "cb1b961a2be2c946c1c8d7f4",
+    "date": "2026-12-24"
+  },
+  "/extension/GoogleCloudTools.cloudcode": {
+    "hash": "2a2d3db19edc6faa0ca71881",
+    "date": "2026-12-24"
+  },
+  "/extension/mohd-akram.vscode-html-format": {
+    "hash": "1e4cdc811174677801d57589",
+    "date": "2026-12-24"
+  },
+  "/extension/aeschli.vscode-css-formatter": {
+    "hash": "290e9f144c9d0a8e7981145d",
+    "date": "2026-12-24"
+  },
+  "/extension/mathiasfrohlich.Kotlin": {
+    "hash": "4f7834eff30f1e264681e2cf",
+    "date": "2026-12-24"
+  },
+  "/extension/njqdev.vscode-python-typehint": {
+    "hash": "e1f2d4974eeacbfe91c76778",
+    "date": "2026-12-24"
+  },
+  "/extension/ChakrounAnas.turbo-console-log": {
+    "hash": "6cee5b5d504ecb984e32fb9f",
+    "date": "2026-12-24"
+  },
+  "/extension/RooVeterinaryInc.roo-cline": {
+    "hash": "6c325d4cc0a2c8443a26840c",
+    "date": "2026-12-24"
+  },
+  "/extension/MarsCode.marscode-extension": {
+    "hash": "51aedcb643c1e1847f2ca763",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforce-vscode-slds": {
+    "hash": "54046f87105c8863fb585070",
+    "date": "2026-12-24"
+  },
+  "/extension/mgesbert.python-path": {
+    "hash": "4e378fa3856820a9ef4ece45",
+    "date": "2026-12-24"
+  },
+  "/extension/Unity.unity-debug": {
+    "hash": "b433e3a3c137190de6b98d95",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-hu": {
+    "hash": "6b57bf2eab6629efcdf9c43f",
+    "date": "2026-12-24"
+  },
+  "/extension/bungcip.better-toml": {
+    "hash": "7b06f831d6ee4a294347f231",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-python.flake8": {
+    "hash": "920993c84516187d4752863b",
+    "date": "2026-12-24"
+  },
+  "/extension/michelemelluso.code-beautifier": {
+    "hash": "2cc1e9e73f98042249aef09a",
+    "date": "2026-12-24"
+  },
+  "/extension/mitaki28.vscode-clang": {
+    "hash": "fd733dfac3938bd2cc3b3ac4",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode": {
+    "hash": "f996c3f791a994f0be42b489",
+    "date": "2026-12-24"
+  },
+  "/extension/adpyke.vscode-sql-formatter": {
+    "hash": "7006f4bdf7d66dfc60b3932d",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azurecontainerapps": {
+    "hash": "909dc2261e6fa57743eb652d",
+    "date": "2026-12-24"
+  },
+  "/extension/styled-components.vscode-styled-components": {
+    "hash": "c6cc96c5e112b8479d5b8833",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.migrate-java-to-azure": {
+    "hash": "a515f24bb70a92a67d3341ed",
+    "date": "2026-12-24"
+  },
+  "/extension/Shopify.ruby-lsp": {
+    "hash": "93f4c6dd4c79c13ae9c43db3",
+    "date": "2026-12-24"
+  },
+  "/extension/sibiraj-s.vscode-scss-formatter": {
+    "hash": "65d6ae9e8519c1facc1026c7",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-dotnettools.dotnet-interactive-vscode": {
+    "hash": "778a20f62cb4924fc5743760",
+    "date": "2026-12-24"
+  },
+  "/extension/Ionide.Ionide-fsharp": {
+    "hash": "92277cf435802d94bfa50c4d",
+    "date": "2026-12-24"
+  },
+  "/extension/wesbos.theme-cobalt2": {
+    "hash": "58211c5027dede45f46876a9",
+    "date": "2026-12-24"
+  },
+  "/extension/neilbrayfield.php-docblocker": {
+    "hash": "ef23bf00403b389b416ee209",
+    "date": "2026-12-24"
+  },
+  "/extension/AmazonWebServices.amazon-q-vscode": {
+    "hash": "d7c0831cbd2d1b34a242f7c1",
+    "date": "2026-12-24"
+  },
+  "/extension/mtxr.sqltools-driver-mysql": {
+    "hash": "cd675358804f755ef2b384e9",
+    "date": "2026-12-24"
+  },
+  "/extension/kleber-swf.unity-code-snippets": {
+    "hash": "fedd853f2b83ee7cd711c2d4",
+    "date": "2026-12-24"
+  },
+  "/extension/serayuzgur.crates": {
+    "hash": "25436f100413616847eee921",
+    "date": "2026-12-24"
+  },
+  "/extension/rust-lang.rust": {
+    "hash": "8b40e220347d322f1afc8f67",
+    "date": "2026-12-24"
+  },
+  "/extension/wmaurer.change-case": {
+    "hash": "c741aa3dde9cea30a5072684",
+    "date": "2026-12-24"
+  },
+  "/extension/file-icons.file-icons": {
+    "hash": "b9e99095e171356af981b62a",
+    "date": "2026-12-24"
+  },
+  "/extension/miguelsolorio.fluent-icons": {
+    "hash": "f59a75176dfa8c04baf3344e",
+    "date": "2026-12-24"
+  },
+  "/extension/formulahendry.terminal": {
+    "hash": "ee4c22f096c8fcc22a3b89f7",
+    "date": "2026-12-24"
+  },
+  "/extension/jchannon.csharpextensions": {
+    "hash": "a6b4c1694d98ba809511d2bb",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode-soql": {
+    "hash": "5de116e137a2ef9c0cba34eb",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azure-mcp-server": {
+    "hash": "19666a04e44bbc8237aeb822",
+    "date": "2026-12-24"
+  },
+  "/extension/EQuimper.react-native-react-redux": {
+    "hash": "9ced74135d2c8a06e279410a",
+    "date": "2026-12-24"
+  },
+  "/extension/JuanBlanco.solidity": {
+    "hash": "0d42da299ea953eee083f807",
+    "date": "2026-12-24"
+  },
+  "/extension/kilocode.Kilo-Code": {
+    "hash": "55a1211e7c6a8cdab89399e6",
+    "date": "2026-12-24"
+  },
+  "/extension/marus25.cortex-debug": {
+    "hash": "974fa0c8b083a91df8dfc703",
+    "date": "2026-12-24"
+  },
+  "/extension/mcu-debug.debug-tracker-vscode": {
+    "hash": "eb8cf9ea98b1be0a0443d745",
+    "date": "2026-12-24"
+  },
+  "/extension/espressif.esp-idf-extension": {
+    "hash": "b183212426b79d61a5c23b92",
+    "date": "2026-12-24"
+  },
+  "/extension/4ops.terraform": {
+    "hash": "9766c8f61e635ae344b81a46",
+    "date": "2026-12-24"
+  },
+  "/extension/pnp.polacode": {
+    "hash": "0d21781724ba7d02b751efd2",
+    "date": "2026-12-24"
+  },
+  "/extension/csstools.postcss": {
+    "hash": "a366b444f27ebd73820ff142",
+    "date": "2026-12-24"
+  },
+  "/extension/MS-CEINTL.vscode-language-pack-bg": {
+    "hash": "9cdce3e6e8fd5c19aa360827",
+    "date": "2026-12-24"
+  },
+  "/extension/josetr.cmake-language-support-vscode": {
+    "hash": "e093bc952f2c6eebb1469a88",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-bicep": {
+    "hash": "4dc4e064f04ddb52037b86a6",
+    "date": "2026-12-24"
+  },
+  "/extension/mcu-debug.memory-view": {
+    "hash": "3c0314bd10b3b54104b299a9",
+    "date": "2026-12-24"
+  },
+  "/extension/rbbit.typescript-hero": {
+    "hash": "dbdbdb78f46bb2b998721078",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.salesforcedx-vscode-apex-debugger": {
+    "hash": "ca8b02219bdd477737ff5941",
+    "date": "2026-12-24"
+  },
+  "/extension/cweijan.vscode-office": {
+    "hash": "3f253d9011653077aed5753a",
+    "date": "2026-12-24"
+  },
+  "/extension/EliverLara.andromeda": {
+    "hash": "5cf291da67152a30d56f6b38",
+    "date": "2026-12-24"
+  },
+  "/extension/FallenMax.mithril-emmet": {
+    "hash": "7f462c406ede9c117b59a3f6",
+    "date": "2026-12-24"
+  },
+  "/extension/tombonnike.vscode-status-bar-format-toggle": {
+    "hash": "763f1a054d249e814ac2e696",
+    "date": "2026-12-24"
+  },
+  "/extension/mcu-debug.rtos-views": {
+    "hash": "4e201080503d7e90f5523c68",
+    "date": "2026-12-24"
+  },
+  "/extension/negokaz.live-server-preview": {
+    "hash": "b70b0979fe25b061f2c77092",
+    "date": "2026-12-24"
+  },
+  "/extension/IBM.output-colorizer": {
+    "hash": "69ea340d99e480146b18ace7",
+    "date": "2026-12-24"
+  },
+  "/extension/42Crunch.vscode-openapi": {
+    "hash": "878d8497f539a12021ca80a8",
+    "date": "2026-12-24"
+  },
+  "/extension/astro-build.astro-vscode": {
+    "hash": "43a1af0f84b3414fdd9bf2c1",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-windows-ai-studio.windows-ai-studio": {
+    "hash": "fe96254f96c7f6b8c2867526",
+    "date": "2026-12-24"
+  },
+  "/extension/jmrog.vscode-nuget-package-manager": {
+    "hash": "12d7fb0d3b39e65430d96b56",
+    "date": "2026-12-24"
+  },
+  "/extension/AnbuselvanRocky.bootstrap5-vscode": {
+    "hash": "c0f533af9e3a20b245559614",
+    "date": "2026-12-24"
+  },
+  "/extension/tal7aouy.theme": {
+    "hash": "547523316afdda6673642af5",
+    "date": "2026-12-24"
+  },
+  "/extension/mcu-debug.peripheral-viewer": {
+    "hash": "a71a37ea3164191ee9227f08",
+    "date": "2026-12-24"
+  },
+  "/extension/samuelcolvin.jinjahtml": {
+    "hash": "5aa66379cb3801693d9815c6",
+    "date": "2026-12-24"
+  },
+  "/extension/johnpapa.angular-essentials": {
+    "hash": "f8ef1dd5868c9353cd881cf0",
+    "date": "2026-12-24"
+  },
+  "/extension/DigitalBrainstem.javascript-ejs-support": {
+    "hash": "6230a80a9428901c5eb4610b",
+    "date": "2026-12-24"
+  },
+  "/extension/fwcd.kotlin": {
+    "hash": "914a7a4dcb97cddca9577af9",
+    "date": "2026-12-24"
+  },
+  "/extension/pmneo.tsimporter": {
+    "hash": "b899219d799f1d0e38e7723b",
+    "date": "2026-12-24"
+  },
+  "/extension/Natizyskunk.sftp": {
+    "hash": "e67759b0ffda61b50686871c",
+    "date": "2026-12-24"
+  },
+  "/extension/mshr-h.VerilogHDL": {
+    "hash": "3e59d4874fd05289e8500abe",
+    "date": "2026-12-24"
+  },
+  "/extension/eriklynd.json-tools": {
+    "hash": "922c5357e857b0d8a915ac8a",
+    "date": "2026-12-24"
+  },
+  "/extension/SimonSiefke.svg-preview": {
+    "hash": "69ef05bdb1b1e12ec956983f",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-dotnettools.vscode-dotnet-pack": {
+    "hash": "b889adf23d260b26c70f58d9",
+    "date": "2026-12-24"
+  },
+  "/extension/ckolkman.vscode-postgres": {
+    "hash": "ea7aeb9183395c8cbb133c8a",
+    "date": "2026-12-24"
+  },
+  "/extension/utsavm9.c-cpp-flag-debugging": {
+    "hash": "68bbf7e0899b19803694f54e",
+    "date": "2026-12-24"
+  },
+  "/extension/BeardedBear.beardedtheme": {
+    "hash": "2fce025f2d24da5bc6b32ffb",
+    "date": "2026-12-24"
+  },
+  "/extension/dustypomerleau.rust-syntax": {
+    "hash": "10e62a92367ac72e92a1f8a4",
+    "date": "2026-12-24"
+  },
+  "/extension/hars.CppSnippets": {
+    "hash": "74cae8a9ba6a74a1d8640d08",
+    "date": "2026-12-24"
+  },
+  "/extension/Catppuccin.catppuccin-vsc": {
+    "hash": "1ba1be73438541180a34e968",
+    "date": "2026-12-24"
+  },
+  "/extension/cyrilletuzi.angular-schematics": {
+    "hash": "681fbba9bde1a5768d7a2312",
+    "date": "2026-12-24"
+  },
+  "/extension/thebarkman.vscode-djaneiro": {
+    "hash": "987e21a999a626b605c99ed8",
+    "date": "2026-12-24"
+  },
+  "/extension/kreativ-software.csharpextensions": {
+    "hash": "e8cfd9778f3ce64aaec0d1e5",
+    "date": "2026-12-24"
+  },
+  "/extension/k--kato.docomment": {
+    "hash": "7a2027d54cf97f86a9ccbe15",
+    "date": "2026-12-24"
+  },
+  "/extension/kamikillerto.vscode-colorize": {
+    "hash": "c0919a3d18833c99382fd6aa",
+    "date": "2026-12-24"
+  },
+  "/extension/felipecaputo.git-project-manager": {
+    "hash": "b44ff485aac192136ea5ea72",
+    "date": "2026-12-24"
+  },
+  "/extension/WallabyJs.console-ninja": {
+    "hash": "d33e64bddc0e85df9bab1fed",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azure-devops.azure-pipelines": {
+    "hash": "588251b3291398d38ae17d51",
+    "date": "2026-12-24"
+  },
+  "/extension/msazurermtools.azurerm-vscode-tools": {
+    "hash": "d526137f6b8570ec210988db",
+    "date": "2026-12-24"
+  },
+  "/extension/Wscats.cors-browser": {
+    "hash": "b0d7de58179b37f1275fd241",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-vscode.vscode-speech": {
+    "hash": "141ed85ee08acd570000168b",
+    "date": "2026-12-24"
+  },
+  "/extension/bierner.markdown-emoji": {
+    "hash": "def751fa7e37bcb1511fad1f",
+    "date": "2026-12-24"
+  },
+  "/extension/bierner.markdown-checkbox": {
+    "hash": "6efdf6613e191304956f28cc",
+    "date": "2026-12-24"
+  },
+  "/extension/ikappas.phpcs": {
+    "hash": "b1c6a158c0ac55654cb710fa",
+    "date": "2026-12-24"
+  },
+  "/extension/hoovercj.vscode-power-mode": {
+    "hash": "3955b2780f1c20ed6e2b60b2",
+    "date": "2026-12-24"
+  },
+  "/extension/Meezilla.json": {
+    "hash": "26c4899c268922273a37b671",
+    "date": "2026-12-24"
+  },
+  "/extension/skyran.js-jsx-snippets": {
+    "hash": "98068190e4af0fba7d5b6c4b",
+    "date": "2026-12-24"
+  },
+  "/extension/mintlify.document": {
+    "hash": "7613b2e35871a14de11588fa",
+    "date": "2026-12-24"
+  },
+  "/extension/denoland.vscode-deno": {
+    "hash": "d53f3ecc1f07853b050aef05",
+    "date": "2026-12-24"
+  },
+  "/extension/akamud.vscode-theme-onelight": {
+    "hash": "7063a741fb136fd2b61a94d3",
+    "date": "2026-12-24"
+  },
+  "/extension/scala-lang.scala": {
+    "hash": "63dcb788fd096883b4d2f128",
+    "date": "2026-12-24"
+  },
+  "/extension/Google.google-antigravity": {
+    "hash": "d080d3caae0c825214bd0f4f",
+    "date": "2026-12-24"
+  },
+  "/extension/caolin.java-run": {
+    "hash": "23edb113991031969785926b",
+    "date": "2026-12-24"
+  },
+  "/extension/Tobiah.unity-tools": {
+    "hash": "21b28c61fb85fb4c8ca96b3b",
+    "date": "2026-12-24"
+  },
+  "/extension/johnstoncode.svn-scm": {
+    "hash": "c2893740cf30aa9f39f7049a",
+    "date": "2026-12-24"
+  },
+  "/extension/xirider.livecode": {
+    "hash": "d36e15ae6a3c17c54cc1ceb3",
+    "date": "2026-12-24"
+  },
+  "/extension/sst-dev.opencode": {
+    "hash": "a5c0001d613c577f6ee614df",
+    "date": "2026-12-24"
+  },
+  "/extension/cstrap.python-snippets": {
+    "hash": "26860f6011306f6f3a630a46",
+    "date": "2026-12-24"
+  },
+  "/extension/peakchen90.open-html-in-browser": {
+    "hash": "f8a0f47b26b2e3888657fc79",
+    "date": "2026-12-24"
+  },
+  "/extension/aminer.codegeex": {
+    "hash": "e7a37b51c4d5c449d1781f7b",
+    "date": "2026-12-24"
+  },
+  "/extension/rogalmic.bash-debug": {
+    "hash": "ba26d4f83af38dafd98ffdb9",
+    "date": "2026-12-24"
+  },
+  "/extension/ryu1kn.partial-diff": {
+    "hash": "b56e41547434a9d0ba77b52f",
+    "date": "2026-12-24"
+  },
+  "/extension/dzhavat.bracket-pair-toggler": {
+    "hash": "25bd1fa69afac8f5926bd673",
+    "date": "2026-12-24"
+  },
+  "/extension/liviuschera.noctis": {
+    "hash": "9daccfa1ce9f289bcc5d5753",
+    "date": "2026-12-24"
+  },
+  "/extension/cweijan.vscode-database-client2": {
+    "hash": "7c5b27c7c74611cc7d1ede47",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-iot.vscode-ros": {
+    "hash": "26cf9374d83696721f61485c",
+    "date": "2026-12-24"
+  },
+  "/extension/deerawan.vscode-dash": {
+    "hash": "2e2fde2ba6e3e3c8600fdc92",
+    "date": "2026-12-24"
+  },
+  "/extension/mathematic.vscode-latex": {
+    "hash": "b1e2255314c808276c3935ca",
+    "date": "2026-12-24"
+  },
+  "/extension/ms-azuretools.vscode-azureterraform": {
+    "hash": "7f5a42a1d9ad2907fb3cc122",
+    "date": "2026-12-24"
+  },
+  "/extension/onecentlin.laravel-extension-pack": {
+    "hash": "75e606cd0a97972df7d14284",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.ansible": {
+    "hash": "610a6b27882ac1f5201a360d",
+    "date": "2026-12-24"
+  },
+  "/extension/liximomo.sftp": {
+    "hash": "23600d559829489196745bcd",
+    "date": "2026-12-24"
+  },
+  "/extension/kaih2o.python-resource-monitor": {
+    "hash": "892587523ce35c5ede4b0e77",
+    "date": "2026-12-24"
+  },
+  "/extension/mtxr.sqltools-driver-pg": {
+    "hash": "3fb896af244881a7e231e813",
+    "date": "2026-12-24"
+  },
+  "/extension/vscjava.vscode-lombok": {
+    "hash": "b40f318918bca11ff49bfb44",
+    "date": "2026-12-24"
+  },
+  "/extension/bierner.color-info": {
+    "hash": "6185dc973ab1851e5f149018",
+    "date": "2026-12-24"
+  },
+  "/extension/solnurkarim.html-to-css-autocompletion": {
+    "hash": "5723f7acc9378853ead8fdb4",
+    "date": "2026-12-24"
+  },
+  "/extension/waderyan.nodejs-extension-pack": {
+    "hash": "239d91337061ab74021a733c",
+    "date": "2026-12-24"
+  },
+  "/extension/junstyle.php-cs-fixer": {
+    "hash": "6df8f991cf4da7e4c9927622",
+    "date": "2026-12-24"
+  },
+  "/extension/sourcery.sourcery": {
+    "hash": "27752a3286f58ebbd7ba634d",
+    "date": "2026-12-24"
+  },
+  "/extension/alexkrechik.cucumberautocomplete": {
+    "hash": "f39f333d7bcec94e50a3cd65",
+    "date": "2026-12-24"
+  },
+  "/extension/financialforce.lana": {
+    "hash": "4b87884c85945ceea2a2c423",
+    "date": "2026-12-24"
+  },
+  "/extension/Askia.askia-qexml-generator-extension": {
+    "hash": "873bdac975a01adad05c19d4",
+    "date": "2026-12-24"
+  },
+  "/extension/arcticicestudio.nord-visual-studio-code": {
+    "hash": "91a91ff6aa49ede32a74326a",
+    "date": "2026-12-24"
+  },
+  "/extension/LeetCode.vscode-leetcode": {
+    "hash": "e1a0aa57b7ae800776ba4117",
+    "date": "2026-12-24"
+  },
+  "/extension/unifiedjs.vscode-mdx": {
+    "hash": "5e61ebf7e8355f9e71c0a492",
+    "date": "2026-12-24"
+  },
+  "/extension/vitest.explorer": {
+    "hash": "33cc8b70d2e81f3e3def3ed1",
+    "date": "2026-12-24"
+  },
+  "/extension/be5invis.vscode-icontheme-nomo-dark": {
+    "hash": "5b1a78325ddfa5fc3a67b327",
+    "date": "2026-12-24"
+  },
+  "/extension/tinkertrain.theme-panda": {
+    "hash": "a17bf69e601b204dc0ba04ac",
+    "date": "2026-12-24"
+  },
+  "/extension/slevesque.shader": {
+    "hash": "4ee0f026985f7249322bf46d",
+    "date": "2026-12-24"
+  },
+  "/extension/DiemasMichiels.emulate": {
+    "hash": "ad759779a3c885f9d5328057",
+    "date": "2026-12-24"
+  },
+  "/extension/castwide.solargraph": {
+    "hash": "2b8d4d448528e28f0b43c723",
+    "date": "2026-12-24"
+  },
+  "/extension/mads-hartmann.bash-ide-vscode": {
+    "hash": "c499964e9718231f0bbaaa6f",
+    "date": "2026-12-24"
+  },
+  "/extension/MermaidChart.vscode-mermaid-chart": {
+    "hash": "2b627405b740bef13f1f5539",
+    "date": "2026-12-24"
+  },
+  "/extension/sleistner.vscode-fileutils": {
+    "hash": "51e8a8f8cdd57dc5b0a2b421",
+    "date": "2026-12-24"
+  },
+  "/extension/gitpod.gitpod-remote-ssh": {
+    "hash": "e839a881663ad05824c01c19",
+    "date": "2026-12-24"
+  },
+  "/extension/Nash.awesome-flutter-snippets": {
+    "hash": "e81120dd0a6e10d5286d7ea2",
+    "date": "2026-12-24"
+  },
+  "/extension/donjayamanne.javadebugger": {
+    "hash": "a1f44f5ae4f8ced97c708b2b",
+    "date": "2026-12-24"
+  },
+  "/extension/mkaufman.HTMLHint": {
+    "hash": "86e5e313f99fc84d948ac265",
+    "date": "2026-12-24"
+  },
+  "/extension/frhtylcn.pythonsnippets": {
+    "hash": "e496fa90f4a4a157482d6816",
+    "date": "2026-12-24"
+  },
+  "/extension/be5invis.vscode-custom-css": {
+    "hash": "111723e4adf66b4088452efa",
+    "date": "2026-12-24"
+  },
+  "/extension/076923.python-image-preview": {
+    "hash": "539871091d1c1ed80141d740",
+    "date": "2026-12-24"
+  },
+  "/extension/Tyriar.sort-lines": {
+    "hash": "f88bcbb410b6f38615092627",
+    "date": "2026-12-24"
+  },
+  "/extension/Keploy.keployio": {
+    "hash": "d8121e4d1f108428ac89f225",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.copilot-labs": {
+    "hash": "2d42eb7b44452ebbc3333189",
+    "date": "2026-12-24"
+  },
+  "/extension/vmware.vscode-manifest-yaml": {
+    "hash": "35e7bfff1bde113532660a24",
+    "date": "2026-12-24"
+  },
+  "/extension/vmware.vscode-concourse": {
+    "hash": "29553d29df7319a8f11ba1eb",
+    "date": "2026-12-24"
+  },
+  "/extension/bierner.markdown-yaml-preamble": {
+    "hash": "0c034502bf94156c452a8c3d",
+    "date": "2026-12-24"
+  },
+  "/extension/biomejs.biome": {
+    "hash": "ed143eab298775841a6fa1fa",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-rsp-ui": {
+    "hash": "14afdee4413f69a697a141d7",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.copilot-nightly": {
+    "hash": "2431fc8996b242c9a5e7e649",
+    "date": "2026-12-24"
+  },
+  "/extension/PKief.material-product-icons": {
+    "hash": "000082295099208956cb859a",
+    "date": "2026-12-24"
+  },
+  "/extension/Endormi.2077-theme": {
+    "hash": "3ee9313d20cf778a9214db9b",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-community-server-connector": {
+    "hash": "d361aa9f8ed71bd0d01cd544",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-microprofile": {
+    "hash": "8d733d439436fccaeb2145e1",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-quarkus": {
+    "hash": "63f2e7b10576471b9b0fcd41",
+    "date": "2026-12-24"
+  },
+  "/extension/CL.eide": {
+    "hash": "812fda7b470b91fad671cf3c",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.vscode-codeql": {
+    "hash": "41c5c47cc8660ea0ebbb724c",
+    "date": "2026-12-24"
+  },
+  "/extension/GitHub.classroom": {
+    "hash": "503dbac49e78690a581c1569",
+    "date": "2026-12-24"
+  },
+  "/extension/Persistent.sasva": {
+    "hash": "0d151687bc697d9fd949a0bc",
+    "date": "2026-12-24"
+  },
+  "/extension/doggy8088.netcore-extension-pack": {
+    "hash": "e36f2c0709f71b9c14ac60eb",
+    "date": "2026-12-24"
+  },
+  "/extension/betterthantomorrow.calva": {
+    "hash": "c0106129547939883d79aae2",
+    "date": "2026-12-24"
+  },
+  "/extension/L13RARY.l13-diff": {
+    "hash": "e6114a72b75c4b968ef91b5b",
+    "date": "2026-12-24"
+  },
+  "/extension/hiteshchoudharycode.chai-theme": {
+    "hash": "754f5c29a8232149a8031e37",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-redhat-account": {
+    "hash": "28e82f78d1b2c500acf7538f",
+    "date": "2026-12-24"
+  },
+  "/extension/eamodio.gitlens-insiders": {
+    "hash": "9e0488a5717fc97ca6d0680b",
+    "date": "2026-12-24"
+  },
+  "/extension/SumitSaha.learn-with-sumit-theme": {
+    "hash": "446dd512ed42f14b699ba0ac",
+    "date": "2026-12-24"
+  },
+  "/extension/codista.vscode-autosave": {
+    "hash": "46d6447c3049a754dc6b789b",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-openshift-connector": {
+    "hash": "3a0ab395f2b2bd32d570189b",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-server-connector": {
+    "hash": "3253bc951114fab073a81678",
+    "date": "2026-12-24"
+  },
+  "/extension/kodu-ai.claude-dev-experimental": {
+    "hash": "dd74f2f4d119c27a78288465",
+    "date": "2026-12-24"
+  },
+  "/extension/PKief.markdown-checkbox": {
+    "hash": "a6f6f5858beca0f572af7c94",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-extension-bpmn-editor": {
+    "hash": "40991427cf424183c15f393f",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.project-initializer": {
+    "hash": "644387c77cbf35193862a933",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-debug-adapter-apache-camel": {
+    "hash": "498b9798221abbc84eda4b6d",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-apache-camel": {
+    "hash": "15a239262ac069c891ddac4d",
+    "date": "2026-12-24"
+  },
+  "/extension/t3dotgg.vsc-material-theme-but-i-wont-sue-you": {
+    "hash": "1a1bb57924866ae3ef1ba04b",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-tekton-pipelines": {
+    "hash": "3477322fc2364c6560c65417",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-openshift-extension-pack": {
+    "hash": "7445281d5475679d344a7703",
+    "date": "2026-12-24"
+  },
+  "/extension/r5n.es-js-snippets": {
+    "hash": "be48125b2d89888d6cd206f9",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-extension-dmn-editor": {
+    "hash": "f0d11d87d91a41bf7d19bf02",
+    "date": "2026-12-24"
+  },
+  "/extension/midudev.better-svg": {
+    "hash": "b391396425ca3e59e28f28d8",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-openshift-java-pack": {
+    "hash": "fd0289b2e23fff63dcb8651d",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-extension-dashbuilder-editor": {
+    "hash": "2bfd05205aef09d8cce11f5e",
+    "date": "2026-12-24"
+  },
+  "/extension/kiro.kiro-for-vscode": {
+    "hash": "da89bb4f6ef43b048b8ef39f",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.apache-camel-extension-pack": {
+    "hash": "6a963aee398cd245ef8ac3af",
+    "date": "2026-12-24"
+  },
+  "/extension/stmicroelectronics.stm32cube-ide-debug-openocd-gdbserver": {
+    "hash": "8fd5dc39fdb4206d8719cd2c",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-kaoto": {
+    "hash": "f4cdda2c971abb2e56902f81",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-wsdl2rest": {
+    "hash": "bc927a6ab9ef78ce11cf50e9",
+    "date": "2026-12-24"
+  },
+  "/extension/GitByBit.gitbybit": {
+    "hash": "f6a6f5405b2fca0671728887",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-camelk": {
+    "hash": "98233036a4725ff65e4fd8bb",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.atlasmap-viewer": {
+    "hash": "420a2418b5274419178180bb",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-knative": {
+    "hash": "b438646da7ce51e9ad0ad88b",
+    "date": "2026-12-24"
+  },
+  "/extension/Gen.sage-vscode": {
+    "hash": "13abc59314ec27ceca78b767",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-extension-red-hat-business-automation-bundle": {
+    "hash": "b9604a796542d39f3cce5691",
+    "date": "2026-12-24"
+  },
+  "/extension/frigga.code0": {
+    "hash": "eb68dfb1c49cc26ed5e0862f",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-didact": {
+    "hash": "f4b6136a58a648d405713e50",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.mta-vscode-extension": {
+    "hash": "ea7c488fa8304373191e401f",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-extension-serverless-workflow-editor": {
+    "hash": "b4ab7a39da2835a757ee6aca",
+    "date": "2026-12-24"
+  },
+  "/extension/PKief.copy-branch-name": {
+    "hash": "b393d2f68c1b0fc2384f9f51",
+    "date": "2026-12-24"
+  },
+  "/extension/PKief.angular-component-extractor": {
+    "hash": "b0e15f47bfaec68a09adc0d5",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-datavirt": {
+    "hash": "69f7dc49ed2829d9f87ffda3",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-rhoas": {
+    "hash": "4693a07724b4f276bd4041eb",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.vscode-extension-pmml-editor": {
+    "hash": "4c908d295d3b3e921f8531c8",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.granitecode": {
+    "hash": "4923ded946205275e495bddc",
+    "date": "2026-12-24"
+  },
+  "/extension/doubao-coder.doubao-coder": {
+    "hash": "e26b7eecc1f180e34b15f057",
+    "date": "2026-12-24"
+  },
+  "/extension/Darshangupta.localbridge": {
+    "hash": "3776765626e83078551bae52",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.datavirt-extension-pack": {
+    "hash": "6c978206b34028470db98ba7",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.mta-core": {
+    "hash": "d6b48412c780b96e09734f65",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.devspaces-remote-ssh": {
+    "hash": "0633d66dc5f4d634efd0fd89",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.mtr-vscode-extension": {
+    "hash": "c03445a603a9b458426a0c7a",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.abbenay-provider": {
+    "hash": "b5df8d66d4846991c90f4f8a",
+    "date": "2026-12-24"
+  },
+  "/extension/JetBrains.goland-server": {
+    "hash": "4a56f094f60db68527814ef8",
+    "date": "2026-12-24"
+  },
+  "/extension/biomejs.biome-nightly": {
+    "hash": "9b64caf6a15b68fbc696cc52",
+    "date": "2026-12-24"
+  },
+  "/extension/xardiant.strata-copilot-chat": {
+    "hash": "7ee74ade5ca4a55e12057ae1",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.windup-vscode-extension": {
+    "hash": "625a3daf0ac4dd75df6b7e17",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.mta-java": {
+    "hash": "09cfa2cb0488dd648966e223",
+    "date": "2026-12-24"
+  },
+  "/extension/RahulChaube.blyx-language": {
+    "hash": "3f099cc70f37b2b1e12ada30",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.mta-csharp": {
+    "hash": "71353d8d2c27b71c1d7daff0",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.mta-go": {
+    "hash": "8d3ca98cde16166f083bc37f",
+    "date": "2026-12-24"
+  },
+  "/extension/redhat.mta-javascript": {
+    "hash": "1dfe60ac27407100d8d78f46",
+    "date": "2026-12-24"
+  },
+  "/extension/salesforce.mulesoft-vibes": {
+    "hash": "36f366e2924c8ecfd4bc49d7",
+    "date": "2026-12-24"
+  },
+  "/extension/MohamedSoliman.ai-blackbox": {
+    "hash": "4903baec8c59e80a5325275e",
+    "date": "2026-12-24"
+  },
+  "/extension/Mammouth.mammouthai": {
+    "hash": "523845cfacbebd415ff7b39d",
+    "date": "2026-12-24"
+  },
+  "/extension/ThomasBlaine.dracula-remastered": {
+    "hash": "72465488a72fab0675686cef",
+    "date": "2026-12-24"
+  },
+  "/extension/Microchip.mplab-mcp-server": {
+    "hash": "ff82a7591167cb948ff08633",
+    "date": "2026-12-24"
+  },
+  "/extension/NXPSemiconductors.nxp-common-platform": {
+    "hash": "9452a760a9ba80dce46adbbc",
+    "date": "2026-12-24"
+  },
+  "/extension/CJ7.atlassian-mcp-for-copilot": {
+    "hash": "067e3cda8850fd6feab9f815",
+    "date": "2026-12-24"
+  },
+  "/extension/xKiro.xkcode": {
+    "hash": "f2089d02bce0a64b854bb7eb",
+    "date": "2026-12-24"
+  },
+  "/extension/erywim.idea-git-for-vscode": {
+    "hash": "d6d8556cec9fbee142772762",
+    "date": "2026-12-24"
+  },
+  "/extension/vadikus.mcpstat-dashboard": {
+    "hash": "9b34eddf5093968b42d9c377",
+    "date": "2026-12-24"
+  },
+  "/extension/d2lang.d2lang": {
+    "hash": "caf1fb769578d5699aab6903",
+    "date": "2026-12-24"
+  },
+  "/extension/rolando-s-solutions.freellmapi-vscode": {
+    "hash": "9948702659f07b9400b2c0a2",
+    "date": "2026-12-24"
+  },
+  "/extension/IBM.bob-code": {
+    "hash": "b11701727537d5a30535886b",
+    "date": "2026-12-24"
+  },
+  "/extension/RJRYT.nemotron-coding-agent": {
+    "hash": "b28757dd9513b108c1c1a1d5",
+    "date": "2026-12-24"
+  },
+  "/extension/UncoverTheStack.databricks-bundle-inspector": {
+    "hash": "fc7d12dbe00a1996e28acbfa",
+    "date": "2026-12-24"
+  },
+  "/extension/gordon-vidal.video-preview-enhanced": {
+    "hash": "458439ed44b94f43ab7173b5",
+    "date": "2026-12-24"
+  },
+  "/extension/roclang.roc": {
+    "hash": "df014d7ddcec54119e9fc4f9",
+    "date": "2026-12-24"
+  },
+  "/extension/cadogy.opencode-sidecar": {
+    "hash": "7b43c25da3e7835c70b6357a",
+    "date": "2026-12-24"
+  },
+  "/extension/jxn.parquet-xplore": {
+    "hash": "0c601a1bdd28066586fd08de",
+    "date": "2026-12-24"
+  },
+  "/extension/arvtekearn.autodocstring-maintained": {
+    "hash": "261c16cce038a22264de94a1",
+    "date": "2026-12-24"
+  },
+  "/extension/Jason001.safe-model-dock-vscode": {
+    "hash": "2d70b2a2168d57ddeaf4776c",
+    "date": "2026-12-24"
+  },
+  "/extension/yandex-cloud.sourcecraft-agent": {
+    "hash": "5466c7f3f075a7669a89377d",
+    "date": "2026-12-24"
+  },
+  "/extension/legacycodehq.blood": {
+    "hash": "abf8d463c002823fdbbf9215",
+    "date": "2026-12-24"
+  },
+  "/extension/xnervwang.opencode-agent-plus": {
+    "hash": "8d4c163d21333b8e0f8a9c9b",
+    "date": "2026-12-24"
+  },
+  "/extension/xnervwang.claude-code-plus": {
+    "hash": "f8469db88769052b8c59e320",
+    "date": "2026-12-24"
+  },
+  "/extension/footholdindex.numpy-array-viewer": {
+    "hash": "0856bac041ee520b8d85f74f",
+    "date": "2026-12-24"
+  },
+  "/extension/xnervwang.codex-plus": {
+    "hash": "bbf50f330c0bacbd468cf9be",
+    "date": "2026-12-24"
+  },
+  "/extension/ryuamarine.jsonl-log-viewer": {
+    "hash": "30b42713fe7eb9426e2cfa91",
+    "date": "2026-12-24"
+  },
+  "/extension/magnitude-vscode.magnitude-vscode-provider": {
+    "hash": "20317d0857c8b3eac49ffca5",
+    "date": "2026-12-24"
+  },
+  "/extension/KaushalCoder.kc-document-stats": {
+    "hash": "ef5a0f0eaac2b5804bf96859",
+    "date": "2026-12-24"
+  },
+  "/extension/PKief.material-icon-theme-preview": {
+    "hash": "b10a59df6b26ab0ed9db2cd3",
+    "date": "2026-12-24"
+  },
+  "/extension/PKief.commit-date-selector": {
+    "hash": "2c7cf99878e05cc0e4919286",
+    "date": "2026-12-24"
+  },
+  "/research/all-extensions": {
+    "hash": "f51bc4b6b9c2271cf7da196f",
+    "date": "2026-12-24"
+  },
+  "/research/programming-languages": {
+    "hash": "4b21c8fe41bdabc92ad0c833",
+    "date": "2026-12-24"
+  },
+  "/research/other": {
+    "hash": "7437840e06e25529b579c9ac",
+    "date": "2026-12-24"
+  },
+  "/research/snippets": {
+    "hash": "029873ef62740d52e8557285",
+    "date": "2026-12-24"
+  },
+  "/research/linters": {
+    "hash": "8f81d1c4c253ffd4079af689",
+    "date": "2026-12-24"
+  },
+  "/research/formatters": {
+    "hash": "f2f362fc90e8d5f1911ae47d",
+    "date": "2026-12-24"
+  },
+  "/research/debuggers": {
+    "hash": "b8e03a7670ecf6acfc1e675c",
+    "date": "2026-12-24"
+  },
+  "/research/ai": {
+    "hash": "22fd2fe3f6ff979e2dea848b",
+    "date": "2026-12-24"
+  },
+  "/research/themes": {
+    "hash": "8dfc5b464065e65565d39a83",
+    "date": "2026-12-24"
+  },
+  "/research/chat": {
+    "hash": "fec52648f8f5a33ade8627c8",
+    "date": "2026-12-24"
+  },
+  "/research/machine-learning": {
+    "hash": "47da4dc149d98148407bf03e",
+    "date": "2026-12-24"
+  },
+  "/research/visualization": {
+    "hash": "cb3766b23d8e983cbe098561",
+    "date": "2026-12-24"
+  },
+  "/research": {
+    "hash": "409e61c86b089f04c0dda2b1",
+    "date": "2026-12-24"
+  },
+  "/methodology": {
+    "hash": "92c1342d1be34bb75db4decd",
+    "date": "2026-12-24"
+  },
+  "/directory": {
+    "hash": "c335960631566c9c9501dfa2",
+    "date": "2026-12-24"
+  }
+}

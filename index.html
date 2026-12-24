@@ -6,7 +6,7 @@
     <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    
+
     <!-- Primary SEO Meta Tags -->
     <title>VS Code Extension Analytics & Download Stats — ExtensionPulse</title>
     <meta name="title" content="VS Code Extension Analytics & Download Stats — ExtensionPulse" />
@@ -81,106 +81,16 @@
     }
     </script>
 
-    <!-- Fonts are self-hosted via @fontsource packages, imported in src/main.jsx -->
-    <style>
-      /* Prerendered /best/ listicle pages: plain CSS so the static HTML is
-         presentable for crawlers/no-JS, then hidden once React mounts. */
-      #prerender-list {
-        max-width: 52rem;
-        margin: 0 auto;
-        padding: 2.5rem 1.25rem 3rem;
-        font-family: system-ui, sans-serif;
-        line-height: 1.6;
-      }
-      #prerender-list h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 1rem; }
-      #prerender-list .intro { color: #94a3b8; margin: 0 0 .25rem; }
-      #prerender-list .updated { color: #64748b; font-size: .8rem; margin: 0 0 1.5rem; }
-      #prerender-list ol { list-style: none; margin: 0; padding: 0; counter-reset: none; }
-      #prerender-list li { border: 1px solid #1e293b; border-radius: .75rem; margin-bottom: .6rem; background: rgba(15, 23, 42, .6); }
-      #prerender-list li a { display: grid; grid-template-columns: 2.2rem 1fr; gap: .1rem .6rem; padding: .8rem 1rem; color: inherit; text-decoration: none; }
-      #prerender-list .rank { grid-row: span 3; font-weight: 700; color: #818cf8; font-size: 1.1rem; }
-      #prerender-list .name { font-weight: 600; color: #e2e8f0; }
-      #prerender-list .stats { color: #818cf8; font-size: .8rem; }
-      #prerender-list .desc { color: #94a3b8; font-size: .85rem; }
-      #prerender-list li a:hover .name { color: #a5b4fc; }
-      body:has(#root:not(:empty)) #prerender-list { display: none; }
-      /* Home/collection pre-hydration nav: VISIBLE in raw HTML and visible to
-         no-JS users until React mounts. Replaces the old permanently-hidden
-         nav (display:none links are discounted by search engines, which left
-         unindexed pages with zero internal-link signals). */
-      .prerender-nav { max-width: 52rem; margin: 0 auto; padding: 1.75rem 1.25rem 0; font-family: system-ui, sans-serif; line-height: 1.6; }
-      .prerender-nav h2 { font-size: 1rem; margin: 0 0 .5rem; color: #e2e8f0; }
-      .prerender-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem .9rem; padding: 0; margin: 0 0 1.25rem; }
-      .prerender-nav a { color: #818cf8; text-decoration: underline; }
-      .prerender-nav a:hover { color: #a5b4fc; }
-      /* Extension-page static fallback body (filled by
-         scripts/prerender-extension-pages.mjs, which also removes the
-         wrapper's inline display:none on extension pages only). */
-      #prerender-ext main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; font-family: system-ui, sans-serif; line-height: 1.6; }
-      #prerender-ext h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 .5rem; color: #e2e8f0; }
-      #prerender-ext .meta { color: #94a3b8; margin: 0 0 .3rem; }
-      #prerender-ext .stats { color: #818cf8; font-size: .9rem; margin: 0 0 1rem; }
-      #prerender-ext .desc { color: #94a3b8; margin: 0 0 .75rem; }
-      #prerender-ext h2 { font-size: 1.02rem; margin: 1.4rem 0 .4rem; color: #e2e8f0; }
-      #prerender-ext ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem .9rem; padding: 0; margin: 0; }
-      #prerender-ext a { color: #818cf8; text-decoration: underline; }
-      #prerender-ext .tags span { display: inline-block; border: 1px solid #1e293b; border-radius: .4rem; padding: .05rem .5rem; font-size: .78rem; color: #94a3b8; margin: 0 .3rem .3rem 0; }
-      #prerender-ext .maintenance { font-size: .82rem; color: #94a3b8; margin: 0 0 .75rem; }
-      #prerender-ext .alt { font-size: .85rem; color: #94a3b8; margin: 1rem 0 0; }
-      #prerender-ext .cta { margin-top: 1.5rem; }
-      /* Publisher-page static fallback body (filled by
-         scripts/prerender-publisher-pages.mjs, which also removes the
-         wrapper's inline display:none on publisher pages only). */
-      #prerender-publisher main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; font-family: system-ui, sans-serif; line-height: 1.6; }
-      #prerender-publisher h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 .5rem; color: #e2e8f0; }
-      #prerender-publisher .meta { color: #94a3b8; margin: 0 0 1rem; }
-      #prerender-publisher .kpis { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; margin: 0 0 1.25rem; color: #818cf8; font-size: .9rem; }
-      #prerender-publisher h2 { font-size: 1.02rem; margin: 1.4rem 0 .4rem; color: #e2e8f0; }
-      #prerender-publisher table { width: 100%; border-collapse: collapse; font-size: .85rem; }
-      #prerender-publisher th { text-align: left; color: #94a3b8; font-weight: 500; padding: .4rem .5rem; border-bottom: 1px solid #1e293b; }
-      #prerender-publisher td { padding: .4rem .5rem; border-bottom: 1px solid #1e293b; color: #94a3b8; }
-      #prerender-publisher td a { color: #818cf8; }
-      #prerender-publisher .cta { margin-top: 1.5rem; }
-      body:has(#root:not(:empty)) .prerender-nav,
-      body:has(#root:not(:empty)) #prerender-ext,
-      body:has(#root:not(:empty)) #prerender-publisher { display: none; }
-    </style>
   </head>
-  <body class="bg-[#0b0f17] text-slate-100 min-h-screen font-sans antialiased selection:bg-indigo-500 selection:text-white">
-    <!-- Static crawlable nav: VISIBLE in raw HTML (crawlable links to the
-         prerendered pages) and visible to no-JS users until React mounts. -->
-    <nav class="prerender-nav" aria-label="Popular VS Code extensions and collections">
-      <h2>Popular VS Code extensions</h2>
-      <ul id="home-ext-links"><!-- PRERENDER:home-links --><!-- /PRERENDER:home-links --></ul>
-      <h2>Collections</h2>
-      <ul>
-        <li><a href="/best/most-installed-extensions">Most Installed VS Code Extensions</a></li>
-        <li><a href="/best/trending-extensions-this-week">Trending VS Code Extensions This Week</a></li>
-        <li><a href="/best/top-rated-extensions">Highest-Rated VS Code Extensions</a></li>
-        <li><a href="/best/recently-updated-extensions">Recently Updated VS Code Extensions</a></li>
-        <li><a href="/best/best-python-extensions">Best VS Code Extensions for Python</a></li>
-        <li><a href="/best/best-java-extensions">Best VS Code Extensions for Java</a></li>
-        <li><a href="/best/best-yaml-extensions">Best YAML Extensions for VS Code</a></li>
-        <li><a href="/best/best-linter-extensions">Best Linter Extensions for VS Code</a></li>
-        <li><a href="/best/best-formatter-extensions">Best Formatter Extensions for VS Code</a></li>
-      </ul>
-      <h2>Publisher analytics</h2>
-      <ul>
-        <li><a href="/publisher/Microsoft">Microsoft Extensions</a></li>
-        <li><a href="/publisher/GitHub">GitHub Extensions</a></li>
-        <li><a href="/publisher/redhat">Red Hat Extensions</a></li>
-        <li><a href="/publisher/esbenp">Prettier Team Extensions</a></li>
-        <li><a href="/publisher/eamodio">eamodio (GitLens) Extensions</a></li>
-        <li><a href="/publisher/charliermarsh">Astral (Ruff) Extensions</a></li>
-        <li><a href="/publisher/biomejs">Biome Extensions</a></li>
-        <li><a href="/publisher/PKief">Philipp Kief Extensions</a></li>
-      </ul>
-    </nav>
-    <div id="prerender-list"><!-- PRERENDER:list-body --><!-- /PRERENDER:list-body --></div>
-    <div id="prerender-ext" style="display:none"><!-- PRERENDER:ext-body --><!-- /PRERENDER:ext-body --></div>
-    <div id="prerender-publisher" style="display:none"><!-- PRERENDER:pub-body --><!-- /PRERENDER:pub-body --></div>
-    <div id="root"></div>
+  <body>
+    <div id="root">
+      <main style="padding:2rem">
+        <h1>VS Code Extension Analytics &amp; Marketplace Statistics</h1>
+        <p>Compare installs, ratings and maintenance across Visual Studio Code extensions.</p>
+        <a href="/directory">Explore rankings, publishers and comparisons</a>
+        <!-- discovery -->
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
-
