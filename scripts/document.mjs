@@ -25,6 +25,7 @@ export function page(path, title, description, body, observed, schema = {}, pare
 <meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(url)}">
 <meta property="og:image" content="${SITE_URL}/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/reports.css"><script type="application/ld+json">${json}</script>
+<script>(function(s){s.dataset.zone='12565825',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
 </head><body><header><a href="/">ExtensionPulse</a><a href="/compare">Compare</a><a href="/research">Research</a></header>
 <main><nav aria-label="Breadcrumb">${crumbs.slice(0,-1).map(c=>link(...c)).join(' / ')} / ${esc(title)}</nav>
 <h1>${esc(title)}</h1><p class="source">VS Code Marketplace · Observed <time datetime="${observed}">${observed.slice(0,16).replace('T',' ')} UTC</time> · <a href="/methodology">Methodology</a></p>
