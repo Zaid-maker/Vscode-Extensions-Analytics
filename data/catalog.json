@@ -1,5 +1,5 @@
 {
-  "observed": "2026-12-25T10:42:02.933Z",
+  "observed": "2026-12-25T20:36:27.666Z",
   "lists": {
     "most-installed-extensions": [
       "ms-python.python",
@@ -24,26 +24,26 @@
       "MS-CEINTL.vscode-language-pack-zh-hans"
     ],
     "trending-extensions-this-week": [
-      "yandex-cloud.sourcecraft-agent",
-      "KaushalCoder.kc-document-stats",
       "erywim.idea-git-for-vscode",
+      "KaushalCoder.kc-document-stats",
       "IBM.bob-code",
       "legacycodehq.blood",
-      "ryuamarine.jsonl-log-viewer",
-      "xnervwang.opencode-agent-plus",
-      "salesforce.mulesoft-vibes",
       "r5n.es-js-snippets",
-      "Microchip.mplab-mcp-server",
-      "magnitude-vscode.magnitude-vscode-provider",
+      "yandex-cloud.sourcecraft-agent",
       "ThomasBlaine.dracula-remastered",
+      "ryuamarine.jsonl-log-viewer",
+      "magnitude-vscode.magnitude-vscode-provider",
+      "salesforce.mulesoft-vibes",
+      "Microchip.mplab-mcp-server",
       "Jason001.safe-model-dock-vscode",
-      "xnervwang.claude-code-plus",
-      "xnervwang.codex-plus",
       "NXPSemiconductors.nxp-common-platform",
-      "arvtekearn.autodocstring-maintained",
-      "frigga.code0",
+      "AbdurRafay.kerneldoc-vscode",
       "cadogy.opencode-sidecar",
-      "footholdindex.numpy-array-viewer"
+      "arvtekearn.autodocstring-maintained",
+      "footholdindex.numpy-array-viewer",
+      "WaseemAbbas.10xengineer-eda",
+      "frigga.code0",
+      "peterschwps.apigee-tools"
     ],
     "best-java-extensions": [
       "redhat.java",
@@ -130,7 +130,7 @@
         "Data Science",
         "Machine Learning"
       ],
-      "installs": 250315884,
+      "installs": 250298768,
       "rating": 4.22,
       "reviews": 641
     },
@@ -144,7 +144,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 216848277,
+      "installs": 216832175,
       "rating": 2.98,
       "reviews": 290
     },
@@ -158,7 +158,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 155713393,
+      "installs": 155696607,
       "rating": 4.7,
       "reviews": 20
     },
@@ -176,7 +176,7 @@
         "Visualization",
         "Notebooks"
       ],
-      "installs": 112535312,
+      "installs": 112531410,
       "rating": 2.63,
       "reviews": 377
     },
@@ -194,7 +194,7 @@
         "Debuggers",
         "Formatters"
       ],
-      "installs": 108523431,
+      "installs": 108531943,
       "rating": 3.43,
       "reviews": 612
     },
@@ -208,7 +208,7 @@
       "categories": [
         "Notebooks"
       ],
-      "installs": 92088062,
+      "installs": 92084229,
       "rating": 4.25,
       "reviews": 4
     },
@@ -225,7 +225,7 @@
         "Visualization",
         "Notebooks"
       ],
-      "installs": 91299357,
+      "installs": 91295472,
       "rating": 2.92,
       "reviews": 13
     },
@@ -239,7 +239,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 85535899,
+      "installs": 85532365,
       "rating": 4.4,
       "reviews": 520
     },
@@ -256,7 +256,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 79842556,
+      "installs": 79840375,
       "rating": 2.73,
       "reviews": 431
     },
@@ -273,7 +273,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 75084607,
+      "installs": 75084011,
       "rating": 4.08,
       "reviews": 1061
     },
@@ -287,7 +287,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 73700844,
+      "installs": 73705277,
       "rating": 3.54,
       "reviews": 492
     },
@@ -301,7 +301,7 @@
       "categories": [
         "Notebooks"
       ],
-      "installs": 72582471,
+      "installs": 72578662,
       "rating": 4.33,
       "reviews": 3
     },
@@ -315,7 +315,7 @@
       "categories": [
         "Notebooks"
       ],
-      "installs": 72506247,
+      "installs": 72502416,
       "rating": 5,
       "reviews": 2
     },
@@ -329,7 +329,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 69843121,
+      "installs": 69827216,
       "rating": 1.36,
       "reviews": 169
     },
@@ -344,7 +344,7 @@
         "Programming Languages",
         "Debuggers"
       ],
-      "installs": 66226260,
+      "installs": 66222218,
       "rating": 4.48,
       "reviews": 79
     },
@@ -358,7 +358,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 62879002,
+      "installs": 62878484,
       "rating": 3.9,
       "reviews": 104
     },
@@ -372,7 +372,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 62633518,
+      "installs": 62629774,
       "rating": 3.47,
       "reviews": 19
     },
@@ -387,7 +387,7 @@
         "Programming Languages",
         "Extension Packs"
       ],
-      "installs": 60694040,
+      "installs": 60690365,
       "rating": 4.56,
       "reviews": 48
     },
@@ -418,7 +418,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 58124557,
+      "installs": 58117731,
       "rating": 4.83,
       "reviews": 80
     },
@@ -433,7 +433,7 @@
         "Programming Languages",
         "Debuggers"
       ],
-      "installs": 54631583,
+      "installs": 54636840,
       "rating": 3.89,
       "reviews": 28
     },
@@ -447,7 +447,7 @@
       "categories": [
         "SCM Providers"
       ],
-      "installs": 54596318,
+      "installs": 54598937,
       "rating": 3.36,
       "reviews": 951
     },
@@ -462,7 +462,7 @@
         "Programming Languages",
         "Linters"
       ],
-      "installs": 54444970,
+      "installs": 54449720,
       "rating": 4.29,
       "reviews": 251
     },
@@ -476,7 +476,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 53637519,
+      "installs": 53638727,
       "rating": 4.48,
       "reviews": 107
     },
@@ -490,7 +490,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 50551236,
+      "installs": 50555883,
       "rating": 4.12,
       "reviews": 17
     },
@@ -504,7 +504,7 @@
       "categories": [
         "Testing"
       ],
-      "installs": 49128766,
+      "installs": 49133419,
       "rating": 4.24,
       "reviews": 21
     },
@@ -518,7 +518,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 48685010,
+      "installs": 48689727,
       "rating": 3.58,
       "reviews": 12
     },
@@ -537,7 +537,7 @@
         "Formatters",
         "Extension Packs"
       ],
-      "installs": 48296288,
+      "installs": 48299492,
       "rating": 3.72,
       "reviews": 89
     },
@@ -551,7 +551,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 47360200,
+      "installs": 47360970,
       "rating": 3.76,
       "reviews": 21
     },
@@ -566,7 +566,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 46969861,
+      "installs": 46970334,
       "rating": 3.04,
       "reviews": 28
     },
@@ -584,7 +584,7 @@
         "Debuggers",
         "Formatters"
       ],
-      "installs": 45052842,
+      "installs": 45057499,
       "rating": 2.72,
       "reviews": 682
     },
@@ -598,7 +598,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 43283281,
+      "installs": 43285328,
       "rating": 4.05,
       "reviews": 60
     },
@@ -612,7 +612,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 43221415,
+      "installs": 43223565,
       "rating": 4.4,
       "reviews": 287
     },
@@ -626,7 +626,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 41683215,
+      "installs": 41684757,
       "rating": 4.8,
       "reviews": 88
     },
@@ -640,7 +640,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 39353446,
+      "installs": 39356855,
       "rating": 3.59,
       "reviews": 224
     },
@@ -655,7 +655,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 38054003,
+      "installs": 38056567,
       "rating": 3.94,
       "reviews": 149
     },
@@ -670,7 +670,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 37168958,
+      "installs": 37172366,
       "rating": 4.19,
       "reviews": 21
     },
@@ -684,7 +684,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 36572096,
+      "installs": 36572956,
       "rating": 4.94,
       "reviews": 404
     },
@@ -699,7 +699,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 32904787,
+      "installs": 32915269,
       "rating": 3.71,
       "reviews": 902
     },
@@ -713,7 +713,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 32188685,
+      "installs": 32191923,
       "rating": 2.15,
       "reviews": 105
     },
@@ -727,7 +727,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 31777935,
+      "installs": 31781493,
       "rating": 4.5,
       "reviews": 12
     },
@@ -758,7 +758,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 30461928,
+      "installs": 30467112,
       "rating": 3.25,
       "reviews": 16
     },
@@ -772,7 +772,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 30274048,
+      "installs": 30274724,
       "rating": 3.46,
       "reviews": 109
     },
@@ -786,7 +786,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 26434178,
+      "installs": 26434956,
       "rating": 3.69,
       "reviews": 215
     },
@@ -801,7 +801,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 26059022,
+      "installs": 26059368,
       "rating": 2.55,
       "reviews": 42
     },
@@ -816,7 +816,7 @@
         "Programming Languages",
         "Data Science"
       ],
-      "installs": 25936006,
+      "installs": 25939181,
       "rating": 4.79,
       "reviews": 163
     },
@@ -830,7 +830,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 24963815,
+      "installs": 24964432,
       "rating": 4.77,
       "reviews": 465
     },
@@ -844,7 +844,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 24644585,
+      "installs": 24645155,
       "rating": 4.24,
       "reviews": 160
     },
@@ -863,7 +863,7 @@
         "Debuggers",
         "Formatters"
       ],
-      "installs": 23505913,
+      "installs": 23509580,
       "rating": 3.56,
       "reviews": 174
     },
@@ -878,7 +878,7 @@
         "Visualization",
         "Education"
       ],
-      "installs": 23120773,
+      "installs": 23120869,
       "rating": 4.07,
       "reviews": 43
     },
@@ -892,7 +892,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 22333785,
+      "installs": 22334228,
       "rating": 4.79,
       "reviews": 47
     },
@@ -906,7 +906,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 20969669,
+      "installs": 20971367,
       "rating": 4.59,
       "reviews": 170
     },
@@ -922,7 +922,7 @@
         "Linters",
         "Azure"
       ],
-      "installs": 20698749,
+      "installs": 20705605,
       "rating": 3.86,
       "reviews": 21
     },
@@ -941,7 +941,7 @@
         "Formatters",
         "Testing"
       ],
-      "installs": 20385982,
+      "installs": 20387815,
       "rating": 4.28,
       "reviews": 268
     },
@@ -955,7 +955,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 19825861,
+      "installs": 19826513,
       "rating": 4.85,
       "reviews": 124
     },
@@ -973,7 +973,7 @@
         "Formatters",
         "Testing"
       ],
-      "installs": 19427981,
+      "installs": 19432078,
       "rating": 2.25,
       "reviews": 322
     },
@@ -989,7 +989,7 @@
         "Keymaps",
         "Formatters"
       ],
-      "installs": 19370018,
+      "installs": 19370932,
       "rating": 4.14,
       "reviews": 65
     },
@@ -1003,7 +1003,7 @@
       "categories": [
         "Linters"
       ],
-      "installs": 18845485,
+      "installs": 18846342,
       "rating": 4.47,
       "reviews": 314
     },
@@ -1018,7 +1018,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 18470574,
+      "installs": 18471271,
       "rating": 4.24,
       "reviews": 140
     },
@@ -1034,7 +1034,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 18357426,
+      "installs": 18358010,
       "rating": 4.22,
       "reviews": 418
     },
@@ -1049,7 +1049,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 18148149,
+      "installs": 18155553,
       "rating": 2.65,
       "reviews": 998
     },
@@ -1065,7 +1065,7 @@
         "Snippets",
         "Formatters"
       ],
-      "installs": 18122865,
+      "installs": 18123839,
       "rating": 4.91,
       "reviews": 68
     },
@@ -1079,7 +1079,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 17992723,
+      "installs": 17992956,
       "rating": 4.36,
       "reviews": 85
     },
@@ -1093,7 +1093,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 17701558,
+      "installs": 17702257,
       "rating": 4.44,
       "reviews": 179
     },
@@ -1107,7 +1107,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 17637319,
+      "installs": 17637690,
       "rating": 4.07,
       "reviews": 103
     },
@@ -1126,7 +1126,7 @@
         "Formatters",
         "Testing"
       ],
-      "installs": 16493755,
+      "installs": 16494856,
       "rating": 4.8,
       "reviews": 89
     },
@@ -1140,7 +1140,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 16234541,
+      "installs": 16237367,
       "rating": 4.6,
       "reviews": 10
     },
@@ -1155,7 +1155,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 16121941,
+      "installs": 16121681,
       "rating": 3.82,
       "reviews": 17
     },
@@ -1169,7 +1169,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 15959969,
+      "installs": 15960809,
       "rating": 4.93,
       "reviews": 682
     },
@@ -1183,9 +1183,9 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 15916610,
-      "rating": 4.11,
-      "reviews": 141
+      "installs": 15916956,
+      "rating": 4.12,
+      "reviews": 142
     },
     {
       "id": "octref.vetur",
@@ -1197,7 +1197,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 15633702,
+      "installs": 15633902,
       "rating": 4.33,
       "reviews": 156
     },
@@ -1211,7 +1211,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 15602045,
+      "installs": 15602821,
       "rating": 4.23,
       "reviews": 87
     },
@@ -1229,7 +1229,7 @@
         "Debuggers",
         "Formatters"
       ],
-      "installs": 15368689,
+      "installs": 15369726,
       "rating": 4.87,
       "reviews": 104
     },
@@ -1244,7 +1244,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 15171380,
+      "installs": 15172595,
       "rating": 4.69,
       "reviews": 172
     },
@@ -1258,7 +1258,7 @@
       "categories": [
         "Linters"
       ],
-      "installs": 15120681,
+      "installs": 15121481,
       "rating": 4.47,
       "reviews": 118
     },
@@ -1272,7 +1272,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 15063809,
+      "installs": 15064798,
       "rating": 4.49,
       "reviews": 133
     },
@@ -1288,7 +1288,7 @@
         "Data Science",
         "Machine Learning"
       ],
-      "installs": 14910578,
+      "installs": 14911171,
       "rating": 3.95,
       "reviews": 38
     },
@@ -1302,7 +1302,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 14648761,
+      "installs": 14649300,
       "rating": 4.45,
       "reviews": 20
     },
@@ -1316,7 +1316,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 14318323,
+      "installs": 14319386,
       "rating": 4.44,
       "reviews": 79
     },
@@ -1330,7 +1330,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 13693503,
+      "installs": 13694076,
       "rating": 4.82,
       "reviews": 143
     },
@@ -1344,7 +1344,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 13477834,
+      "installs": 13478208,
       "rating": 3.54,
       "reviews": 92
     },
@@ -1358,7 +1358,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 13013802,
+      "installs": 13014224,
       "rating": 4.67,
       "reviews": 222
     },
@@ -1372,7 +1372,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 12847145,
+      "installs": 12847255,
       "rating": 4.88,
       "reviews": 16
     },
@@ -1387,7 +1387,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 12806731,
+      "installs": 12807690,
       "rating": 4.52,
       "reviews": 86
     },
@@ -1401,7 +1401,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 12591473,
+      "installs": 12591933,
       "rating": 4.66,
       "reviews": 29
     },
@@ -1415,7 +1415,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 12503573,
+      "installs": 12503994,
       "rating": 4.4,
       "reviews": 15
     },
@@ -1429,7 +1429,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 12495645,
+      "installs": 12495785,
       "rating": 4.66,
       "reviews": 38
     },
@@ -1443,7 +1443,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 12187412,
+      "installs": 12187535,
       "rating": 4.32,
       "reviews": 72
     },
@@ -1457,7 +1457,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 11294860,
+      "installs": 11295515,
       "rating": 4.93,
       "reviews": 96
     },
@@ -1471,7 +1471,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 11244477,
+      "installs": 11244765,
       "rating": 4.78,
       "reviews": 172
     },
@@ -1488,7 +1488,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 11166534,
+      "installs": 11166725,
       "rating": 3.8,
       "reviews": 69
     },
@@ -1503,7 +1503,7 @@
         "Programming Languages",
         "Debuggers"
       ],
-      "installs": 11120876,
+      "installs": 11121617,
       "rating": 2.44,
       "reviews": 45
     },
@@ -1517,7 +1517,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 11043405,
+      "installs": 11043471,
       "rating": 4.17,
       "reviews": 141
     },
@@ -1531,7 +1531,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 10884888,
+      "installs": 10885228,
       "rating": 4.83,
       "reviews": 216
     },
@@ -1545,7 +1545,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 10858084,
+      "installs": 10859168,
       "rating": 4.33,
       "reviews": 145
     },
@@ -1560,7 +1560,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 10691894,
+      "installs": 10691926,
       "rating": 4.24,
       "reviews": 152
     },
@@ -1574,7 +1574,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 10565861,
+      "installs": 10566993,
       "rating": 4.88,
       "reviews": 192
     },
@@ -1588,7 +1588,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 10476595,
+      "installs": 10481689,
       "rating": 1.72,
       "reviews": 18
     },
@@ -1602,7 +1602,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 10175922,
+      "installs": 10177499,
       "rating": 3.14,
       "reviews": 154
     },
@@ -1617,7 +1617,7 @@
         "Programming Languages",
         "Azure"
       ],
-      "installs": 10148671,
+      "installs": 10149416,
       "rating": 3.16,
       "reviews": 221
     },
@@ -1631,7 +1631,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 10072885,
+      "installs": 10073173,
       "rating": 3.62,
       "reviews": 182
     },
@@ -1645,7 +1645,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 9974988,
+      "installs": 9975374,
       "rating": 3.18,
       "reviews": 265
     },
@@ -1659,7 +1659,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 9936700,
+      "installs": 9937747,
       "rating": 4.69,
       "reviews": 32
     },
@@ -1673,7 +1673,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 9805890,
+      "installs": 9806273,
       "rating": 4.62,
       "reviews": 108
     },
@@ -1690,7 +1690,7 @@
         "Machine Learning",
         "Education"
       ],
-      "installs": 9675755,
+      "installs": 9675874,
       "rating": 4.03,
       "reviews": 614
     },
@@ -1704,7 +1704,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 9533436,
+      "installs": 9534909,
       "rating": 4.76,
       "reviews": 33
     },
@@ -1718,7 +1718,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 9366517,
+      "installs": 9367635,
       "rating": 4.1,
       "reviews": 10
     },
@@ -1732,7 +1732,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 9363112,
+      "installs": 9365331,
       "rating": 3.11,
       "reviews": 65
     },
@@ -1746,7 +1746,7 @@
       "categories": [
         "Keymaps"
       ],
-      "installs": 9259116,
+      "installs": 9259652,
       "rating": 4.09,
       "reviews": 395
     },
@@ -1760,7 +1760,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 9242473,
+      "installs": 9242515,
       "rating": 2.13,
       "reviews": 56
     },
@@ -1774,7 +1774,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 9209925,
+      "installs": 9210465,
       "rating": 4.61,
       "reviews": 119
     },
@@ -1789,7 +1789,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 8933259,
+      "installs": 8936342,
       "rating": 3.06,
       "reviews": 16
     },
@@ -1803,7 +1803,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 8759612,
+      "installs": 8760649,
       "rating": 4.63,
       "reviews": 27
     },
@@ -1817,7 +1817,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 8579473,
+      "installs": 8580013,
       "rating": 4.84,
       "reviews": 37
     },
@@ -1833,7 +1833,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 8237406,
+      "installs": 8237759,
       "rating": 4.05,
       "reviews": 82
     },
@@ -1847,7 +1847,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 8106183,
+      "installs": 8106516,
       "rating": 3.69,
       "reviews": 90
     },
@@ -1861,7 +1861,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 8067798,
+      "installs": 8068913,
       "rating": 2.13,
       "reviews": 8
     },
@@ -1875,7 +1875,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 7990944,
+      "installs": 7991418,
       "rating": 4.71,
       "reviews": 217
     },
@@ -1890,7 +1890,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 7911617,
+      "installs": 7912910,
       "rating": 3.35,
       "reviews": 54
     },
@@ -1906,7 +1906,7 @@
         "Snippets",
         "Linters"
       ],
-      "installs": 7855338,
+      "installs": 7856086,
       "rating": 4.91,
       "reviews": 388
     },
@@ -1938,7 +1938,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 7789906,
+      "installs": 7790453,
       "rating": 2.33,
       "reviews": 789
     },
@@ -1955,7 +1955,7 @@
         "Debuggers",
         "Azure"
       ],
-      "installs": 7776759,
+      "installs": 7776403,
       "rating": 4.46,
       "reviews": 41
     },
@@ -1969,7 +1969,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 7759621,
+      "installs": 7760181,
       "rating": 4.77,
       "reviews": 146
     },
@@ -1983,7 +1983,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 7700120,
+      "installs": 7700237,
       "rating": 3.63,
       "reviews": 24
     },
@@ -1997,7 +1997,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 7658087,
+      "installs": 7659204,
       "rating": 3.51,
       "reviews": 61
     },
@@ -2014,7 +2014,7 @@
         "Debuggers",
         "Testing"
       ],
-      "installs": 7655780,
+      "installs": 7657092,
       "rating": 4.86,
       "reviews": 4179
     },
@@ -2030,7 +2030,7 @@
         "Snippets",
         "Debuggers"
       ],
-      "installs": 7570720,
+      "installs": 7571234,
       "rating": 4.63,
       "reviews": 19
     },
@@ -2044,7 +2044,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 7459733,
+      "installs": 7460079,
       "rating": 4.78,
       "reviews": 135
     },
@@ -2058,7 +2058,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 7410269,
+      "installs": 7411326,
       "rating": 4.38,
       "reviews": 13
     },
@@ -2072,7 +2072,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 7319703,
+      "installs": 7320187,
       "rating": 2.77,
       "reviews": 60
     },
@@ -2088,7 +2088,7 @@
         "Snippets",
         "Formatters"
       ],
-      "installs": 7308906,
+      "installs": 7309692,
       "rating": 3.45,
       "reviews": 146
     },
@@ -2102,7 +2102,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 7289872,
+      "installs": 7290665,
       "rating": 4.48,
       "reviews": 31
     },
@@ -2121,7 +2121,7 @@
         "Formatters",
         "Testing"
       ],
-      "installs": 7282487,
+      "installs": 7283001,
       "rating": 3.98,
       "reviews": 212
     },
@@ -2135,7 +2135,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 7085632,
+      "installs": 7086392,
       "rating": 3.8,
       "reviews": 10
     },
@@ -2150,7 +2150,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 7041625,
+      "installs": 7042783,
       "rating": 4.8,
       "reviews": 244
     },
@@ -2166,7 +2166,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 7031548,
+      "installs": 7032084,
       "rating": 2.39,
       "reviews": 209
     },
@@ -2180,7 +2180,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 6956033,
+      "installs": 6956833,
       "rating": 4.38,
       "reviews": 8
     },
@@ -2197,7 +2197,7 @@
         "Linters",
         "Visualization"
       ],
-      "installs": 6937945,
+      "installs": 6938463,
       "rating": 4.6,
       "reviews": 10
     },
@@ -2216,7 +2216,7 @@
         "Formatters",
         "Testing"
       ],
-      "installs": 6893333,
+      "installs": 6894256,
       "rating": 4.63,
       "reviews": 30
     },
@@ -2230,7 +2230,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 6892536,
+      "installs": 6892851,
       "rating": 3.35,
       "reviews": 159
     },
@@ -2244,7 +2244,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 6863113,
+      "installs": 6864018,
       "rating": 4.38,
       "reviews": 13
     },
@@ -2258,7 +2258,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 6839270,
+      "installs": 6840177,
       "rating": 4.08,
       "reviews": 39
     },
@@ -2274,7 +2274,7 @@
         "Snippets",
         "Linters"
       ],
-      "installs": 6792829,
+      "installs": 6793034,
       "rating": 1.9,
       "reviews": 39
     },
@@ -2291,7 +2291,7 @@
         "Visualization",
         "Testing"
       ],
-      "installs": 6778495,
+      "installs": 6778982,
       "rating": 5,
       "reviews": 5
     },
@@ -2305,7 +2305,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 6776731,
+      "installs": 6776823,
       "rating": 4.5,
       "reviews": 187
     },
@@ -2319,7 +2319,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 6637231,
+      "installs": 6637546,
       "rating": 4.52,
       "reviews": 33
     },
@@ -2333,7 +2333,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 6604629,
+      "installs": 6605064,
       "rating": 5,
       "reviews": 19
     },
@@ -2347,7 +2347,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 6475686,
+      "installs": 6475820,
       "rating": 4.64,
       "reviews": 11
     },
@@ -2361,7 +2361,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 6421814,
+      "installs": 6422127,
       "rating": 3.19,
       "reviews": 36
     },
@@ -2375,7 +2375,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 6411162,
+      "installs": 6411914,
       "rating": 2.75,
       "reviews": 12
     },
@@ -2394,7 +2394,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 6326262,
+      "installs": 6330304,
       "rating": 3.93,
       "reviews": 336
     },
@@ -2408,7 +2408,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 6318883,
+      "installs": 6319158,
       "rating": 4.15,
       "reviews": 48
     },
@@ -2422,7 +2422,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 6225227,
+      "installs": 6225429,
       "rating": 4.52,
       "reviews": 117
     },
@@ -2436,7 +2436,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 6189644,
+      "installs": 6189770,
       "rating": 4,
       "reviews": 4
     },
@@ -2450,7 +2450,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 6188404,
+      "installs": 6188641,
       "rating": 3,
       "reviews": 23
     },
@@ -2466,7 +2466,7 @@
         "Snippets",
         "Machine Learning"
       ],
-      "installs": 6185422,
+      "installs": 6185936,
       "rating": 3.44,
       "reviews": 18
     },
@@ -2480,7 +2480,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 6167336,
+      "installs": 6167663,
       "rating": 4.6,
       "reviews": 63
     },
@@ -2497,7 +2497,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 6162694,
+      "installs": 6163443,
       "rating": 5,
       "reviews": 9
     },
@@ -2514,7 +2514,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 6092541,
+      "installs": 6094371,
       "rating": 4.8,
       "reviews": 304
     },
@@ -2528,7 +2528,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 6057306,
+      "installs": 6057494,
       "rating": 4.33,
       "reviews": 6
     },
@@ -2542,7 +2542,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 6033194,
+      "installs": 6033587,
       "rating": 4.39,
       "reviews": 18
     },
@@ -2556,7 +2556,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 5955200,
+      "installs": 5955311,
       "rating": 3,
       "reviews": 2
     },
@@ -2570,7 +2570,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 5950128,
+      "installs": 5950875,
       "rating": 4,
       "reviews": 6
     },
@@ -2587,7 +2587,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 5945168,
+      "installs": 5947135,
       "rating": 1.85,
       "reviews": 933
     },
@@ -2643,7 +2643,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5807828,
+      "installs": 5808546,
       "rating": 5,
       "reviews": 1
     },
@@ -2657,7 +2657,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5721229,
+      "installs": 5721530,
       "rating": 4.41,
       "reviews": 29
     },
@@ -2671,7 +2671,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5631113,
+      "installs": 5631341,
       "rating": 3.03,
       "reviews": 68
     },
@@ -2685,7 +2685,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5627279,
+      "installs": 5628143,
       "rating": 4.61,
       "reviews": 62
     },
@@ -2699,7 +2699,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 5607636,
+      "installs": 5608070,
       "rating": 4.45,
       "reviews": 47
     },
@@ -2713,7 +2713,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5543721,
+      "installs": 5543934,
       "rating": 4.14,
       "reviews": 120
     },
@@ -2727,7 +2727,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5537278,
+      "installs": 5537326,
       "rating": 4.63,
       "reviews": 8
     },
@@ -2741,7 +2741,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5530490,
+      "installs": 5531251,
       "rating": 4.22,
       "reviews": 9
     },
@@ -2755,7 +2755,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 5510762,
+      "installs": 5510857,
       "rating": 4.81,
       "reviews": 96
     },
@@ -2769,7 +2769,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5428535,
+      "installs": 5428843,
       "rating": 5,
       "reviews": 2
     },
@@ -2783,7 +2783,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 5419839,
+      "installs": 5421551,
       "rating": 4.86,
       "reviews": 28
     },
@@ -2800,7 +2800,7 @@
         "Visualization",
         "Notebooks"
       ],
-      "installs": 5398478,
+      "installs": 5399757,
       "rating": 2.47,
       "reviews": 73
     },
@@ -2833,7 +2833,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 5315905,
+      "installs": 5318321,
       "rating": 4.88,
       "reviews": 58
     },
@@ -2847,7 +2847,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 5259563,
+      "installs": 5259866,
       "rating": 4.58,
       "reviews": 201
     },
@@ -2863,7 +2863,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 5198282,
+      "installs": 5199358,
       "rating": 4.31,
       "reviews": 45
     },
@@ -2877,7 +2877,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 5086425,
+      "installs": 5086462,
       "rating": 2.82,
       "reviews": 39
     },
@@ -2893,7 +2893,7 @@
         "Snippets",
         "Formatters"
       ],
-      "installs": 4937228,
+      "installs": 4937433,
       "rating": 4.18,
       "reviews": 38
     },
@@ -2907,7 +2907,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 4934235,
+      "installs": 4934741,
       "rating": 4,
       "reviews": 51
     },
@@ -2923,7 +2923,7 @@
         "Linters",
         "Extension Packs"
       ],
-      "installs": 4910454,
+      "installs": 4911126,
       "rating": 4.73,
       "reviews": 22
     },
@@ -2938,7 +2938,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 4885280,
+      "installs": 4885584,
       "rating": 4.24,
       "reviews": 17
     },
@@ -2952,7 +2952,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4868547,
+      "installs": 4869012,
       "rating": 3.17,
       "reviews": 84
     },
@@ -2970,7 +2970,7 @@
         "Education",
         "AI"
       ],
-      "installs": 4860108,
+      "installs": 4860429,
       "rating": 4.16,
       "reviews": 137
     },
@@ -2989,7 +2989,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 4749109,
+      "installs": 4750913,
       "rating": 3.13,
       "reviews": 200
     },
@@ -3003,7 +3003,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4616437,
+      "installs": 4616753,
       "rating": 4.06,
       "reviews": 31
     },
@@ -3017,7 +3017,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 4606013,
+      "installs": 4606069,
       "rating": 3.05,
       "reviews": 62
     },
@@ -3031,7 +3031,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4556173,
+      "installs": 4556420,
       "rating": 4.59,
       "reviews": 180
     },
@@ -3045,7 +3045,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4555345,
+      "installs": 4556181,
       "rating": 3.81,
       "reviews": 21
     },
@@ -3059,7 +3059,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 4522523,
+      "installs": 4522572,
       "rating": 3.33,
       "reviews": 12
     },
@@ -3074,7 +3074,7 @@
         "Debuggers",
         "Testing"
       ],
-      "installs": 4484307,
+      "installs": 4484429,
       "rating": 3.66,
       "reviews": 173
     },
@@ -3088,7 +3088,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4394092,
+      "installs": 4394778,
       "rating": 4.36,
       "reviews": 133
     },
@@ -3102,7 +3102,7 @@
       "categories": [
         "Visualization"
       ],
-      "installs": 4385947,
+      "installs": 4386105,
       "rating": 4.91,
       "reviews": 161
     },
@@ -3116,7 +3116,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4353222,
+      "installs": 4353232,
       "rating": 4.83,
       "reviews": 60
     },
@@ -3130,7 +3130,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 4330117,
+      "installs": 4330118,
       "rating": 2.12,
       "reviews": 43
     },
@@ -3144,7 +3144,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 4309514,
+      "installs": 4309521,
       "rating": 3.2,
       "reviews": 61
     },
@@ -3158,7 +3158,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4289454,
+      "installs": 4289458,
       "rating": 4.49,
       "reviews": 715
     },
@@ -3172,7 +3172,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 4272174,
+      "installs": 4272184,
       "rating": 4.76,
       "reviews": 133
     },
@@ -3186,7 +3186,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 4259776,
+      "installs": 4259781,
       "rating": 3.27,
       "reviews": 22
     },
@@ -3200,7 +3200,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 4222747,
+      "installs": 4222753,
       "rating": 3.58,
       "reviews": 302
     },
@@ -3214,7 +3214,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 4099482,
+      "installs": 4099511,
       "rating": 4.24,
       "reviews": 29
     },
@@ -3228,7 +3228,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4048928,
+      "installs": 4048935,
       "rating": 4.63,
       "reviews": 76
     },
@@ -3242,7 +3242,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 4001739,
+      "installs": 4001772,
       "rating": 4.55,
       "reviews": 11
     },
@@ -3257,7 +3257,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 3989426,
+      "installs": 3989429,
       "rating": 1.69,
       "reviews": 241
     },
@@ -3290,7 +3290,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3957860,
+      "installs": 3957864,
       "rating": 4.42,
       "reviews": 53
     },
@@ -3304,7 +3304,7 @@
       "categories": [
         "Testing"
       ],
-      "installs": 3946228,
+      "installs": 3946238,
       "rating": 3.3,
       "reviews": 108
     },
@@ -3336,7 +3336,7 @@
         "Debuggers",
         "Formatters"
       ],
-      "installs": 3893906,
+      "installs": 3893909,
       "rating": 4.13,
       "reviews": 52
     },
@@ -3350,7 +3350,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3882391,
+      "installs": 3882426,
       "rating": 3.81,
       "reviews": 88
     },
@@ -3364,7 +3364,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 3876515,
+      "installs": 3876527,
       "rating": 5,
       "reviews": 3
     },
@@ -3380,7 +3380,7 @@
         "Snippets",
         "Formatters"
       ],
-      "installs": 3833951,
+      "installs": 3833964,
       "rating": 4.73,
       "reviews": 107
     },
@@ -3394,7 +3394,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 3812571,
+      "installs": 3812606,
       "rating": 4.5,
       "reviews": 2
     },
@@ -3408,7 +3408,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 3790750,
+      "installs": 3790758,
       "rating": 4.56,
       "reviews": 48
     },
@@ -3422,7 +3422,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 3761998,
+      "installs": 3762037,
       "rating": 3.06,
       "reviews": 16
     },
@@ -3437,7 +3437,7 @@
         "Azure",
         "Data Science"
       ],
-      "installs": 3732381,
+      "installs": 3732391,
       "rating": 3.26,
       "reviews": 42
     },
@@ -3465,7 +3465,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 3699228,
+      "installs": 3699242,
       "rating": 4.64,
       "reviews": 11
     },
@@ -3479,7 +3479,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3691097,
+      "installs": 3691104,
       "rating": 4.78,
       "reviews": 63
     },
@@ -3495,7 +3495,7 @@
         "Snippets",
         "Linters"
       ],
-      "installs": 3667313,
+      "installs": 3667326,
       "rating": 3.86,
       "reviews": 22
     },
@@ -3511,7 +3511,7 @@
         "Linters",
         "Debuggers"
       ],
-      "installs": 3644427,
+      "installs": 3644431,
       "rating": 3,
       "reviews": 23
     },
@@ -3540,7 +3540,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 3630783,
+      "installs": 3630792,
       "rating": 4.85,
       "reviews": 144
     },
@@ -3554,7 +3554,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 3620108,
+      "installs": 3620123,
       "rating": 4.83,
       "reviews": 30
     },
@@ -3568,7 +3568,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3616786,
+      "installs": 3616808,
       "rating": 3.32,
       "reviews": 93
     },
@@ -3583,7 +3583,7 @@
         "Programming Languages",
         "Linters"
       ],
-      "installs": 3603631,
+      "installs": 3603649,
       "rating": 2.59,
       "reviews": 22
     },
@@ -3597,7 +3597,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 3558670,
+      "installs": 3558675,
       "rating": 4.73,
       "reviews": 33
     },
@@ -3606,12 +3606,12 @@
       "name": "JavaScript Debugger (Nightly)",
       "publisher": "Microsoft",
       "description": "An extension for debugging Node.js programs and Chrome.",
-      "updated": "2026-12-18",
-      "version": "2026.12.1813",
+      "updated": "2026-12-25",
+      "version": "2026.12.2511",
       "categories": [
         "Debuggers"
       ],
-      "installs": 3555623,
+      "installs": 3555891,
       "rating": 4.14,
       "reviews": 7
     },
@@ -3625,7 +3625,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3513913,
+      "installs": 3513918,
       "rating": 3.8,
       "reviews": 108
     },
@@ -3639,7 +3639,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 3481803,
+      "installs": 3481814,
       "rating": 3.39,
       "reviews": 31
     },
@@ -3653,7 +3653,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3475230,
+      "installs": 3475237,
       "rating": 2.5,
       "reviews": 240
     },
@@ -3667,7 +3667,7 @@
       "categories": [
         "Education"
       ],
-      "installs": 3450805,
+      "installs": 3450837,
       "rating": 0,
       "reviews": 0
     },
@@ -3682,7 +3682,7 @@
         "Programming Languages",
         "Extension Packs"
       ],
-      "installs": 3444953,
+      "installs": 3444961,
       "rating": 4.2,
       "reviews": 10
     },
@@ -3696,7 +3696,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3408226,
+      "installs": 3408714,
       "rating": 1.63,
       "reviews": 19
     },
@@ -3710,7 +3710,7 @@
       "categories": [
         "Testing"
       ],
-      "installs": 3365361,
+      "installs": 3365392,
       "rating": 4.02,
       "reviews": 43
     },
@@ -3726,7 +3726,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 3359843,
+      "installs": 3359868,
       "rating": 4.65,
       "reviews": 83
     },
@@ -3741,7 +3741,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 3350281,
+      "installs": 3350287,
       "rating": 3.76,
       "reviews": 41
     },
@@ -3757,7 +3757,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 3328535,
+      "installs": 3328536,
       "rating": 3,
       "reviews": 4
     },
@@ -3771,7 +3771,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3314887,
+      "installs": 3314904,
       "rating": 4.59,
       "reviews": 58
     },
@@ -3789,7 +3789,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 3283585,
+      "installs": 3283590,
       "rating": 4.42,
       "reviews": 43
     },
@@ -3803,7 +3803,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 3277275,
+      "installs": 3277311,
       "rating": 5,
       "reviews": 6
     },
@@ -3818,7 +3818,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 3270295,
+      "installs": 3270299,
       "rating": 4.42,
       "reviews": 12
     },
@@ -3832,7 +3832,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3249640,
+      "installs": 3249644,
       "rating": 4.12,
       "reviews": 33
     },
@@ -3847,7 +3847,7 @@
         "Programming Languages",
         "Debuggers"
       ],
-      "installs": 3235431,
+      "installs": 3235442,
       "rating": 4.3,
       "reviews": 27
     },
@@ -3861,7 +3861,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 3218842,
+      "installs": 3218845,
       "rating": 4.82,
       "reviews": 11
     },
@@ -3875,7 +3875,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3195930,
+      "installs": 3195933,
       "rating": 2.56,
       "reviews": 32
     },
@@ -3889,7 +3889,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3169195,
+      "installs": 3169198,
       "rating": 4.86,
       "reviews": 14
     },
@@ -3904,7 +3904,7 @@
         "Programming Languages",
         "Keymaps"
       ],
-      "installs": 3102549,
+      "installs": 3102561,
       "rating": 4.21,
       "reviews": 270
     },
@@ -3918,7 +3918,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3097767,
+      "installs": 3097773,
       "rating": 4.6,
       "reviews": 47
     },
@@ -3932,7 +3932,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3082476,
+      "installs": 3082479,
       "rating": 5,
       "reviews": 2
     },
@@ -3946,7 +3946,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 3081544,
+      "installs": 3081727,
       "rating": 4.97,
       "reviews": 70
     },
@@ -3960,7 +3960,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 3041235,
+      "installs": 3041236,
       "rating": 3.33,
       "reviews": 72
     },
@@ -3975,7 +3975,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 3026058,
+      "installs": 3026059,
       "rating": 3.81,
       "reviews": 16
     },
@@ -3989,7 +3989,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 3019056,
+      "installs": 3019067,
       "rating": 2.89,
       "reviews": 19
     },
@@ -4003,7 +4003,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 3016571,
+      "installs": 3016588,
       "rating": 4.45,
       "reviews": 40
     },
@@ -4031,7 +4031,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 2980266,
+      "installs": 2980278,
       "rating": 4.88,
       "reviews": 101
     },
@@ -4045,7 +4045,7 @@
       "categories": [
         "Visualization"
       ],
-      "installs": 2969815,
+      "installs": 2969851,
       "rating": 4.83,
       "reviews": 24
     },
@@ -4061,7 +4061,7 @@
         "Linters",
         "Debuggers"
       ],
-      "installs": 2933689,
+      "installs": 2933709,
       "rating": 2.9,
       "reviews": 10
     },
@@ -4093,7 +4093,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2913687,
+      "installs": 2913728,
       "rating": 5,
       "reviews": 3
     },
@@ -4108,7 +4108,7 @@
         "Programming Languages",
         "Linters"
       ],
-      "installs": 2908351,
+      "installs": 2908383,
       "rating": 3.22,
       "reviews": 45
     },
@@ -4139,7 +4139,7 @@
         "Linters",
         "Debuggers"
       ],
-      "installs": 2852923,
+      "installs": 2852977,
       "rating": 3.84,
       "reviews": 80
     },
@@ -4154,7 +4154,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 2842884,
+      "installs": 2842984,
       "rating": 5,
       "reviews": 53
     },
@@ -4168,7 +4168,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2813228,
+      "installs": 2813237,
       "rating": 4.93,
       "reviews": 126
     },
@@ -4185,7 +4185,7 @@
         "Machine Learning",
         "Education"
       ],
-      "installs": 2798454,
+      "installs": 2798455,
       "rating": 3.5,
       "reviews": 167
     },
@@ -4201,7 +4201,7 @@
         "Education",
         "Testing"
       ],
-      "installs": 2798194,
+      "installs": 2798205,
       "rating": 2.97,
       "reviews": 94
     },
@@ -4215,7 +4215,7 @@
       "categories": [
         "Keymaps"
       ],
-      "installs": 2795157,
+      "installs": 2795164,
       "rating": 4.69,
       "reviews": 13
     },
@@ -4229,7 +4229,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 2789008,
+      "installs": 2789020,
       "rating": 3,
       "reviews": 43
     },
@@ -4238,12 +4238,12 @@
       "name": "Azure Machine Learning",
       "publisher": "Microsoft",
       "description": "Visual Studio Code extension for Azure Machine Learning",
-      "updated": "2026-12-23",
-      "version": "1.5.2026122301",
+      "updated": "2026-12-25",
+      "version": "1.5.2026122501",
       "categories": [
         "Azure"
       ],
-      "installs": 2783738,
+      "installs": 2783786,
       "rating": 4.6,
       "reviews": 15
     },
@@ -4257,7 +4257,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 2777929,
+      "installs": 2777934,
       "rating": 4.96,
       "reviews": 24
     },
@@ -4271,7 +4271,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2766212,
+      "installs": 2766214,
       "rating": 4.31,
       "reviews": 39
     },
@@ -4285,7 +4285,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2756022,
+      "installs": 2756032,
       "rating": 3.53,
       "reviews": 43
     },
@@ -4299,7 +4299,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 2745026,
+      "installs": 2745034,
       "rating": 4,
       "reviews": 18
     },
@@ -4313,7 +4313,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 2742515,
+      "installs": 2742520,
       "rating": 4.9,
       "reviews": 63
     },
@@ -4327,7 +4327,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 2724448,
+      "installs": 2724451,
       "rating": 4.57,
       "reviews": 28
     },
@@ -4341,7 +4341,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2716993,
+      "installs": 2716998,
       "rating": 1.72,
       "reviews": 54
     },
@@ -4370,7 +4370,7 @@
         "Programming Languages",
         "Azure"
       ],
-      "installs": 2700222,
+      "installs": 2700226,
       "rating": 3.67,
       "reviews": 40
     },
@@ -4384,7 +4384,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2680919,
+      "installs": 2680937,
       "rating": 4.35,
       "reviews": 133
     },
@@ -4398,7 +4398,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 2680850,
+      "installs": 2680856,
       "rating": 4.93,
       "reviews": 72
     },
@@ -4412,7 +4412,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 2675380,
+      "installs": 2675419,
       "rating": 5,
       "reviews": 4
     },
@@ -4428,7 +4428,7 @@
         "Snippets",
         "Azure"
       ],
-      "installs": 2649623,
+      "installs": 2649625,
       "rating": 3.21,
       "reviews": 19
     },
@@ -4442,7 +4442,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2637227,
+      "installs": 2637236,
       "rating": 4.52,
       "reviews": 25
     },
@@ -4451,12 +4451,12 @@
       "name": "Azure Machine Learning - Remote",
       "publisher": "Microsoft",
       "description": "This extension is used by the Azure Machine Learning Extension",
-      "updated": "2026-12-24",
-      "version": "1.7.2026122400",
+      "updated": "2026-12-25",
+      "version": "1.7.2026122500",
       "categories": [
         "Azure"
       ],
-      "installs": 2636921,
+      "installs": 2636978,
       "rating": 3.2,
       "reviews": 5
     },
@@ -4470,7 +4470,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2634981,
+      "installs": 2634983,
       "rating": 4.09,
       "reviews": 22
     },
@@ -4512,7 +4512,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2594710,
+      "installs": 2594726,
       "rating": 4.32,
       "reviews": 85
     },
@@ -4526,7 +4526,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2592142,
+      "installs": 2592151,
       "rating": 4.73,
       "reviews": 116
     },
@@ -4540,7 +4540,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 2587395,
+      "installs": 2587402,
       "rating": 4.8,
       "reviews": 197
     },
@@ -4554,7 +4554,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2586974,
+      "installs": 2586981,
       "rating": 4.6,
       "reviews": 94
     },
@@ -4576,7 +4576,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 2584371,
+      "installs": 2584544,
       "rating": 3.42,
       "reviews": 338
     },
@@ -4590,7 +4590,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2565403,
+      "installs": 2565857,
       "rating": 4.75,
       "reviews": 57
     },
@@ -4604,7 +4604,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 2551008,
+      "installs": 2551223,
       "rating": 5,
       "reviews": 3
     },
@@ -4619,7 +4619,7 @@
         "Programming Languages",
         "Linters"
       ],
-      "installs": 2543890,
+      "installs": 2544062,
       "rating": 4.66,
       "reviews": 38
     },
@@ -4633,7 +4633,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2535231,
+      "installs": 2535320,
       "rating": 3.86,
       "reviews": 22
     },
@@ -4647,7 +4647,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 2518951,
+      "installs": 2519086,
       "rating": 4.45,
       "reviews": 31
     },
@@ -4677,7 +4677,7 @@
         "Extension Packs",
         "Azure"
       ],
-      "installs": 2505937,
+      "installs": 2506134,
       "rating": 2.95,
       "reviews": 19
     },
@@ -4691,7 +4691,7 @@
       "categories": [
         "Keymaps"
       ],
-      "installs": 2490124,
+      "installs": 2490298,
       "rating": 4.83,
       "reviews": 100
     },
@@ -4706,7 +4706,7 @@
         "Data Science",
         "Machine Learning"
       ],
-      "installs": 2480229,
+      "installs": 2480577,
       "rating": 4.52,
       "reviews": 75
     },
@@ -4720,7 +4720,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 2467731,
+      "installs": 2467867,
       "rating": 4.7,
       "reviews": 10
     },
@@ -4748,7 +4748,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2443723,
+      "installs": 2443848,
       "rating": 4.82,
       "reviews": 11
     },
@@ -4762,7 +4762,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2438856,
+      "installs": 2439035,
       "rating": 2.3,
       "reviews": 10
     },
@@ -4776,7 +4776,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2435739,
+      "installs": 2435807,
       "rating": 2.42,
       "reviews": 119
     },
@@ -4790,7 +4790,7 @@
       "categories": [
         "Keymaps"
       ],
-      "installs": 2435411,
+      "installs": 2435463,
       "rating": 5,
       "reviews": 37
     },
@@ -4804,7 +4804,7 @@
       "categories": [
         "Linters"
       ],
-      "installs": 2428059,
+      "installs": 2428066,
       "rating": 3.66,
       "reviews": 41
     },
@@ -4818,7 +4818,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2425855,
+      "installs": 2425896,
       "rating": 2.24,
       "reviews": 21
     },
@@ -4832,7 +4832,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 2418123,
+      "installs": 2418338,
       "rating": 3,
       "reviews": 10
     },
@@ -4848,7 +4848,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 2407994,
+      "installs": 2408851,
       "rating": 3.77,
       "reviews": 13
     },
@@ -4857,14 +4857,14 @@
       "name": "Lua",
       "publisher": "sumneko",
       "description": "Lua Language Server coded by Lua",
-      "updated": "2026-12-24",
-      "version": "4.0.3",
+      "updated": "2026-12-25",
+      "version": "4.0.4",
       "categories": [
         "Programming Languages",
         "Snippets",
         "Linters"
       ],
-      "installs": 2391313,
+      "installs": 2392065,
       "rating": 4.72,
       "reviews": 47
     },
@@ -4878,7 +4878,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2383881,
+      "installs": 2383942,
       "rating": 3.7,
       "reviews": 61
     },
@@ -4892,7 +4892,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 2381439,
+      "installs": 2381540,
       "rating": 4.9,
       "reviews": 52
     },
@@ -4906,7 +4906,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 2372034,
+      "installs": 2372116,
       "rating": 4.93,
       "reviews": 179
     },
@@ -4920,7 +4920,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 2366400,
+      "installs": 2366711,
       "rating": 5,
       "reviews": 3
     },
@@ -4936,7 +4936,7 @@
         "Debuggers",
         "Visualization"
       ],
-      "installs": 2362952,
+      "installs": 2363048,
       "rating": 4.97,
       "reviews": 117
     },
@@ -4964,7 +4964,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2315377,
+      "installs": 2315511,
       "rating": 3,
       "reviews": 2
     },
@@ -4980,7 +4980,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 2303251,
+      "installs": 2303334,
       "rating": 4.84,
       "reviews": 32
     },
@@ -4994,7 +4994,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2301106,
+      "installs": 2301242,
       "rating": 5,
       "reviews": 1
     },
@@ -5008,7 +5008,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2295488,
+      "installs": 2295665,
       "rating": 3.67,
       "reviews": 3
     },
@@ -5022,7 +5022,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 2277026,
+      "installs": 2277072,
       "rating": 4.35,
       "reviews": 26
     },
@@ -5036,7 +5036,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 2273741,
+      "installs": 2273880,
       "rating": 4,
       "reviews": 1
     },
@@ -5050,7 +5050,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2264797,
+      "installs": 2266212,
       "rating": 4.88,
       "reviews": 17
     },
@@ -5065,7 +5065,7 @@
         "Snippets",
         "Formatters"
       ],
-      "installs": 2250401,
+      "installs": 2250683,
       "rating": 3,
       "reviews": 81
     },
@@ -5079,7 +5079,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2246952,
+      "installs": 2247068,
       "rating": 4.26,
       "reviews": 34
     },
@@ -5109,7 +5109,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 2227691,
+      "installs": 2227872,
       "rating": 4.89,
       "reviews": 110
     },
@@ -5124,7 +5124,7 @@
         "Visualization",
         "Testing"
       ],
-      "installs": 2223627,
+      "installs": 2223971,
       "rating": 3.53,
       "reviews": 40
     },
@@ -5138,7 +5138,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2220784,
+      "installs": 2220856,
       "rating": 3.33,
       "reviews": 3
     },
@@ -5152,7 +5152,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 2219773,
+      "installs": 2219913,
       "rating": 3.88,
       "reviews": 8
     },
@@ -5166,7 +5166,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 2217463,
+      "installs": 2217563,
       "rating": 4,
       "reviews": 4
     },
@@ -5180,7 +5180,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 2206921,
+      "installs": 2206994,
       "rating": 5,
       "reviews": 1
     },
@@ -5196,7 +5196,7 @@
         "Linters",
         "Debuggers"
       ],
-      "installs": 2204226,
+      "installs": 2204369,
       "rating": 2.62,
       "reviews": 95
     },
@@ -5210,7 +5210,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 2200867,
+      "installs": 2200953,
       "rating": 3.64,
       "reviews": 14
     },
@@ -5224,7 +5224,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 2182523,
+      "installs": 2182561,
       "rating": 4.19,
       "reviews": 36
     },
@@ -5238,7 +5238,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2172280,
+      "installs": 2172421,
       "rating": 4.57,
       "reviews": 7
     },
@@ -5252,7 +5252,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2158357,
+      "installs": 2158532,
       "rating": 4.71,
       "reviews": 7
     },
@@ -5269,7 +5269,7 @@
         "Debuggers",
         "Visualization"
       ],
-      "installs": 2152815,
+      "installs": 2152897,
       "rating": 3.79,
       "reviews": 109
     },
@@ -5305,7 +5305,7 @@
         "Machine Learning",
         "Education"
       ],
-      "installs": 2083167,
+      "installs": 2083524,
       "rating": 3.44,
       "reviews": 124
     },
@@ -5319,7 +5319,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2079369,
+      "installs": 2079509,
       "rating": 3.25,
       "reviews": 4
     },
@@ -5336,7 +5336,7 @@
         "Formatters",
         "Extension Packs"
       ],
-      "installs": 2072982,
+      "installs": 2073139,
       "rating": 4.33,
       "reviews": 6
     },
@@ -5350,7 +5350,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 2060948,
+      "installs": 2060980,
       "rating": 3.1,
       "reviews": 52
     },
@@ -5364,7 +5364,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 2054267,
+      "installs": 2054306,
       "rating": 5,
       "reviews": 3
     },
@@ -5378,7 +5378,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2054120,
+      "installs": 2054153,
       "rating": 2.94,
       "reviews": 17
     },
@@ -5393,7 +5393,7 @@
         "Programming Languages",
         "Linters"
       ],
-      "installs": 2030765,
+      "installs": 2030908,
       "rating": 5,
       "reviews": 6
     },
@@ -5407,7 +5407,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 2024134,
+      "installs": 2024152,
       "rating": 3.7,
       "reviews": 50
     },
@@ -5422,7 +5422,7 @@
         "Programming Languages",
         "Linters"
       ],
-      "installs": 2022041,
+      "installs": 2022060,
       "rating": 4.33,
       "reviews": 27
     },
@@ -5436,7 +5436,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 2019706,
+      "installs": 2019827,
       "rating": 2.56,
       "reviews": 62
     },
@@ -5450,7 +5450,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 2019247,
+      "installs": 2019343,
       "rating": 3.73,
       "reviews": 30
     },
@@ -5464,7 +5464,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 2013648,
+      "installs": 2013862,
       "rating": 0,
       "reviews": 0
     },
@@ -5479,7 +5479,7 @@
         "Programming Languages",
         "Visualization"
       ],
-      "installs": 2008203,
+      "installs": 2008278,
       "rating": 4.52,
       "reviews": 25
     },
@@ -5494,7 +5494,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 2004416,
+      "installs": 2005152,
       "rating": 1.89,
       "reviews": 37
     },
@@ -5512,7 +5512,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 1999379,
+      "installs": 1999602,
       "rating": 2.82,
       "reviews": 61
     },
@@ -5526,7 +5526,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 1993432,
+      "installs": 1993475,
       "rating": 4.64,
       "reviews": 14
     },
@@ -5543,7 +5543,7 @@
         "Visualization",
         "Notebooks"
       ],
-      "installs": 1990251,
+      "installs": 1990280,
       "rating": 4.12,
       "reviews": 49
     },
@@ -5559,7 +5559,7 @@
         "Snippets",
         "Linters"
       ],
-      "installs": 1952132,
+      "installs": 1952198,
       "rating": 4.71,
       "reviews": 115
     },
@@ -5573,7 +5573,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1920550,
+      "installs": 1920634,
       "rating": 4.75,
       "reviews": 81
     },
@@ -5587,7 +5587,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1919369,
+      "installs": 1919437,
       "rating": 4.89,
       "reviews": 35
     },
@@ -5605,7 +5605,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 1907037,
+      "installs": 1907130,
       "rating": 3.96,
       "reviews": 54
     },
@@ -5621,7 +5621,7 @@
         "Snippets",
         "Formatters"
       ],
-      "installs": 1905546,
+      "installs": 1905750,
       "rating": 3.71,
       "reviews": 7
     },
@@ -5635,7 +5635,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1892677,
+      "installs": 1892745,
       "rating": 4.94,
       "reviews": 32
     },
@@ -5649,7 +5649,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1884450,
+      "installs": 1884764,
       "rating": 4.88,
       "reviews": 26
     },
@@ -5666,7 +5666,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 1879401,
+      "installs": 1879429,
       "rating": 2.67,
       "reviews": 129
     },
@@ -5680,7 +5680,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1876256,
+      "installs": 1876722,
       "rating": 4.65,
       "reviews": 63
     },
@@ -5694,7 +5694,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1872337,
+      "installs": 1872432,
       "rating": 4.97,
       "reviews": 32
     },
@@ -5708,7 +5708,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1871327,
+      "installs": 1871454,
       "rating": 5,
       "reviews": 32
     },
@@ -5722,7 +5722,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1858926,
+      "installs": 1858960,
       "rating": 4.93,
       "reviews": 15
     },
@@ -5738,7 +5738,7 @@
         "Snippets",
         "Linters"
       ],
-      "installs": 1856973,
+      "installs": 1856986,
       "rating": 3.87,
       "reviews": 23
     },
@@ -5752,7 +5752,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1852845,
+      "installs": 1852980,
       "rating": 1.55,
       "reviews": 11
     },
@@ -5769,7 +5769,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 1851467,
+      "installs": 1852373,
       "rating": 4,
       "reviews": 8
     },
@@ -5783,24 +5783,9 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1850991,
+      "installs": 1851045,
       "rating": 5,
       "reviews": 9
-    },
-    {
-      "id": "JuanBlanco.solidity",
-      "name": "solidity",
-      "publisher": "Juan Blanco",
-      "description": "Ethereum Solidity Language for Visual Studio Code",
-      "updated": "2025-11-04",
-      "version": "0.0.187",
-      "categories": [
-        "Programming Languages",
-        "Snippets"
-      ],
-      "installs": 1849819,
-      "rating": 4.42,
-      "reviews": 26
     },
     {
       "id": "kilocode.Kilo-Code",
@@ -5817,7 +5802,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 1849797,
+      "installs": 1850794,
       "rating": 3.86,
       "reviews": 228
     },
@@ -5831,9 +5816,24 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1849652,
+      "installs": 1850040,
       "rating": 4.88,
       "reviews": 41
+    },
+    {
+      "id": "JuanBlanco.solidity",
+      "name": "solidity",
+      "publisher": "Juan Blanco",
+      "description": "Ethereum Solidity Language for Visual Studio Code",
+      "updated": "2025-11-04",
+      "version": "0.0.187",
+      "categories": [
+        "Programming Languages",
+        "Snippets"
+      ],
+      "installs": 1849864,
+      "rating": 4.42,
+      "reviews": 26
     },
     {
       "id": "mcu-debug.debug-tracker-vscode",
@@ -5845,7 +5845,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1842148,
+      "installs": 1842598,
       "rating": 5,
       "reviews": 1
     },
@@ -5861,7 +5861,7 @@
         "Snippets",
         "Debuggers"
       ],
-      "installs": 1833228,
+      "installs": 1833811,
       "rating": 2.87,
       "reviews": 151
     },
@@ -5876,7 +5876,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 1821935,
+      "installs": 1822021,
       "rating": 3.59,
       "reviews": 22
     },
@@ -5890,7 +5890,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1813931,
+      "installs": 1813972,
       "rating": 3.18,
       "reviews": 61
     },
@@ -5904,7 +5904,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1789153,
+      "installs": 1789234,
       "rating": 2.38,
       "reviews": 32
     },
@@ -5918,7 +5918,7 @@
       "categories": [
         "Language Packs"
       ],
-      "installs": 1782574,
+      "installs": 1782599,
       "rating": 5,
       "reviews": 1
     },
@@ -5932,7 +5932,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1772420,
+      "installs": 1772469,
       "rating": 4.06,
       "reviews": 18
     },
@@ -5947,7 +5947,7 @@
         "Programming Languages",
         "Azure"
       ],
-      "installs": 1769081,
+      "installs": 1769266,
       "rating": 4.96,
       "reviews": 27
     },
@@ -5961,7 +5961,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1759420,
+      "installs": 1759832,
       "rating": 5,
       "reviews": 4
     },
@@ -5976,7 +5976,7 @@
         "Programming Languages",
         "Formatters"
       ],
-      "installs": 1755111,
+      "installs": 1755119,
       "rating": 3.91,
       "reviews": 67
     },
@@ -5990,7 +5990,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1751782,
+      "installs": 1751790,
       "rating": 2,
       "reviews": 4
     },
@@ -6004,7 +6004,7 @@
       "categories": [
         "Visualization"
       ],
-      "installs": 1740827,
+      "installs": 1741401,
       "rating": 4.3,
       "reviews": 103
     },
@@ -6018,7 +6018,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1722061,
+      "installs": 1722085,
       "rating": 4.95,
       "reviews": 103
     },
@@ -6032,7 +6032,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1718798,
+      "installs": 1718842,
       "rating": 5,
       "reviews": 6
     },
@@ -6046,7 +6046,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 1706715,
+      "installs": 1706694,
       "rating": 4.5,
       "reviews": 18
     },
@@ -6060,7 +6060,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1699484,
+      "installs": 1699181,
       "rating": 5,
       "reviews": 4
     },
@@ -6074,7 +6074,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1692592,
+      "installs": 1692522,
       "rating": 3.57,
       "reviews": 23
     },
@@ -6088,7 +6088,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1676111,
+      "installs": 1676028,
       "rating": 4.92,
       "reviews": 36
     },
@@ -6105,7 +6105,7 @@
         "Linters",
         "Testing"
       ],
-      "installs": 1674652,
+      "installs": 1674582,
       "rating": 4.18,
       "reviews": 44
     },
@@ -6121,7 +6121,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 1672263,
+      "installs": 1672085,
       "rating": 4.87,
       "reviews": 38
     },
@@ -6139,7 +6139,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 1663001,
+      "installs": 1662716,
       "rating": 3.95,
       "reviews": 19
     },
@@ -6153,7 +6153,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1657899,
+      "installs": 1657868,
       "rating": 3.8,
       "reviews": 10
     },
@@ -6167,7 +6167,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1654826,
+      "installs": 1654764,
       "rating": 4.94,
       "reviews": 18
     },
@@ -6181,7 +6181,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1650974,
+      "installs": 1650912,
       "rating": 4.77,
       "reviews": 35
     },
@@ -6195,7 +6195,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1647043,
+      "installs": 1646745,
       "rating": 5,
       "reviews": 1
     },
@@ -6209,7 +6209,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1643949,
+      "installs": 1643929,
       "rating": 4.46,
       "reviews": 28
     },
@@ -6223,7 +6223,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 1642087,
+      "installs": 1642070,
       "rating": 4.63,
       "reviews": 24
     },
@@ -6237,7 +6237,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1632554,
+      "installs": 1632519,
       "rating": 4.44,
       "reviews": 32
     },
@@ -6254,7 +6254,7 @@
         "Debuggers",
         "Formatters"
       ],
-      "installs": 1616504,
+      "installs": 1616423,
       "rating": 3.35,
       "reviews": 31
     },
@@ -6268,7 +6268,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1607499,
+      "installs": 1607463,
       "rating": 4.61,
       "reviews": 38
     },
@@ -6282,7 +6282,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1603082,
+      "installs": 1602969,
       "rating": 4.02,
       "reviews": 90
     },
@@ -6300,7 +6300,7 @@
         "Formatters",
         "Visualization"
       ],
-      "installs": 1594461,
+      "installs": 1594255,
       "rating": 4.21,
       "reviews": 24
     },
@@ -6314,7 +6314,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1576437,
+      "installs": 1576390,
       "rating": 4.4,
       "reviews": 50
     },
@@ -6328,7 +6328,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1572842,
+      "installs": 1572785,
       "rating": 4.84,
       "reviews": 25
     },
@@ -6347,7 +6347,7 @@
         "Extension Packs",
         "Notebooks"
       ],
-      "installs": 1563880,
+      "installs": 1563869,
       "rating": 3,
       "reviews": 6
     },
@@ -6361,7 +6361,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1560970,
+      "installs": 1560912,
       "rating": 4.52,
       "reviews": 60
     },
@@ -6375,7 +6375,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1554247,
+      "installs": 1554182,
       "rating": 3,
       "reviews": 2
     },
@@ -6389,7 +6389,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1552630,
+      "installs": 1552434,
       "rating": 4.8,
       "reviews": 5
     },
@@ -6403,7 +6403,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1552120,
+      "installs": 1552061,
       "rating": 4.92,
       "reviews": 137
     },
@@ -6417,7 +6417,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1540865,
+      "installs": 1540794,
       "rating": 4.13,
       "reviews": 8
     },
@@ -6431,7 +6431,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1538813,
+      "installs": 1538595,
       "rating": 4.97,
       "reviews": 59
     },
@@ -6445,7 +6445,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1537357,
+      "installs": 1537330,
       "rating": 4.16,
       "reviews": 43
     },
@@ -6459,7 +6459,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1531077,
+      "installs": 1530994,
       "rating": 5,
       "reviews": 11
     },
@@ -6475,7 +6475,7 @@
         "Snippets",
         "Linters"
       ],
-      "installs": 1530664,
+      "installs": 1530623,
       "rating": 4.6,
       "reviews": 15
     },
@@ -6489,7 +6489,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1529645,
+      "installs": 1529618,
       "rating": 4.5,
       "reviews": 34
     },
@@ -6503,7 +6503,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1523496,
+      "installs": 1523473,
       "rating": 4.27,
       "reviews": 48
     },
@@ -6517,7 +6517,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1520059,
+      "installs": 1520035,
       "rating": 4.5,
       "reviews": 22
     },
@@ -6533,7 +6533,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 1517975,
+      "installs": 1517951,
       "rating": 2.88,
       "reviews": 94
     },
@@ -6548,7 +6548,7 @@
         "Programming Languages",
         "Azure"
       ],
-      "installs": 1517730,
+      "installs": 1517719,
       "rating": 2.3,
       "reviews": 46
     },
@@ -6566,7 +6566,7 @@
         "Formatters",
         "Azure"
       ],
-      "installs": 1510528,
+      "installs": 1510519,
       "rating": 4.23,
       "reviews": 26
     },
@@ -6580,7 +6580,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1501730,
+      "installs": 1501654,
       "rating": 4.32,
       "reviews": 59
     },
@@ -6594,7 +6594,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1498558,
+      "installs": 1498427,
       "rating": 3.55,
       "reviews": 33
     },
@@ -6608,7 +6608,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1496924,
+      "installs": 1496834,
       "rating": 4.13,
       "reviews": 15
     },
@@ -6622,7 +6622,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1483313,
+      "installs": 1483209,
       "rating": 4.73,
       "reviews": 15
     },
@@ -6637,7 +6637,7 @@
         "Programming Languages",
         "Linters"
       ],
-      "installs": 1482737,
+      "installs": 1482731,
       "rating": 3.02,
       "reviews": 49
     },
@@ -6651,7 +6651,7 @@
       "categories": [
         "Formatters"
       ],
-      "installs": 1480472,
+      "installs": 1480391,
       "rating": 2.62,
       "reviews": 34
     },
@@ -6665,7 +6665,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1480413,
+      "installs": 1480383,
       "rating": 4.83,
       "reviews": 86
     },
@@ -6679,7 +6679,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1476813,
+      "installs": 1476766,
       "rating": 5,
       "reviews": 6
     },
@@ -6694,7 +6694,7 @@
         "Programming Languages",
         "Machine Learning"
       ],
-      "installs": 1472847,
+      "installs": 1472766,
       "rating": 4.57,
       "reviews": 90
     },
@@ -6711,7 +6711,7 @@
         "Debuggers",
         "Formatters"
       ],
-      "installs": 1471024,
+      "installs": 1470943,
       "rating": 4.06,
       "reviews": 51
     },
@@ -6725,9 +6725,23 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1470244,
+      "installs": 1470198,
       "rating": 4.92,
       "reviews": 36
+    },
+    {
+      "id": "scala-lang.scala",
+      "name": "Scala Syntax (official)",
+      "publisher": "scala-lang",
+      "description": "Official Scala Syntax",
+      "updated": "2026-06-11",
+      "version": "0.5.10",
+      "categories": [
+        "Programming Languages"
+      ],
+      "installs": 1469562,
+      "rating": 4,
+      "reviews": 4
     },
     {
       "id": "Google.google-antigravity",
@@ -6742,23 +6756,9 @@
         "AI",
         "Chat"
       ],
-      "installs": 1470202,
+      "installs": 1467055,
       "rating": 3.14,
       "reviews": 180
-    },
-    {
-      "id": "scala-lang.scala",
-      "name": "Scala Syntax (official)",
-      "publisher": "scala-lang",
-      "description": "Official Scala Syntax",
-      "updated": "2026-06-11",
-      "version": "0.5.10",
-      "categories": [
-        "Programming Languages"
-      ],
-      "installs": 1469822,
-      "rating": 4,
-      "reviews": 4
     },
     {
       "id": "caolin.java-run",
@@ -6770,7 +6770,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1457265,
+      "installs": 1457222,
       "rating": 4.75,
       "reviews": 4
     },
@@ -6784,7 +6784,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 1454573,
+      "installs": 1454559,
       "rating": 4.63,
       "reviews": 8
     },
@@ -6798,7 +6798,7 @@
       "categories": [
         "SCM Providers"
       ],
-      "installs": 1454326,
+      "installs": 1454197,
       "rating": 4.38,
       "reviews": 37
     },
@@ -6812,7 +6812,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1444948,
+      "installs": 1444842,
       "rating": 4.33,
       "reviews": 3
     },
@@ -6826,7 +6826,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1436165,
+      "installs": 1435641,
       "rating": 3.07,
       "reviews": 30
     },
@@ -6840,7 +6840,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1432530,
+      "installs": 1432426,
       "rating": 5,
       "reviews": 17
     },
@@ -6854,7 +6854,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1419381,
+      "installs": 1419349,
       "rating": 4.43,
       "reviews": 40
     },
@@ -6870,7 +6870,7 @@
         "Snippets",
         "Machine Learning"
       ],
-      "installs": 1418182,
+      "installs": 1417953,
       "rating": 4.11,
       "reviews": 98
     },
@@ -6884,7 +6884,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1414059,
+      "installs": 1414028,
       "rating": 4.55,
       "reviews": 20
     },
@@ -6898,7 +6898,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1413340,
+      "installs": 1413279,
       "rating": 4.8,
       "reviews": 70
     },
@@ -6912,7 +6912,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1408812,
+      "installs": 1408786,
       "rating": 3.4,
       "reviews": 5
     },
@@ -6926,7 +6926,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1407276,
+      "installs": 1407257,
       "rating": 4.94,
       "reviews": 95
     },
@@ -6941,7 +6941,7 @@
         "Programming Languages",
         "Keymaps"
       ],
-      "installs": 1397970,
+      "installs": 1397786,
       "rating": 4.06,
       "reviews": 146
     },
@@ -6955,7 +6955,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1396083,
+      "installs": 1396048,
       "rating": 4.08,
       "reviews": 13
     },
@@ -6969,7 +6969,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1388352,
+      "installs": 1388273,
       "rating": 4.42,
       "reviews": 19
     },
@@ -6986,7 +6986,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 1385988,
+      "installs": 1385867,
       "rating": 4.14,
       "reviews": 7
     },
@@ -7000,7 +7000,7 @@
       "categories": [
         "Azure"
       ],
-      "installs": 1379357,
+      "installs": 1379311,
       "rating": 3.91,
       "reviews": 11
     },
@@ -7014,7 +7014,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 1360910,
+      "installs": 1360882,
       "rating": 5,
       "reviews": 12
     },
@@ -7028,7 +7028,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1356448,
+      "installs": 1356414,
       "rating": 2.86,
       "reviews": 43
     },
@@ -7042,7 +7042,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1352592,
+      "installs": 1352588,
       "rating": 3.95,
       "reviews": 247
     },
@@ -7057,7 +7057,7 @@
         "Debuggers",
         "Visualization"
       ],
-      "installs": 1351677,
+      "installs": 1351572,
       "rating": 4.75,
       "reviews": 4
     },
@@ -7073,7 +7073,7 @@
         "Snippets",
         "Formatters"
       ],
-      "installs": 1347545,
+      "installs": 1347427,
       "rating": 3.8,
       "reviews": 5
     },
@@ -7087,7 +7087,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1343087,
+      "installs": 1343014,
       "rating": 4.26,
       "reviews": 19
     },
@@ -7101,7 +7101,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1342861,
+      "installs": 1342841,
       "rating": 4.85,
       "reviews": 13
     },
@@ -7115,7 +7115,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1339016,
+      "installs": 1338984,
       "rating": 4.77,
       "reviews": 30
     },
@@ -7129,7 +7129,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 1337742,
+      "installs": 1337722,
       "rating": 4.88,
       "reviews": 8
     },
@@ -7144,7 +7144,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 1332067,
+      "installs": 1332024,
       "rating": 3.79,
       "reviews": 52
     },
@@ -7162,7 +7162,7 @@
         "Machine Learning",
         "AI"
       ],
-      "installs": 1328602,
+      "installs": 1328522,
       "rating": 4.28,
       "reviews": 43
     },
@@ -7176,7 +7176,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1325243,
+      "installs": 1325191,
       "rating": 4.5,
       "reviews": 30
     },
@@ -7190,7 +7190,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1323641,
+      "installs": 1323606,
       "rating": 4.81,
       "reviews": 16
     },
@@ -7207,7 +7207,7 @@
         "Debuggers",
         "Extension Packs"
       ],
-      "installs": 1322964,
+      "installs": 1322905,
       "rating": 5,
       "reviews": 2
     },
@@ -7221,7 +7221,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1315934,
+      "installs": 1315898,
       "rating": 4.87,
       "reviews": 92
     },
@@ -7235,7 +7235,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1305945,
+      "installs": 1305891,
       "rating": 4,
       "reviews": 81
     },
@@ -7249,7 +7249,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1304696,
+      "installs": 1304599,
       "rating": 4.56,
       "reviews": 9
     },
@@ -7263,7 +7263,7 @@
       "categories": [
         "Testing"
       ],
-      "installs": 1294336,
+      "installs": 1294175,
       "rating": 3.32,
       "reviews": 25
     },
@@ -7277,7 +7277,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1288807,
+      "installs": 1288764,
       "rating": 4.81,
       "reviews": 42
     },
@@ -7291,7 +7291,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1287697,
+      "installs": 1287679,
       "rating": 4.72,
       "reviews": 46
     },
@@ -7305,7 +7305,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 1278294,
+      "installs": 1278240,
       "rating": 4.64,
       "reviews": 11
     },
@@ -7319,7 +7319,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1276803,
+      "installs": 1276757,
       "rating": 4.45,
       "reviews": 42
     },
@@ -7335,7 +7335,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 1274766,
+      "installs": 1274750,
       "rating": 4.73,
       "reviews": 44
     },
@@ -7349,7 +7349,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1255067,
+      "installs": 1255008,
       "rating": 4.57,
       "reviews": 28
     },
@@ -7363,7 +7363,7 @@
       "categories": [
         "Visualization"
       ],
-      "installs": 1245913,
+      "installs": 1245692,
       "rating": 2.62,
       "reviews": 47
     },
@@ -7377,7 +7377,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1240874,
+      "installs": 1240840,
       "rating": 4.88,
       "reviews": 42
     },
@@ -7391,7 +7391,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1232935,
+      "installs": 1232925,
       "rating": 2,
       "reviews": 3
     },
@@ -7405,7 +7405,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1232600,
+      "installs": 1232544,
       "rating": 4.4,
       "reviews": 5
     },
@@ -7419,7 +7419,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 1228162,
+      "installs": 1228156,
       "rating": 3.48,
       "reviews": 23
     },
@@ -7434,7 +7434,7 @@
         "Programming Languages",
         "Linters"
       ],
-      "installs": 1225074,
+      "installs": 1225068,
       "rating": 3.89,
       "reviews": 28
     },
@@ -7448,7 +7448,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 1224597,
+      "installs": 1224571,
       "rating": 3,
       "reviews": 11
     },
@@ -7462,7 +7462,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 1223815,
+      "installs": 1223759,
       "rating": 4.92,
       "reviews": 65
     },
@@ -7479,7 +7479,7 @@
         "Machine Learning",
         "Visualization"
       ],
-      "installs": 1220751,
+      "installs": 1220713,
       "rating": 4.82,
       "reviews": 11
     },
@@ -7493,7 +7493,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 1212901,
+      "installs": 1212860,
       "rating": 4.97,
       "reviews": 68
     },
@@ -7503,13 +7503,13 @@
       "publisher": "Keploy",
       "description": "Record real API, database and LLM calls once; replay them as realistic, repeatable tests and mocks. Cut token spend, CI time and test-environment cost, and end flaky dependencies: cross-platform service virtualization your coding agent sets up.",
       "updated": "2026-12-25",
-      "version": "3.6.2",
+      "version": "3.6.3",
       "categories": [
         "Programming Languages",
         "Testing",
         "AI"
       ],
-      "installs": 1195628,
+      "installs": 1195634,
       "rating": 4.96,
       "reviews": 186
     },
@@ -7567,7 +7567,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 926059,
+      "installs": 926039,
       "rating": 2.67,
       "reviews": 3
     },
@@ -7582,7 +7582,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 912304,
+      "installs": 912179,
       "rating": 3.41,
       "reviews": 44
     },
@@ -7596,7 +7596,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 803881,
+      "installs": 803895,
       "rating": 2,
       "reviews": 3
     },
@@ -7627,7 +7627,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 711376,
+      "installs": 711351,
       "rating": 5,
       "reviews": 19
     },
@@ -7641,7 +7641,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 682417,
+      "installs": 682429,
       "rating": 5,
       "reviews": 51
     },
@@ -7655,7 +7655,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 638339,
+      "installs": 638349,
       "rating": 4.25,
       "reviews": 8
     },
@@ -7670,7 +7670,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 481620,
+      "installs": 481630,
       "rating": 0,
       "reviews": 0
     },
@@ -7684,7 +7684,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 385797,
+      "installs": 385801,
       "rating": 5,
       "reviews": 6
     },
@@ -7699,7 +7699,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 330383,
+      "installs": 330432,
       "rating": 4.95,
       "reviews": 163
     },
@@ -7713,7 +7713,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 319556,
+      "installs": 319550,
       "rating": 3.71,
       "reviews": 7
     },
@@ -7756,7 +7756,7 @@
       "categories": [
         "Extension Packs"
       ],
-      "installs": 292618,
+      "installs": 292621,
       "rating": 5,
       "reviews": 76
     },
@@ -7774,7 +7774,7 @@
         "Formatters",
         "Testing"
       ],
-      "installs": 233016,
+      "installs": 233020,
       "rating": 5,
       "reviews": 94
     },
@@ -7788,7 +7788,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 224693,
+      "installs": 224703,
       "rating": 5,
       "reviews": 48
     },
@@ -7802,7 +7802,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 200241,
+      "installs": 200244,
       "rating": 4.96,
       "reviews": 117
     },
@@ -7816,7 +7816,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 195433,
+      "installs": 195442,
       "rating": 0,
       "reviews": 0
     },
@@ -7844,7 +7844,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 169180,
+      "installs": 169184,
       "rating": 4.97,
       "reviews": 597
     },
@@ -7858,7 +7858,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 157241,
+      "installs": 157242,
       "rating": 4.96,
       "reviews": 105
     },
@@ -7906,7 +7906,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 143411,
+      "installs": 143416,
       "rating": 4.97,
       "reviews": 3074
     },
@@ -7934,7 +7934,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 78373,
+      "installs": 78374,
       "rating": 3.75,
       "reviews": 8
     },
@@ -7962,7 +7962,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 64830,
+      "installs": 64831,
       "rating": 0,
       "reviews": 0
     },
@@ -7991,7 +7991,7 @@
       "categories": [
         "Snippets"
       ],
-      "installs": 46915,
+      "installs": 47699,
       "rating": 5,
       "reviews": 2
     },
@@ -8005,7 +8005,7 @@
       "categories": [
         "Themes"
       ],
-      "installs": 42607,
+      "installs": 42616,
       "rating": 5,
       "reviews": 57
     },
@@ -8062,7 +8062,7 @@
         "Programming Languages",
         "Visualization"
       ],
-      "installs": 29336,
+      "installs": 29341,
       "rating": 5,
       "reviews": 71
     },
@@ -8105,7 +8105,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 23857,
+      "installs": 23748,
       "rating": 4.89,
       "reviews": 9
     },
@@ -8133,7 +8133,7 @@
       "categories": [
         "Debuggers"
       ],
-      "installs": 21482,
+      "installs": 21534,
       "rating": 0,
       "reviews": 0
     },
@@ -8177,7 +8177,7 @@
       "categories": [
         "Education"
       ],
-      "installs": 19651,
+      "installs": 19655,
       "rating": 5,
       "reviews": 209
     },
@@ -8234,7 +8234,7 @@
       "categories": [
         "Other"
       ],
-      "installs": 17696,
+      "installs": 17678,
       "rating": 5,
       "reviews": 2
     },
@@ -8263,7 +8263,7 @@
         "SCM Providers",
         "Visualization"
       ],
-      "installs": 8968,
+      "installs": 9130,
       "rating": 4.83,
       "reviews": 18
     },
@@ -8412,7 +8412,7 @@
         "Programming Languages",
         "Machine Learning"
       ],
-      "installs": 1935,
+      "installs": 1910,
       "rating": 0,
       "reviews": 0
     },
@@ -8426,7 +8426,7 @@
       "categories": [
         "Machine Learning"
       ],
-      "installs": 1788,
+      "installs": 1784,
       "rating": 5,
       "reviews": 3
     },
@@ -8501,7 +8501,7 @@
         "Linters",
         "Formatters"
       ],
-      "installs": 1115,
+      "installs": 1112,
       "rating": 4,
       "reviews": 4
     },
@@ -8547,7 +8547,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 958,
+      "installs": 961,
       "rating": 0,
       "reviews": 0
     },
@@ -8590,7 +8590,7 @@
         "Programming Languages",
         "Snippets"
       ],
-      "installs": 886,
+      "installs": 885,
       "rating": 0,
       "reviews": 0
     },
@@ -8605,6 +8605,21 @@
         "Programming Languages"
       ],
       "installs": 872,
+      "rating": 0,
+      "reviews": 0
+    },
+    {
+      "id": "salesforce.mulesoft-vibes",
+      "name": "Anypoint Code Builder - Vibes Extension",
+      "publisher": "Salesforce",
+      "description": "Agentic AI development for MuleSoft: plan, build, and evolve Mule applications and APIs with natural language in Anypoint Code Builder.",
+      "updated": "2026-12-18",
+      "version": "2.0.1",
+      "categories": [
+        "AI",
+        "Chat"
+      ],
+      "installs": 855,
       "rating": 0,
       "reviews": 0
     },
@@ -8637,19 +8652,18 @@
       "reviews": 0
     },
     {
-      "id": "salesforce.mulesoft-vibes",
-      "name": "Anypoint Code Builder - Vibes Extension",
-      "publisher": "Salesforce",
-      "description": "Agentic AI development for MuleSoft: plan, build, and evolve Mule applications and APIs with natural language in Anypoint Code Builder.",
-      "updated": "2026-12-18",
-      "version": "2.0.1",
+      "id": "ThomasBlaine.dracula-remastered",
+      "name": "Dracula Remastered",
+      "publisher": "Thomas Blaines",
+      "description": "Dracula theme, remastered: a dark theme with purple-tinted surfaces, pink and purple accents, and semantic highlighting with bold declarations. For VS Code, Cursor and the web.",
+      "updated": "2026-12-16",
+      "version": "1.3.2",
       "categories": [
-        "AI",
-        "Chat"
+        "Themes"
       ],
-      "installs": 834,
-      "rating": 0,
-      "reviews": 0
+      "installs": 765,
+      "rating": 5,
+      "reviews": 1
     },
     {
       "id": "MohamedSoliman.ai-blackbox",
@@ -8661,37 +8675,9 @@
       "categories": [
         "Visualization"
       ],
-      "installs": 744,
+      "installs": 742,
       "rating": 0,
       "reviews": 0
-    },
-    {
-      "id": "Mammouth.mammouthai",
-      "name": "Mammouth",
-      "publisher": "Mammouth",
-      "description": "Use Mammouth AI models in VS Code and GitHub Copilot.",
-      "updated": "2026-11-23",
-      "version": "0.0.2",
-      "categories": [
-        "Machine Learning"
-      ],
-      "installs": 685,
-      "rating": 0,
-      "reviews": 0
-    },
-    {
-      "id": "ThomasBlaine.dracula-remastered",
-      "name": "Dracula Remastered",
-      "publisher": "Thomas Blaines",
-      "description": "Dracula theme, remastered: a dark theme with purple-tinted surfaces, pink and purple accents, and semantic highlighting with bold declarations. For VS Code, Cursor and the web.",
-      "updated": "2026-12-16",
-      "version": "1.3.2",
-      "categories": [
-        "Themes"
-      ],
-      "installs": 651,
-      "rating": 5,
-      "reviews": 1
     },
     {
       "id": "Microchip.mplab-mcp-server",
@@ -8703,23 +8689,39 @@
       "categories": [
         "Other"
       ],
-      "installs": 635,
+      "installs": 689,
       "rating": 0,
       "reviews": 0
     },
     {
-      "id": "CJ7.atlassian-mcp-for-copilot",
-      "name": "Atlassian MCP for Copilot",
-      "publisher": "Sharath R Gowda",
-      "description": "Connect Jira and Confluence Cloud, Data Center, and Server to Copilot in VS Code.",
-      "updated": "2026-11-23",
-      "version": "0.1.5",
+      "id": "peterschwps.apigee-tools",
+      "name": "Apigee Tools",
+      "publisher": "Peter Schwips",
+      "description": "Diagnostics, completion, and quick fixes for Apigee X proxy and shared flow XML, based on Google's documentation, and a dashboard of an organization's deployments and key value maps.",
+      "updated": "2026-12-23",
+      "version": "0.1.12",
       "categories": [
-        "Other"
+        "Programming Languages",
+        "Linters",
+        "Visualization"
       ],
-      "installs": 633,
+      "installs": 687,
       "rating": 5,
-      "reviews": 2
+      "reviews": 1
+    },
+    {
+      "id": "Mammouth.mammouthai",
+      "name": "Mammouth",
+      "publisher": "Mammouth",
+      "description": "Use Mammouth AI models in VS Code and GitHub Copilot.",
+      "updated": "2026-11-23",
+      "version": "0.0.2",
+      "categories": [
+        "Machine Learning"
+      ],
+      "installs": 684,
+      "rating": 0,
+      "reviews": 0
     },
     {
       "id": "NXPSemiconductors.nxp-common-platform",
@@ -8731,24 +8733,9 @@
       "categories": [
         "Other"
       ],
-      "installs": 627,
+      "installs": 662,
       "rating": 0,
       "reviews": 0
-    },
-    {
-      "id": "xKiro.xkcode",
-      "name": "xKCode - AI Coding Agent",
-      "publisher": "xKiro",
-      "description": "AI coding agent in your side bar: it plans changes, edits files and runs commands with your approval. Sign in with xKiro or bring your own model keys.",
-      "updated": "2026-12-24",
-      "version": "1.0.0",
-      "categories": [
-        "AI",
-        "Chat"
-      ],
-      "installs": 627,
-      "rating": 5,
-      "reviews": 1
     },
     {
       "id": "erywim.idea-git-for-vscode",
@@ -8761,7 +8748,36 @@
         "SCM Providers",
         "Visualization"
       ],
-      "installs": 554,
+      "installs": 660,
+      "rating": 5,
+      "reviews": 1
+    },
+    {
+      "id": "CJ7.atlassian-mcp-for-copilot",
+      "name": "Atlassian MCP for Copilot",
+      "publisher": "Sharath R Gowda",
+      "description": "Connect Jira and Confluence Cloud, Data Center, and Server to Copilot in VS Code.",
+      "updated": "2026-11-23",
+      "version": "0.1.5",
+      "categories": [
+        "Other"
+      ],
+      "installs": 631,
+      "rating": 5,
+      "reviews": 2
+    },
+    {
+      "id": "xKiro.xkcode",
+      "name": "xKCode - AI Coding Agent",
+      "publisher": "xKiro",
+      "description": "AI coding agent in your side bar: it plans changes, edits files and runs commands with your approval. Sign in with xKiro or bring your own model keys.",
+      "updated": "2026-12-24",
+      "version": "1.0.0",
+      "categories": [
+        "AI",
+        "Chat"
+      ],
+      "installs": 629,
       "rating": 5,
       "reviews": 1
     },
@@ -8782,6 +8798,21 @@
       "reviews": 0
     },
     {
+      "id": "IBM.bob-code",
+      "name": "IBM Bob",
+      "publisher": "IBM",
+      "description": "IBM Bob is an AI SDLC (Software Development Lifecycle) partner that augments your existing workflows and helps you work confidently with real codebases.",
+      "updated": "2026-12-23",
+      "version": "2.4.1",
+      "categories": [
+        "AI",
+        "Chat"
+      ],
+      "installs": 470,
+      "rating": 5,
+      "reviews": 1
+    },
+    {
       "id": "d2lang.d2lang",
       "name": "d2lang",
       "publisher": "D2lang",
@@ -8793,7 +8824,7 @@
         "Themes",
         "Visualization"
       ],
-      "installs": 450,
+      "installs": 446,
       "rating": 0,
       "reviews": 0
     },
@@ -8822,24 +8853,9 @@
       "categories": [
         "AI"
       ],
-      "installs": 417,
+      "installs": 414,
       "rating": 0,
       "reviews": 0
-    },
-    {
-      "id": "IBM.bob-code",
-      "name": "IBM Bob",
-      "publisher": "IBM",
-      "description": "IBM Bob is an AI SDLC (Software Development Lifecycle) partner that augments your existing workflows and helps you work confidently with real codebases.",
-      "updated": "2026-12-23",
-      "version": "2.4.1",
-      "categories": [
-        "AI",
-        "Chat"
-      ],
-      "installs": 410,
-      "rating": 5,
-      "reviews": 1
     },
     {
       "id": "UncoverTheStack.databricks-bundle-inspector",
@@ -8867,7 +8883,22 @@
       "categories": [
         "Visualization"
       ],
-      "installs": 369,
+      "installs": 368,
+      "rating": 5,
+      "reviews": 1
+    },
+    {
+      "id": "cadogy.opencode-sidecar",
+      "name": "Sidecar for OpenCode: Chat Sidebar & GUI",
+      "publisher": "Cadogy",
+      "description": "OpenCode chat sidebar and GUI for VS Code, Cursor and VSCodium: every agent step on one timeline, live subagents, Keep/Undo review, approval modes, @ mentions, images, fork and rewind.",
+      "updated": "2026-12-24",
+      "version": "0.2.8",
+      "categories": [
+        "AI",
+        "Chat"
+      ],
+      "installs": 348,
       "rating": 5,
       "reviews": 1
     },
@@ -8886,21 +8917,6 @@
       "installs": 338,
       "rating": 5,
       "reviews": 3
-    },
-    {
-      "id": "cadogy.opencode-sidecar",
-      "name": "Sidecar for OpenCode: Chat Sidebar & GUI",
-      "publisher": "Cadogy",
-      "description": "OpenCode chat sidebar and GUI for VS Code, Cursor and VSCodium: every agent step on one timeline, live subagents, Keep/Undo review, approval modes, @ mentions, images, fork and rewind.",
-      "updated": "2026-12-24",
-      "version": "0.2.8",
-      "categories": [
-        "AI",
-        "Chat"
-      ],
-      "installs": 332,
-      "rating": 5,
-      "reviews": 1
     },
     {
       "id": "jxn.parquet-xplore",
@@ -8929,7 +8945,7 @@
         "Snippets",
         "Formatters"
       ],
-      "installs": 242,
+      "installs": 254,
       "rating": 0,
       "reviews": 0
     },
@@ -8943,7 +8959,7 @@
       "categories": [
         "Programming Languages"
       ],
-      "installs": 219,
+      "installs": 241,
       "rating": 0,
       "reviews": 0
     },
@@ -8958,7 +8974,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 217,
+      "installs": 223,
       "rating": 0,
       "reviews": 0
     },
@@ -8966,15 +8982,15 @@
       "id": "yandex-cloud.sourcecraft-agent",
       "name": "Sourcecraft",
       "publisher": "Yandex Cloud",
-      "description": "AI coding agent powered by opencode. Chat with your codebase from VS Code.",
-      "updated": "2026-12-18",
-      "version": "1.6.0",
+      "description": "AI coding agent for VS Code. Plan changes, edit across files, run tests, and review code with Sourcecraft.",
+      "updated": "2026-12-25",
+      "version": "1.6.10",
       "categories": [
         "Programming Languages",
         "AI",
         "Chat"
       ],
-      "installs": 167,
+      "installs": 205,
       "rating": 5,
       "reviews": 1
     },
@@ -8989,7 +9005,27 @@
         "AI",
         "Chat"
       ],
-      "installs": 155,
+      "installs": 162,
+      "rating": 0,
+      "reviews": 0
+    },
+    {
+      "id": "WaseemAbbas.10xengineer-eda",
+      "name": "10x EDA: Verilog, SystemVerilog, UVM, SV_Tb, UVM_Tb, Waveform Analyzer, RTL, FSM viewer",
+      "publisher": "10xengineers-EDA",
+      "description": "Verilog, SystemVerilog (SV), UVM and RTL verification in VS Code: testbenches from RTL, waveforms and waves (VCD), cocotb, Icarus, Verilator, Questa, ModelSim and VCS, coverage, formal and sign-off.",
+      "updated": "2026-12-18",
+      "version": "0.29.13",
+      "categories": [
+        "Programming Languages",
+        "Snippets",
+        "Linters",
+        "Debuggers",
+        "Visualization",
+        "Education",
+        "Testing"
+      ],
+      "installs": 149,
       "rating": 0,
       "reviews": 0
     },
@@ -9004,7 +9040,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 136,
+      "installs": 143,
       "rating": 0,
       "reviews": 0
     },
@@ -9019,7 +9055,7 @@
         "Data Science",
         "Visualization"
       ],
-      "installs": 132,
+      "installs": 138,
       "rating": 0,
       "reviews": 0
     },
@@ -9034,7 +9070,7 @@
         "AI",
         "Chat"
       ],
-      "installs": 130,
+      "installs": 137,
       "rating": 0,
       "reviews": 0
     },
@@ -9049,7 +9085,7 @@
         "Debuggers",
         "Visualization"
       ],
-      "installs": 112,
+      "installs": 120,
       "rating": 0,
       "reviews": 0
     },
@@ -9064,9 +9100,25 @@
         "AI",
         "Chat"
       ],
-      "installs": 110,
+      "installs": 116,
       "rating": 0,
       "reviews": 0
+    },
+    {
+      "id": "AbdurRafay.kerneldoc-vscode",
+      "name": "KernelDoc for Jupyter",
+      "publisher": "Abdur Rafay",
+      "description": "Plain-English Python & Jupyter notebook environment compatibility checker right inside VSCode.",
+      "updated": "2026-12-13",
+      "version": "0.1.3",
+      "categories": [
+        "Linters",
+        "Notebooks",
+        "Education"
+      ],
+      "installs": 106,
+      "rating": 5,
+      "reviews": 1
     },
     {
       "id": "KaushalCoder.kc-document-stats",
